@@ -4,6 +4,11 @@ This ARM64 variant bundles the UI source from `ui/`, the existing Restreamer
 2.12.0/Core 16.16.0 binaries, and Jellyfin FFmpeg 7.1.4-3 on Debian Bookworm.
 The FFmpeg package checksum and original Restreamer image digest are pinned
 in `Dockerfile.rkmpp`.
+The startup `ffmigrate` helper is rebuilt from the deployed Core commit with
+its target-version ceiling extended to FFmpeg 7. Tests cover migration from
+versions 4, 5, and 6 and restarting processes already saved with version 7.
+This prevents a startup failure once channels have been saved. The Core
+server binary itself is unchanged.
 
 The UI accepts FFmpeg 7.1.4 patch releases and keeps the source editors
 available for that version. It adds **H.264 (Rockchip RKMPP)** and

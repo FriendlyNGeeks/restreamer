@@ -8,6 +8,15 @@ ENV PUBLIC_URL=./ GENERATE_SOURCEMAP=false
 RUN npm run build
 
 FROM datarhei/restreamer@sha256:813acc9d41d2953b1e7fbb5b281f9a1f68d07fef4e1b30e34472b12d3db9426a AS restreamer
+
+FROM --platform=$BUILDPLATFORM golang:1.22-bookworm AS migration-build
+WORKDIR /src
+RUN curl -fsSL https://codeload.github.com/datarhei/core/tar.gz/6872ba0498f87eb3313d298a9046d2f5637ee136 \
+    | tar xz --strip-components=1
+COPY patches/ffmigrate/ ./app/ffmigrate/
+RUN go test -mod=vendor ./app/ffmigrate \
+    && CGO_ENABLED=0 GOOS=linux GOARCH=arm64 go build -mod=vendor -trimpath -ldflags="-s -w" -o /ffmigrate ./app/ffmigrate
+
 FROM debian:bookworm-slim
 ARG FFMPEG_URL=https://ams1.mirror.jellyfin.org/main/files/ffmpeg/debian/latest-7.x/arm64/jellyfin-ffmpeg7_7.1.4-3-bookworm_arm64.deb
 ARG FFMPEG_SHA256=9de240f98cc49db7ebc649c72c37d3ef154170d37ec2fbc68483cc84744804bb
@@ -18,6 +27,7 @@ RUN apt-get update \
     && apt-get install -y --no-install-recommends /tmp/ffmpeg.deb \
     && rm -f /tmp/ffmpeg.deb && rm -rf /var/lib/apt/lists/*
 COPY --from=restreamer /core /core
+COPY --from=migration-build /ffmigrate /core/bin/ffmigrate
 COPY --from=ui-build /ui/build /core/ui
 LABEL org.opencontainers.image.source="https://github.com/FriendlyNGeeks/restreamer" \
       org.opencontainers.image.description="Restreamer with FFmpeg 7.1.4 and Rockchip RKMPP UI support"
