@@ -48,8 +48,8 @@ msgstr "7 (+ razdrobljen format MP4)"
 #: src/views/Edit/Profile.js:599
 #: src/views/Edit/Wizard/Abort.js:14
 #: src/views/Publication/Edit.js:631
-#: src/views/Settings.js:2278
-#: src/views/Settings.js:2300
+#: src/views/Settings.js:2297
+#: src/views/Settings.js:2319
 msgid "Abort"
 msgstr "Prekliči"
 
@@ -94,7 +94,7 @@ msgstr ""
 msgid "Additional channels to display on the playersite."
 msgstr ""
 
-#: src/views/Edit/Sources/Network.js:765
+#: src/views/Edit/Sources/Network.js:766
 #: src/views/Edit/Wizard/Sources/Network.js:66
 #: src/views/Publication/Services/Azure.js:98
 #: src/views/Publication/Services/Brightcove.js:95
@@ -111,7 +111,7 @@ msgstr ""
 #: src/views/Publication/Services/SRT.js:161
 #: src/views/Publication/Services/UDP.js:127
 #: src/views/Publication/Services/WOWZA.js:132
-#: src/views/Settings.js:1396
+#: src/views/Settings.js:1406
 msgid "Address"
 msgstr "Naslov"
 
@@ -119,16 +119,16 @@ msgstr "Naslov"
 msgid "Address for the background image."
 msgstr "Povezava do slike za ozadje."
 
-#: src/views/Settings.js:1426
+#: src/views/Settings.js:1445
 msgid "Address to listen on for HTTP requests."
 msgstr "Naslov za sprejem HTTP zahtev."
 
-#: src/views/Settings.js:1440
+#: src/views/Settings.js:1459
 msgid "Address to listen on for HTTPS requests."
 msgstr "Naslov za sprejem HTTPS zahtev."
 
-#: src/views/Edit/Sources/Network.js:972
-#: src/views/Edit/Sources/Network.js:1066
+#: src/views/Edit/Sources/Network.js:973
+#: src/views/Edit/Sources/Network.js:1067
 #: src/views/Edit/Wizard/Sources/InternalRTMP.js:122
 #: src/views/Edit/Wizard/Sources/InternalSRT.js:122
 msgid "Address:"
@@ -142,7 +142,7 @@ msgstr "Barve in ozadje mesta za objavo prilagodite po želji."
 msgid "Advanced monitoring"
 msgstr "Napredno spremljanje"
 
-#: src/views/Edit/Sources/Network.js:518
+#: src/views/Edit/Sources/Network.js:519
 #: src/views/Publication/Services/DASH.js:204
 #: src/views/Publication/Services/HLS.js:193
 #: src/views/Publication/Services/Icecast.js:172
@@ -176,23 +176,23 @@ msgstr "Vse"
 msgid "All frames"
 msgstr "Vsi okvirji"
 
-#: src/views/Settings.js:1257
+#: src/views/Settings.js:1267
 msgid "All important system settings."
 msgstr "Vse pomembne sistemske nastavitve."
 
-#: src/views/Settings.js:1594
+#: src/views/Settings.js:1613
 msgid "Allow all referrer"
 msgstr "Dovolite vse napotitelje"
 
-#: src/views/Settings.js:1634
+#: src/views/Settings.js:1653
 msgid "Allow counting how many viewers the stream has."
 msgstr "Omogoča štetje, koliko gledalcev ima tok."
 
-#: src/views/Edit/Sources/ALSA.js:156
+#: src/views/Edit/Sources/ALSA.js:157
 msgid "ALSA"
 msgstr "ALSA"
 
-#: src/views/Edit/Sources/VirtualAudio.js:126
+#: src/views/Edit/Sources/VirtualAudio.js:127
 msgid "Amplitude"
 msgstr "Zvočna amplituda"
 
@@ -200,11 +200,11 @@ msgstr "Zvočna amplituda"
 msgid "An environment variable sets this value."
 msgstr "To vrednost določa spremenljivka okolja."
 
-#: src/views/Settings.js:1000
+#: src/views/Settings.js:1010
 msgid "API endpoint not found. Settings not saved."
 msgstr "Končna točka API ni bila najdena. Nastavitve niso shranjene."
 
-#: src/views/Settings.js:1989
+#: src/views/Settings.js:2008
 msgid "App"
 msgstr "App"
 
@@ -222,8 +222,8 @@ msgstr "Ali ste prepričani, da želite prekiniti čarovnika?"
 msgid "Audio"
 msgstr "Zvok"
 
-#: src/views/Edit/Sources/ALSA.js:114
-#: src/views/Edit/Sources/AVFoundation.js:159
+#: src/views/Edit/Sources/ALSA.js:115
+#: src/views/Edit/Sources/AVFoundation.js:160
 msgid "Audio device"
 msgstr "Zvočna naprava"
 
@@ -262,8 +262,8 @@ msgstr "Auth0 Najemnik"
 msgid "Author"
 msgstr "Avtor"
 
-#: src/views/Settings.js:1236
-#: src/views/Settings.js:1529
+#: src/views/Settings.js:1246
+#: src/views/Settings.js:1548
 msgid "Authorization"
 msgstr "Avtorizacija"
 
@@ -275,6 +275,10 @@ msgstr "Samodejno"
 msgid "Automatic cleanup of all media data"
 msgstr "Samodejno čiščenje vseh medijskih podatkov"
 
+#: src/views/Settings.js:1427
+msgid "Automatically detect the public IP when no address is set"
+msgstr ""
+
 #: src/views/Publication/Player.js:524
 msgid "Autoplay"
 msgstr "Samodejno predvajanje"
@@ -283,11 +287,11 @@ msgstr "Samodejno predvajanje"
 msgid "Available"
 msgstr "Na voljo"
 
-#: src/views/Edit/Sources/AVFoundation.js:221
+#: src/views/Edit/Sources/AVFoundation.js:222
 msgid "AVFoundation"
 msgstr "AVFoundation"
 
-#: src/views/Edit/Sources/Network.js:730
+#: src/views/Edit/Sources/Network.js:731
 msgid "avoid_negative_ts"
 msgstr "avoid_negative_ts"
 
@@ -331,7 +335,7 @@ msgstr "Nadomesten URL"
 msgid "Bandwidth"
 msgstr "Pasovna širina"
 
-#: src/views/Settings.js:1485
+#: src/views/Settings.js:1504
 msgid "Bandwidth control"
 msgstr "Pretočna kontrola"
 
@@ -340,11 +344,11 @@ msgid "Banner"
 msgstr "Baner"
 
 #: src/views/Login.js:241
-#: src/views/Settings.js:1534
+#: src/views/Settings.js:1553
 msgid "Basic"
 msgstr "Osnovni"
 
-#: src/views/Edit/Sources/VirtualAudio.js:157
+#: src/views/Edit/Sources/VirtualAudio.js:158
 msgid "Beep factor"
 msgstr "Dejavnik piskanja"
 
@@ -353,11 +357,11 @@ msgstr "Dejavnik piskanja"
 msgid "Bitrate"
 msgstr "Bitrate"
 
-#: src/views/Settings.js:1903
+#: src/views/Settings.js:1922
 msgid "Block cache types"
 msgstr "Vrste blokovnega predpomnilnika"
 
-#: src/views/Edit/Sources/VirtualAudio.js:114
+#: src/views/Edit/Sources/VirtualAudio.js:115
 msgid "blue"
 msgstr "modra"
 
@@ -370,7 +374,7 @@ msgstr "Spodnje polje"
 msgid "Briefly describe what the audience will see during the live stream."
 msgstr "Na kratko opišite, kaj bodo gledalci videli med prenosom v živo."
 
-#: src/views/Edit/Sources/VirtualAudio.js:113
+#: src/views/Edit/Sources/VirtualAudio.js:114
 msgid "brown"
 msgstr "rjava"
 
@@ -386,15 +390,15 @@ msgstr "Po višini"
 msgid "By width"
 msgstr "Po širini"
 
-#: src/views/Settings.js:1805
+#: src/views/Settings.js:1824
 msgid "Cache for files on /data."
 msgstr "Predpomnilnik za datoteke na /data."
 
-#: src/views/Settings.js:1847
+#: src/views/Settings.js:1866
 msgid "Cache time (Seconds)"
 msgstr "Čas predpomnilnika (sekunde)"
 
-#: src/views/Settings.js:1888
+#: src/views/Settings.js:1907
 msgid "Cache types"
 msgstr "Vrste predpomnilnika"
 
@@ -402,11 +406,11 @@ msgstr "Vrste predpomnilnika"
 msgid "Capture buffer"
 msgstr "Buffer za zajemanje"
 
-#: src/views/Edit/Sources/AVFoundation.js:197
+#: src/views/Edit/Sources/AVFoundation.js:198
 msgid "Capture clicks"
 msgstr "Zajem klikov"
 
-#: src/views/Edit/Sources/AVFoundation.js:194
+#: src/views/Edit/Sources/AVFoundation.js:195
 msgid "Capture cursor"
 msgstr "Kazalec za zajemanje"
 
@@ -414,11 +418,11 @@ msgstr "Kazalec za zajemanje"
 msgid "Channel \"{0}\" saved"
 msgstr "Kanal \"{0}\" shranjen"
 
-#: src/views/Edit/Sources/ALSA.js:129
+#: src/views/Edit/Sources/ALSA.js:130
 msgid "Channels"
 msgstr "Kanali"
 
-#: src/views/Settings.js:1266
+#: src/views/Settings.js:1276
 msgid "Check for updates"
 msgstr "Preveri za posodobitve"
 
@@ -434,15 +438,15 @@ msgstr "Izberi video vir"
 msgid "Choose an audio stream"
 msgstr "Izberi zvočni vir"
 
-#: src/views/Edit/Sources/ALSA.js:96
-#: src/views/Edit/Sources/Framebuffer.js:80
-#: src/views/Edit/Sources/Raspicam.js:93
-#: src/views/Edit/Sources/V4L.js:93
+#: src/views/Edit/Sources/ALSA.js:97
+#: src/views/Edit/Sources/Framebuffer.js:81
+#: src/views/Edit/Sources/Raspicam.js:94
+#: src/views/Edit/Sources/V4L.js:94
 msgid "Choose an input device ..."
 msgstr "Izberi vhodno napravo ..."
 
-#: src/views/Edit/Sources/Network.js:948
-#: src/views/Edit/Sources/Network.js:1042
+#: src/views/Edit/Sources/Network.js:949
+#: src/views/Edit/Sources/Network.js:1043
 #: src/views/Edit/Wizard/Sources/InternalRTMP.js:96
 #: src/views/Edit/Wizard/Sources/InternalSRT.js:96
 msgid "Choose an input stream ..."
@@ -479,7 +483,7 @@ msgstr "Chunk"
 #: src/views/Publication/Add.js:558
 #: src/views/Publication/Edit.js:595
 #: src/views/Publication/Player.js:536
-#: src/views/Settings.js:2219
+#: src/views/Settings.js:2238
 msgid "Close"
 msgstr "Zapri"
 
@@ -493,7 +497,7 @@ msgstr "Vbrizgavanje kode"
 msgid "Codec"
 msgstr "Kodek"
 
-#: src/views/Edit/Sources/VirtualAudio.js:110
+#: src/views/Edit/Sources/VirtualAudio.js:111
 msgid "Color"
 msgstr "Barva"
 
@@ -501,7 +505,7 @@ msgstr "Barva"
 msgid "Command"
 msgstr "Ukaz"
 
-#: src/views/Settings.js:1376
+#: src/views/Settings.js:1386
 msgid "Config"
 msgstr "Konfiguracija"
 
@@ -553,7 +557,7 @@ msgstr "Vsebina"
 msgid "Content URL"
 msgstr "URL vsebine"
 
-#: src/views/Edit/Sources/Network.js:715
+#: src/views/Edit/Sources/Network.js:716
 msgid "copyts"
 msgstr "copyts"
 
@@ -593,18 +597,18 @@ msgstr "Creative Commons"
 #: src/misc/filters/audio/Resample.js:114
 #: src/misc/filters/audio/Volume.js:58
 #: src/misc/filters/video/Framerate.js:48
-#: src/views/Edit/Sources/ALSA.js:101
-#: src/views/Edit/Sources/AVFoundation.js:120
-#: src/views/Edit/Sources/AVFoundation.js:153
-#: src/views/Edit/Sources/V4L.js:99
+#: src/views/Edit/Sources/ALSA.js:102
+#: src/views/Edit/Sources/AVFoundation.js:121
+#: src/views/Edit/Sources/AVFoundation.js:154
+#: src/views/Edit/Sources/V4L.js:100
 msgid "Custom ..."
 msgstr "Po meri ..."
 
-#: src/views/Edit/Sources/ALSA.js:115
+#: src/views/Edit/Sources/ALSA.js:116
 msgid "Custom audio device"
 msgstr "Zvočna naprava po meri"
 
-#: src/views/Edit/Sources/AVFoundation.js:160
+#: src/views/Edit/Sources/AVFoundation.js:161
 msgid "Custom audio index"
 msgstr "Zvočni indeks po meri"
 
@@ -621,7 +625,7 @@ msgstr "Vbrizgavanje kode po meri"
 msgid "Custom delay"
 msgstr "Zakasnitev po meri"
 
-#: src/views/Edit/Sources/Framebuffer.js:88
+#: src/views/Edit/Sources/Framebuffer.js:89
 msgid "Custom device"
 msgstr "Naprava po meri"
 
@@ -635,7 +639,7 @@ msgstr "Format po meri"
 msgid "Custom framerate"
 msgstr "Kadriranje po meri"
 
-#: src/views/Settings.js:1382
+#: src/views/Settings.js:1392
 msgid "Custom JSON config for datarhei Core."
 msgstr "Konfiguracija JSON po meri za datarhei Core."
 
@@ -653,7 +657,7 @@ msgstr "Postavitev po meri"
 msgid "Custom sampling (Hz)"
 msgstr "Vzorčenje po meri (Hz)"
 
-#: src/views/Edit/Sources/VirtualVideo.js:149
+#: src/views/Edit/Sources/VirtualVideo.js:150
 msgid "Custom scale"
 msgstr "Lestvica po meri"
 
@@ -663,11 +667,11 @@ msgstr "Lestvica po meri"
 msgid "Custom size"
 msgstr "Velikost po meri"
 
-#: src/views/Edit/Sources/V4L.js:113
+#: src/views/Edit/Sources/V4L.js:114
 msgid "Custom video device"
 msgstr "Video naprava po meri"
 
-#: src/views/Edit/Sources/AVFoundation.js:127
+#: src/views/Edit/Sources/AVFoundation.js:128
 msgid "Custom video index"
 msgstr "Indeks videoposnetkov po meri"
 
@@ -677,7 +681,7 @@ msgstr "Indeks videoposnetkov po meri"
 msgid "Data copied to clipboard"
 msgstr "Podatki, kopirani v odložišče"
 
-#: src/views/Edit/Sources/VirtualVideo.js:167
+#: src/views/Edit/Sources/VirtualVideo.js:168
 msgid "Death color"
 msgstr "Barva smrti"
 
@@ -690,8 +694,8 @@ msgstr "Decibeli (dB)"
 msgid "Decoder"
 msgstr "Dekoder"
 
-#: src/views/Edit/Sources/AVFoundation.js:115
-#: src/views/Edit/Sources/AVFoundation.js:149
+#: src/views/Edit/Sources/AVFoundation.js:116
+#: src/views/Edit/Sources/AVFoundation.js:150
 #: src/views/Edit/Wizard/Sources/AVFoundation.js:76
 #: src/views/Edit/Wizard/Sources/AVFoundation.js:105
 #: src/views/Playersite.js:483
@@ -700,13 +704,17 @@ msgstr "Dekoder"
 msgid "Default"
 msgstr "Privzeto"
 
-#: src/views/Edit/Sources/Network.js:656
+#: src/views/Edit/Sources/Network.js:657
 msgid "Default {0}"
 msgstr "Privzeto {0}"
 
-#: src/views/Edit/Sources/Network.js:696
+#: src/views/Edit/Sources/Network.js:697
 msgid "Default {0} ({1} seconds)"
 msgstr "Privzeto {0} ({1} sekund)"
+
+#: src/views/Settings.js:1411
+msgid "Default hostname or IP address"
+msgstr ""
 
 #: src/misc/filters/video/Bwdif.js:128
 msgid "Deinterlace (bwdif)"
@@ -728,7 +736,7 @@ msgstr "Odprava prepletanja paritete"
 msgid "Delay"
 msgstr "Zakasnitev"
 
-#: src/views/Edit/Sources/ALSA.js:132
+#: src/views/Edit/Sources/ALSA.js:133
 msgid "Delay (ms)"
 msgstr "Zakasnitev (ms)"
 
@@ -759,7 +767,7 @@ msgstr "Opis"
 msgid "Design"
 msgstr "Oblikovanje"
 
-#: src/views/Edit/Sources/Framebuffer.js:87
+#: src/views/Edit/Sources/Framebuffer.js:88
 #: src/views/Edit/Wizard/Audio.js:87
 #: src/views/Publication/Services/Framebuffer.js:93
 msgid "Device"
@@ -781,12 +789,12 @@ msgid "Disconnecting ..."
 msgstr "Prekinjam ..."
 
 #: src/misc/controls/HLS.js:70
-#: src/views/Settings.js:1767
+#: src/views/Settings.js:1786
 msgid "Disk"
 msgstr "Disk"
 
-#: src/views/Settings.js:1802
-#: src/views/Settings.js:1810
+#: src/views/Settings.js:1821
+#: src/views/Settings.js:1829
 msgid "Disk cache"
 msgstr "Diskovni predpomnilnik"
 
@@ -795,7 +803,7 @@ msgstr "Diskovni predpomnilnik"
 msgid "Disk storage"
 msgstr "Shranjevanje diskov"
 
-#: src/views/Settings.js:2310
+#: src/views/Settings.js:2329
 msgid "Do you really want to restart the application now?"
 msgstr "Ali res želite zdaj znova zagnati aplikacijo?"
 
@@ -860,7 +868,7 @@ msgstr "EDIT: Igralec"
 msgid "EDIT: Publication Website"
 msgstr "EDIT: Spletna stran publikacije"
 
-#: src/views/Settings.js:1466
+#: src/views/Settings.js:1485
 msgid "Email"
 msgstr "E-pošta"
 
@@ -873,7 +881,7 @@ msgstr "Vdelaj"
 msgid "Enable"
 msgstr "Omogočite"
 
-#: src/views/Edit/Sources/VirtualAudio.js:162
+#: src/views/Edit/Sources/VirtualAudio.js:163
 msgid "Enable a periodic beep every second with this value times the carrier frequency"
 msgstr "Omogočite periodični zvočni signal vsako sekundo s to vrednostjo, pomnoženo z nosilno frekvenco."
 
@@ -896,7 +904,7 @@ msgstr "Omogoči zdaj"
 msgid "Enable primary stream"
 msgstr "Omogočite primarni tok"
 
-#: src/views/Edit/Sources/Network.js:929
+#: src/views/Edit/Sources/Network.js:930
 #: src/views/Edit/Wizard/Sources/InternalRTMP.js:79
 msgid "Enable RTMP server ..."
 msgstr "Omogoči strežnik RTMP ..."
@@ -909,16 +917,16 @@ msgstr "Omogoči prenos RTMPS"
 msgid "Enable snapshots"
 msgstr "Omogočanje posnetkov"
 
-#: src/views/Edit/Sources/Network.js:1023
+#: src/views/Edit/Sources/Network.js:1024
 #: src/views/Edit/Wizard/Sources/InternalSRT.js:79
 msgid "Enable SRT server ..."
 msgstr "Omogočite strežnik SRT ..."
 
-#: src/views/Settings.js:1549
+#: src/views/Settings.js:1568
 msgid "Enabling authorization is strongly advised. Otherwise, anybody can access this instance."
 msgstr "Omogočanje avtorizacije je zelo priporočljivo. V nasprotnem primeru lahko do tega primerka dostopa vsakdo."
 
-#: src/views/Settings.js:1709
+#: src/views/Settings.js:1728
 msgid "Enabling basic auth is strongly advised. Otherwise, anybody could write data to /memfs."
 msgstr "Priporočamo, da omogočite osnovno avtentikacijo. V nasprotnem primeru lahko podatke v /memfs zapiše kdor koli."
 
@@ -946,10 +954,14 @@ msgstr "Vnesite ime novega kanala."
 msgid "Enter password"
 msgstr "Vnesite geslo"
 
-#: src/views/Edit/Sources/Network.js:758
+#: src/views/Edit/Sources/Network.js:759
 #: src/views/Edit/Wizard/Sources/Network.js:59
 msgid "Enter the address of your network source:"
 msgstr "Vnesite naslov vira omrežja:"
+
+#: src/views/Settings.js:1419
+msgid "Enter the hostname or IP address clients use to reach this Restreamer. The first entry is used in stream URLs. Separate additional addresses with commas. Do not include a protocol or port."
+msgstr ""
 
 #: src/views/Password.js:110
 msgid "Enter username"
@@ -963,7 +975,7 @@ msgstr "Kodirnik entropije"
 #: src/views/Incompatible.js:30
 #: src/views/Invalid.js:29
 #: src/views/Publication/Process.js:63
-#: src/views/Settings.js:1202
+#: src/views/Settings.js:1212
 msgid "Error"
 msgstr "Napaka"
 
@@ -986,7 +998,7 @@ msgstr "Razširi območje nad seznamom kanalov (klepet v živo)."
 msgid "Expands the area under the channel description (comment boxes)."
 msgstr "Razširi območje pod opisom kanala (polja za komentarje)."
 
-#: src/views/Settings.js:1293
+#: src/views/Settings.js:1303
 msgid "Expert mode"
 msgstr "Strokovni način"
 
@@ -1064,12 +1076,12 @@ msgstr "Ni uspelo posodobiti mesta igralcev"
 msgid "Failed to verify the source. Please check the address."
 msgstr "Ni uspelo preveriti vira. Preverite naslov."
 
-#: src/views/Settings.js:2181
+#: src/views/Settings.js:2200
 msgid "FFmpeg"
 msgstr "FFmpeg"
 
-#: src/views/Edit/Sources/AudioLoop.js:142
-#: src/views/Edit/Sources/VideoLoop.js:150
+#: src/views/Edit/Sources/AudioLoop.js:143
+#: src/views/Edit/Sources/VideoLoop.js:151
 msgid "File path"
 msgstr "Pot do datoteke"
 
@@ -1085,7 +1097,7 @@ msgstr "Zaključi"
 msgid "Fix size"
 msgstr "Določite velikost"
 
-#: src/views/Edit/Sources/VirtualVideo.js:182
+#: src/views/Edit/Sources/VirtualVideo.js:183
 msgid "Flags"
 msgstr "Zastave"
 
@@ -1097,7 +1109,7 @@ msgstr "Za Javascripts."
 msgid "For Stylesheets."
 msgstr "Za slogovne liste."
 
-#: src/views/Edit/Sources/Network.js:561
+#: src/views/Edit/Sources/Network.js:562
 msgid "Force input framerate"
 msgstr "Vsilite vhodno frekvenco sličic"
 
@@ -1122,13 +1134,13 @@ msgstr "Padci okvirjev"
 msgid "Frame is passed through (Passthrough)"
 msgstr "Okvir je posredovan (Passthrough)"
 
-#: src/views/Edit/Sources/Framebuffer.js:129
+#: src/views/Edit/Sources/Framebuffer.js:130
 msgid "Framebuffer"
 msgstr "Framebuffer"
 
 #: src/misc/coders/settings/Video.js:135
 #: src/misc/filters/video/Framerate.js:65
-#: src/views/Edit/Sources/Network.js:574
+#: src/views/Edit/Sources/Network.js:575
 msgid "Framerate"
 msgstr "Frammerate"
 
@@ -1140,13 +1152,13 @@ msgstr "Pretvarjanje hitrosti posnetkov (interpolacija posnetkov)"
 msgid "Framerate mode"
 msgstr "Način hitrosti posnetka"
 
-#: src/views/Edit/Sources/VirtualAudio.js:145
+#: src/views/Edit/Sources/VirtualAudio.js:146
 msgid "Frequency (Hz)"
 msgstr "Frekvenca (Hz)"
 
 #: src/views/Edit/index.js:418
 #: src/views/Edit/index.js:430
-#: src/views/Edit/Sources/Network.js:612
+#: src/views/Edit/Sources/Network.js:613
 #: src/views/Playersite.js:328
 #: src/views/Playersite.js:341
 #: src/views/Publication/Add.js:414
@@ -1158,8 +1170,8 @@ msgstr "Frekvenca (Hz)"
 #: src/views/Publication/Services/RTMP.js:181
 #: src/views/Publication/Services/RTSP.js:169
 #: src/views/Publication/Services/SRT.js:177
-#: src/views/Settings.js:1231
-#: src/views/Settings.js:1252
+#: src/views/Settings.js:1241
+#: src/views/Settings.js:1262
 msgid "General"
 msgstr "Splošno"
 
@@ -1189,7 +1201,7 @@ msgstr "Google Analytics ID"
 msgid "Google Analytics Tracker Name"
 msgstr "Google Analytics Tracker Name"
 
-#: src/views/Edit/Sources/V4L.js:154
+#: src/views/Edit/Sources/V4L.js:155
 #: src/views/Edit/Wizard/Sources/V4L.js:140
 msgid "Hardware device"
 msgstr "Strojna naprava"
@@ -1218,7 +1230,7 @@ msgstr "Izhod HLS"
 msgid "HLS server"
 msgstr "Strežnik HLS"
 
-#: src/views/Settings.js:1626
+#: src/views/Settings.js:1645
 msgid "HLS statistic for the In-memory storage"
 msgstr "Statistika HLS za shranjevanje v pomnilniku"
 
@@ -1230,31 +1242,31 @@ msgstr "Vodoravni flip"
 msgid "Hosted Restreamer interface"
 msgstr "Gostovani vmesnik Restreamer"
 
-#: src/views/Edit/Sources/Network.js:551
+#: src/views/Edit/Sources/Network.js:552
 msgid "HTTP and HTTPS"
 msgstr "HTTP in HTTPS"
 
-#: src/views/Settings.js:1418
+#: src/views/Settings.js:1437
 msgid "HTTP port"
 msgstr "Vrata HTTP"
 
-#: src/views/Settings.js:1448
+#: src/views/Settings.js:1467
 msgid "HTTPS (SSL/TLS)"
 msgstr "HTTPS (SSL/TLS)"
 
-#: src/views/Settings.js:1432
+#: src/views/Settings.js:1451
 msgid "HTTPS port"
 msgstr "Vrata HTTPS"
 
-#: src/views/Settings.js:1352
+#: src/views/Settings.js:1362
 msgid "Human readable name on the service."
 msgstr "Človeku berljivo ime storitve."
 
-#: src/views/Settings.js:2255
+#: src/views/Settings.js:2274
 msgid "If you changed the ports, it might be that Restreamer Core restarted already, but it is now available on a different port."
 msgstr "Če ste spremenili vrata, se je morda Restreamer Core že ponovno zagnal, vendar je zdaj na voljo na drugih vratih."
 
-#: src/views/Settings.js:2249
+#: src/views/Settings.js:2268
 msgid "If you enabled Let's Encrypt TLS it might take some time to acquire the certificates. Make sure that Restreamer Core is reachable via port 80 from the internet. Please check the console log of Restreamer Core."
 msgstr "Če ste omogočili funkcijo Let's Encrypt TLS, bo pridobivanje potrdil morda trajalo nekaj časa. Prepričajte se, da je Restreamer Core iz interneta dosegljiv prek vrat 80. Preverite dnevnik konzole Restreamer Core."
 
@@ -1262,7 +1274,7 @@ msgstr "Če ste omogočili funkcijo Let's Encrypt TLS, bo pridobivanje potrdil m
 msgid "iframe code"
 msgstr "koda iframe"
 
-#: src/views/Settings.js:1641
+#: src/views/Settings.js:1660
 msgid "Ignore IP ranges"
 msgstr "Ignoriranje območij IP"
 
@@ -1285,7 +1297,7 @@ msgid "In order to proceed anyways, you can provide <0>hints</0> about the avail
 msgstr ""
 
 #: src/misc/controls/HLS.js:67
-#: src/views/Settings.js:1693
+#: src/views/Settings.js:1712
 msgid "In-memory"
 msgstr "V pomnilniku"
 
@@ -1323,8 +1335,8 @@ msgstr "Vbrizgavanje 3"
 msgid "Inject 4"
 msgstr "Vbrizgavanje 4"
 
-#: src/views/Edit/Sources/Network.js:961
-#: src/views/Edit/Sources/Network.js:1055
+#: src/views/Edit/Sources/Network.js:962
+#: src/views/Edit/Sources/Network.js:1056
 #: src/views/Edit/Wizard/Sources/InternalRTMP.js:111
 #: src/views/Edit/Wizard/Sources/InternalSRT.js:111
 msgid "Input stream"
@@ -1362,11 +1374,11 @@ msgstr "Interval med ključnimi kadri (sekunde)"
 msgid "Layout"
 msgstr "Postavitev"
 
-#: src/views/Settings.js:1453
+#: src/views/Settings.js:1472
 msgid "Let's Encrypt certification"
 msgstr "Certificiranje Let's Encrypt"
 
-#: src/views/Settings.js:1461
+#: src/views/Settings.js:1480
 msgid "Let's Encrypt requires one or more public domain names and an accessible port 80/TCP."
 msgstr "Program Let's Encrypt zahteva eno ali več javnih domenskih imen in dostopna vrata 80/TCP."
 
@@ -1374,7 +1386,7 @@ msgstr "Program Let's Encrypt zahteva eno ali več javnih domenskih imen in dost
 msgid "Level"
 msgstr "Raven"
 
-#: src/views/Settings.js:2162
+#: src/views/Settings.js:2181
 msgid "Level of system protocol."
 msgstr "Raven sistemskega protokola."
 
@@ -1384,7 +1396,7 @@ msgstr "Raven sistemskega protokola."
 msgid "License"
 msgstr "Licenca"
 
-#: src/views/Edit/Sources/VirtualVideo.js:176
+#: src/views/Edit/Sources/VirtualVideo.js:177
 msgid "Life color"
 msgstr "Barva življenja"
 
@@ -1411,15 +1423,15 @@ msgstr "Povezava"
 msgid "Link, mouseover"
 msgstr "Povezava, premik z miško"
 
-#: src/views/Settings.js:1911
+#: src/views/Settings.js:1930
 msgid "List of file extensions not to cache (e.g. \".m3u8\"), one per line. Leave empty for none."
 msgstr "Seznam končnic datotek, ki jih ne želite predpomniti (npr. \".m3u8\"), po ena v vrstici. Pustite prazno za nobena."
 
-#: src/views/Settings.js:1896
+#: src/views/Settings.js:1915
 msgid "List of file extensions to cache (e.g. \".html\"), one per line. Leave empty to cache all file types."
 msgstr "Seznam končnic datotek za predpomnilnik (npr. \".html\"), po ena v vrstici. Pustite prazno, če želite predpomnilnik za vse vrste datotek."
 
-#: src/views/Settings.js:1649
+#: src/views/Settings.js:1668
 msgid "List of IP ranges in CIDR notation, e.g., 127.0.0.1/32, that the statistics will not record—one IP range per line. Leave empty to record all sessions."
 msgstr "Seznam območij IP v zapisu CIDR, npr. 127.0.0.1/32, ki jih statistika ne bo zabeležila - eno območje IP na vrstico. Pustite prazno, če želite beležiti vse seje."
 
@@ -1467,13 +1479,13 @@ msgstr "Prenos v živo v storitev Vimeo Live RTMP"
 msgid "Livesource ID"
 msgstr "ID življenjskega vira"
 
-#: src/views/Settings.js:2114
+#: src/views/Settings.js:2133
 msgid "Log level"
 msgstr "Raven dnevnika"
 
 #: src/misc/modals/Process.js:153
-#: src/views/Settings.js:1241
-#: src/views/Settings.js:2090
+#: src/views/Settings.js:1251
+#: src/views/Settings.js:2109
 msgid "Logging"
 msgstr "Prijava"
 
@@ -1496,7 +1508,7 @@ msgstr "Prijava ni uspela: {0}"
 msgid "Login failed: Couldn't load API details"
 msgstr "Prijava ni uspela: Ni bilo mogoče naložiti podrobnosti API"
 
-#: src/views/Settings.js:1539
+#: src/views/Settings.js:1558
 msgid "Login/JWT authorization"
 msgstr "Prijava/JWT avtorizacija"
 
@@ -1508,8 +1520,8 @@ msgstr "Logotip"
 msgid "Logout"
 msgstr "Odjava"
 
-#: src/views/Edit/Sources/AudioLoop.js:194
-#: src/views/Edit/Sources/VideoLoop.js:202
+#: src/views/Edit/Sources/AudioLoop.js:195
+#: src/views/Edit/Sources/VideoLoop.js:203
 msgid "Loop"
 msgstr "Zanka"
 
@@ -1562,19 +1574,19 @@ msgstr "Označeni okvirji"
 msgid "Master playlist (increases browser/client compatibility)"
 msgstr "Glavni seznam predvajanja (poveča združljivost brskalnikov/odjemalcev)"
 
-#: src/views/Settings.js:1841
+#: src/views/Settings.js:1860
 msgid "Maximum allowed cache size, 0 for unlimited."
 msgstr "Največja dovoljena velikost predpomnilnika, 0 za neomejeno."
 
-#: src/views/Settings.js:1749
+#: src/views/Settings.js:1768
 msgid "Maximum allowed megabytes of RAM for /memfs, 0 for unlimited."
 msgstr "Največji dovoljeni megabajti pomnilnika RAM za /memfs, 0 za neomejeno."
 
-#: src/views/Settings.js:1794
+#: src/views/Settings.js:1813
 msgid "Maximum allowed megabytes to consume from hard disk. 0 for unlimited."
 msgstr "Največja dovoljena poraba megabajtov s trdega diska. 0 za neomejeno."
 
-#: src/views/Settings.js:1508
+#: src/views/Settings.js:1527
 msgid "Maximum bandwidth Mbit/s"
 msgstr "Največja pasovna širina Mbit/s"
 
@@ -1582,34 +1594,34 @@ msgstr "Največja pasovna širina Mbit/s"
 msgid "Maximum delay in milliseconds."
 msgstr "Največja zamuda v milisekundah."
 
-#: src/views/Settings.js:1861
+#: src/views/Settings.js:1880
 msgid "Maximum file size (Megabytes)"
 msgstr "Največja velikost datoteke (v megabajtih)"
 
-#: src/views/Settings.js:1881
+#: src/views/Settings.js:1900
 msgid "Maximum file size to put in cache."
 msgstr "Največja velikost datoteke, ki jo je treba shraniti v predpomnilnik."
 
-#: src/views/Settings.js:2201
+#: src/views/Settings.js:2220
 msgid "Maximum log histroy"
 msgstr "Največji histroj dnevnika"
 
-#: src/views/Settings.js:2168
 #: src/views/Settings.js:2187
+#: src/views/Settings.js:2206
 msgid "Maximum log lines"
 msgstr "Največje število vrstic dnevnika"
 
-#: src/views/Settings.js:1741
-#: src/views/Settings.js:1786
-#: src/views/Settings.js:1821
+#: src/views/Settings.js:1760
+#: src/views/Settings.js:1805
+#: src/views/Settings.js:1840
 msgid "Maximum size (Megabytes)"
 msgstr "Največja velikost (v megabajtih)"
 
-#: src/views/Settings.js:1658
+#: src/views/Settings.js:1677
 msgid "Maximum viewer idle time (Seconds)"
 msgstr "Najdaljši čas mirovanja gledalca (sekunde)"
 
-#: src/views/Settings.js:1491
+#: src/views/Settings.js:1510
 msgid "Maximum viewers"
 msgstr "Največ gledalcev"
 
@@ -1639,11 +1651,11 @@ msgstr "Meta informacije"
 msgid "Metadata"
 msgstr "Metapodatki"
 
-#: src/views/Edit/Sources/Network.js:639
+#: src/views/Edit/Sources/Network.js:640
 msgid "Mininum {0}, default {1}"
 msgstr "Mininum {0}, privzeto {1}"
 
-#: src/views/Edit/Sources/VirtualVideo.js:158
+#: src/views/Edit/Sources/VirtualVideo.js:159
 msgid "Mold"
 msgstr "Plesni"
 
@@ -1653,7 +1665,7 @@ msgstr "Plesni"
 msgid "More about licenses here"
 msgstr "Več o licencah tukaj"
 
-#: src/views/Settings.js:1321
+#: src/views/Settings.js:1331
 msgid "More about the service"
 msgstr "Več o storitvi"
 
@@ -1665,11 +1677,11 @@ msgstr "Več o avtorskih pravicah Twitterja <0>tukaj</0>."
 msgid "More about YouTube's copyright <0>here</0>."
 msgstr "Več o avtorskih pravicah v YouTubu <0>tukaj</0>."
 
-#: src/views/Settings.js:1833
+#: src/views/Settings.js:1852
 msgid "Must be larger than maximum file size in cache."
 msgstr "Mora biti večja od največje velikosti datoteke v predpomnilniku."
 
-#: src/views/Settings.js:1873
+#: src/views/Settings.js:1892
 msgid "Must be smaller than maximum cache size."
 msgstr "Mora biti manjši od največje velikosti predpomnilnika."
 
@@ -1693,7 +1705,7 @@ msgstr "Utišajte desno stran"
 #: src/misc/controls/Metadata.js:76
 #: src/misc/controls/Metadata.js:98
 #: src/views/Playersite.js:521
-#: src/views/Settings.js:1344
+#: src/views/Settings.js:1354
 msgid "Name"
 msgstr "Ime"
 
@@ -1701,12 +1713,12 @@ msgstr "Ime"
 msgid "Name for the template. If the name already exists, it will be overwritten."
 msgstr "Ime predloge. Če ime že obstaja, se prepiše."
 
-#: src/views/Settings.js:1235
-#: src/views/Settings.js:1391
+#: src/views/Settings.js:1245
+#: src/views/Settings.js:1401
 msgid "Network"
 msgstr "Omrežje"
 
-#: src/views/Edit/Sources/Network.js:1190
+#: src/views/Edit/Sources/Network.js:1191
 #: src/views/Edit/Wizard/Sources/Network.js:123
 msgid "Network source"
 msgstr "Vir omrežja"
@@ -1730,7 +1742,7 @@ msgstr "Naslednji: Nastavitev videoposnetka"
 msgid "No"
 msgstr "Ne"
 
-#: src/views/Edit/Sources/NoAudio.js:45
+#: src/views/Edit/Sources/NoAudio.js:46
 #: src/views/Edit/Wizard/Audio.js:98
 msgid "No audio"
 msgstr "Brez zvoka"
@@ -1773,16 +1785,16 @@ msgstr "Brez videoposnetka"
 msgid "No video stream available"
 msgstr "Video tok ni na voljo"
 
-#: src/views/Settings.js:1337
+#: src/views/Settings.js:1347
 msgid "Node ID"
 msgstr "ID vozlišča"
 
-#: src/views/Edit/Sources/VirtualAudio.js:90
+#: src/views/Edit/Sources/VirtualAudio.js:91
 msgid "Noise"
 msgstr "Hrup"
 
 #: src/misc/filters/video/Scale.js:45
-#: src/views/Edit/Sources/AVFoundation.js:145
+#: src/views/Edit/Sources/AVFoundation.js:146
 #: src/views/Edit/Summary.js:31
 #: src/views/Edit/Summary.js:107
 #: src/views/Edit/Wizard/Sources/AVFoundation.js:98
@@ -1794,12 +1806,12 @@ msgstr "Ni"
 msgid "Notes"
 msgstr "Opombe"
 
-#: src/views/Settings.js:2176
 #: src/views/Settings.js:2195
+#: src/views/Settings.js:2214
 msgid "Number of log lines to keep."
 msgstr "Število vrstic dnevnika, ki jih želite ohraniti."
 
-#: src/views/Settings.js:2209
+#: src/views/Settings.js:2228
 msgid "Number of logs to keep for each process."
 msgstr "Število dnevnikov, ki se hranijo za vsak proces."
 
@@ -1819,14 +1831,14 @@ msgstr "Število ploščic za kodiranje."
 msgid "Number of tiles rows to encode with."
 msgstr "Število vrstic ploščic za kodiranje."
 
-#: src/views/Edit/Sources/AudioLoop.js:168
-#: src/views/Edit/Sources/VideoLoop.js:176
+#: src/views/Edit/Sources/AudioLoop.js:169
+#: src/views/Edit/Sources/VideoLoop.js:177
 #: src/views/Playersite.js:854
 #: src/views/Publication/Player.js:567
 msgid "OK"
 msgstr "V REDU"
 
-#: src/views/Settings.js:1613
+#: src/views/Settings.js:1632
 msgid "One referrer per line, e.g. http://www.example.com"
 msgstr "En referer v vsaki vrstici, npr. http://www.example.com"
 
@@ -1843,15 +1855,15 @@ msgid "Pan"
 msgstr "Pan"
 
 #: src/views/Publication/Services/Core.js:238
-#: src/views/Settings.js:2064
+#: src/views/Settings.js:2083
 msgid "Passphrase"
 msgstr "Passphrase"
 
-#: src/views/Settings.js:2081
+#: src/views/Settings.js:2100
 msgid "Passphrase for SRT encryption."
 msgstr "geslo za šifriranje SRT."
 
-#: src/views/Settings.js:2073
+#: src/views/Settings.js:2092
 msgid "Passphrase must be between 10 and 79 characters long"
 msgstr "geslo mora biti dolgo od 10 do 79 znakov."
 
@@ -1859,7 +1871,7 @@ msgstr "geslo mora biti dolgo od 10 do 79 znakov."
 msgid "Passthrough (copy) should only be disabled if necessary. Each encoding requires additional CPU/GPU resources."
 msgstr "Prepust (kopiranje) lahko onemogočite le, če je to potrebno. Vsako kodiranje zahteva dodatne vire CPU/GPU."
 
-#: src/views/Edit/Sources/Network.js:805
+#: src/views/Edit/Sources/Network.js:806
 #: src/views/Edit/Wizard/Sources/Network.js:97
 #: src/views/Login.js:282
 #: src/views/Publication/Services/Akamai.js:134
@@ -1869,26 +1881,26 @@ msgstr "Prepust (kopiranje) lahko onemogočite le, če je to potrebno. Vsako kod
 #: src/views/Publication/Services/Red5.js:157
 #: src/views/Publication/Services/RTSP.js:156
 #: src/views/Publication/Services/WOWZA.js:178
-#: src/views/Settings.js:1569
-#: src/views/Settings.js:1727
+#: src/views/Settings.js:1588
+#: src/views/Settings.js:1746
 msgid "Password"
 msgstr "Geslo"
 
-#: src/views/Settings.js:1575
-#: src/views/Settings.js:1735
+#: src/views/Settings.js:1594
+#: src/views/Settings.js:1754
 msgid "Password for authorization."
 msgstr "Geslo za avtorizacijo."
 
-#: src/views/Edit/Sources/Network.js:810
+#: src/views/Edit/Sources/Network.js:811
 #: src/views/Edit/Wizard/Sources/Network.js:103
 msgid "Password for the device."
 msgstr "Geslo za napravo."
 
-#: src/views/Settings.js:1671
+#: src/views/Settings.js:1690
 msgid "Persist viewer statistics"
 msgstr "Ohranite statistiko gledalcev"
 
-#: src/views/Edit/Sources/VirtualAudio.js:112
+#: src/views/Edit/Sources/VirtualAudio.js:113
 msgid "pink"
 msgstr "roza"
 
@@ -1909,8 +1921,8 @@ msgid "Platforms"
 msgstr "Platforme"
 
 #: src/views/Publication/Player.js:384
-#: src/views/Settings.js:1237
-#: src/views/Settings.js:1584
+#: src/views/Settings.js:1247
+#: src/views/Settings.js:1603
 msgid "Playback"
 msgstr "Predvajanje"
 
@@ -1970,7 +1982,7 @@ msgstr "Preverite <0>dnevnik procesa</0>"
 msgid "Please contact the operator of the service and check what happens."
 msgstr "Obrnite se na operaterja storitve in preverite, kaj se dogaja."
 
-#: src/views/Settings.js:1474
+#: src/views/Settings.js:1493
 msgid "Please enter your email address to signify agreement with the Let's Encrypt CA's terms of service and to be notified in case of issues."
 msgstr "Vnesite svoj e-poštni naslov, da se strinjate s pogoji uporabe storitve Let's Encrypt CA in da boste obveščeni v primeru težav."
 
@@ -1983,8 +1995,8 @@ msgstr "Vnesite svoj e-poštni naslov, da se strinjate s pogoji uporabe storitve
 msgid "Please get in touch with the operator of the service and check what happens."
 msgstr "Stopite v stik z operaterjem storitve in preverite, kaj se bo zgodilo."
 
-#: src/views/Edit/Sources/AudioLoop.js:84
-#: src/views/Edit/Sources/VideoLoop.js:92
+#: src/views/Edit/Sources/AudioLoop.js:85
+#: src/views/Edit/Sources/VideoLoop.js:93
 #: src/views/Playersite.js:220
 #: src/views/Publication/Player.js:195
 msgid "Please select a file to upload."
@@ -2002,7 +2014,7 @@ msgstr "Počakajte. Podatki o toku sonde ..."
 msgid "Please wait. Setting up the stream ..."
 msgstr "Počakajte. Nastavitev toka ..."
 
-#: src/views/Settings.js:2038
+#: src/views/Settings.js:2057
 msgid "Port"
 msgstr "Pristanišče"
 
@@ -2032,19 +2044,19 @@ msgstr "Primarni tok"
 msgid "Primary stream key"
 msgstr "Ključ primarnega toka"
 
-#: src/views/Edit/Sources/ALSA.js:136
-#: src/views/Edit/Sources/AudioLoop.js:155
-#: src/views/Edit/Sources/AVFoundation.js:201
-#: src/views/Edit/Sources/Framebuffer.js:110
-#: src/views/Edit/Sources/Network.js:822
-#: src/views/Edit/Sources/Network.js:904
-#: src/views/Edit/Sources/Network.js:985
-#: src/views/Edit/Sources/Network.js:1079
-#: src/views/Edit/Sources/Raspicam.js:125
-#: src/views/Edit/Sources/V4L.js:134
-#: src/views/Edit/Sources/VideoLoop.js:163
-#: src/views/Edit/Sources/VirtualAudio.js:169
-#: src/views/Edit/Sources/VirtualVideo.js:188
+#: src/views/Edit/Sources/ALSA.js:137
+#: src/views/Edit/Sources/AudioLoop.js:156
+#: src/views/Edit/Sources/AVFoundation.js:202
+#: src/views/Edit/Sources/Framebuffer.js:111
+#: src/views/Edit/Sources/Network.js:823
+#: src/views/Edit/Sources/Network.js:905
+#: src/views/Edit/Sources/Network.js:986
+#: src/views/Edit/Sources/Network.js:1080
+#: src/views/Edit/Sources/Raspicam.js:126
+#: src/views/Edit/Sources/V4L.js:135
+#: src/views/Edit/Sources/VideoLoop.js:164
+#: src/views/Edit/Sources/VirtualAudio.js:170
+#: src/views/Edit/Sources/VirtualVideo.js:189
 msgid "Probe"
 msgstr "Sonda"
 
@@ -2088,7 +2100,7 @@ msgstr "Obdelava in nadzor"
 msgid "Profile"
 msgstr "Profil"
 
-#: src/views/Edit/Sources/Network.js:856
+#: src/views/Edit/Sources/Network.js:857
 #: src/views/Publication/Services/Akamai.js:144
 #: src/views/Publication/Services/Akamai.js:182
 #: src/views/Publication/Services/Azure.js:89
@@ -2119,8 +2131,8 @@ msgid "Protocols"
 msgstr "Protokoli"
 
 #: src/views/Settings.js:1401
-msgid "Public domain/s"
-msgstr "Javna domena/e"
+#~ msgid "Public domain/s"
+#~ msgstr "Javna domena/e"
 
 #: src/views/Publication/Edit.js:117
 #: src/views/Publication/Edit.js:127
@@ -2135,11 +2147,11 @@ msgstr "Shranjene nastavitve spletnega mesta objave"
 msgid "Publications"
 msgstr "Publikacije"
 
-#: src/views/Edit/Sources/Network.js:1154
+#: src/views/Edit/Sources/Network.js:1155
 msgid "Pull Mode"
 msgstr "Način vlečenja"
 
-#: src/views/Edit/Sources/Network.js:1153
+#: src/views/Edit/Sources/Network.js:1154
 msgid "Pull or recieve the data:"
 msgstr "Izvlecite ali prejmite podatke:"
 
@@ -2154,7 +2166,7 @@ msgstr "QP"
 msgid "Quality"
 msgstr "Kakovost"
 
-#: src/views/Edit/Sources/Raspicam.js:144
+#: src/views/Edit/Sources/Raspicam.js:145
 #: src/views/Edit/Wizard/Sources/Raspicam.js:117
 msgid "Raspberry Pi camera"
 msgstr "Kamera Raspberry Pi"
@@ -2166,7 +2178,7 @@ msgstr "Kamera Raspberry Pi"
 msgid "Rate control"
 msgstr "Nadzor hitrosti"
 
-#: src/views/Edit/Sources/VirtualVideo.js:161
+#: src/views/Edit/Sources/VirtualVideo.js:162
 msgid "Ratio"
 msgstr "Razmerje"
 
@@ -2174,11 +2186,11 @@ msgstr "Razmerje"
 msgid "rav1e Parameters"
 msgstr "rav1e Parametri"
 
-#: src/views/Edit/Sources/Network.js:556
+#: src/views/Edit/Sources/Network.js:557
 msgid "Read input at native speed"
 msgstr "Branje vhodnih podatkov z izvirno hitrostjo"
 
-#: src/views/Edit/Sources/Network.js:1155
+#: src/views/Edit/Sources/Network.js:1156
 msgid "Receive Mode"
 msgstr "Način sprejema"
 
@@ -2198,7 +2210,7 @@ msgstr "Zakasnitev ponovne povezave (sekunde)"
 msgid "Reconnecting in {0}s"
 msgstr "Ponovno povezovanje v {0}s"
 
-#: src/views/Settings.js:2246
+#: src/views/Settings.js:2265
 msgid "Reconnecting to Restreamer Core failed for the last {RETRIES} seconds."
 msgstr "Ponovno vzpostavljanje povezave z jedrom Restreamer Core v zadnjih {RETRIES} sekundah ni uspelo."
 
@@ -2206,12 +2218,12 @@ msgstr "Ponovno vzpostavljanje povezave z jedrom Restreamer Core v zadnjih {RETR
 msgid "Reconnecting to Restreamer Core failed."
 msgstr "Ponovno vzpostavljanje povezave z jedrom Restreamer Core ni uspelo."
 
-#: src/views/Edit/Sources/ALSA.js:122
-#: src/views/Edit/Sources/AVFoundation.js:181
-#: src/views/Edit/Sources/Network.js:965
-#: src/views/Edit/Sources/Network.js:1059
-#: src/views/Edit/Sources/Raspicam.js:111
-#: src/views/Edit/Sources/V4L.js:120
+#: src/views/Edit/Sources/ALSA.js:123
+#: src/views/Edit/Sources/AVFoundation.js:182
+#: src/views/Edit/Sources/Network.js:966
+#: src/views/Edit/Sources/Network.js:1060
+#: src/views/Edit/Sources/Raspicam.js:112
+#: src/views/Edit/Sources/V4L.js:121
 #: src/views/Edit/Wizard/Sources/AVFoundation.js:135
 #: src/views/Edit/Wizard/Sources/InternalRTMP.js:115
 #: src/views/Edit/Wizard/Sources/InternalSRT.js:115
@@ -2233,7 +2245,7 @@ msgid "Register user"
 msgstr "Registracija uporabnika"
 
 #: src/views/Password.js:178
-#: src/views/Settings.js:2266
+#: src/views/Settings.js:2285
 msgid "Reload"
 msgstr "Ponovno polnjenje"
 
@@ -2245,11 +2257,11 @@ msgstr ""
 #~ msgid "Remove Stream"
 #~ msgstr ""
 
-#: src/views/Settings.js:1754
+#: src/views/Settings.js:1773
 msgid "Remove the oldest entries if the /memfs is full"
 msgstr "Odstranite najstarejše vnose, če je /memfs poln"
 
-#: src/views/Settings.js:1942
+#: src/views/Settings.js:1961
 msgid "Requires activation"
 msgstr "Zahteva aktivacijo"
 
@@ -2261,28 +2273,28 @@ msgstr "Ponastavitev logotipa"
 msgid "Reset poster"
 msgstr "Ponastavitev plakata"
 
-#: src/views/Settings.js:1300
-#: src/views/Settings.js:2283
-#: src/views/Settings.js:2296
-#: src/views/Settings.js:2305
+#: src/views/Settings.js:1310
+#: src/views/Settings.js:2302
+#: src/views/Settings.js:2315
+#: src/views/Settings.js:2324
 msgid "Restart"
 msgstr "Ponovni zagon"
 
-#: src/views/Settings.js:2274
+#: src/views/Settings.js:2293
 msgid "Restart required"
 msgstr "Potreben ponovni zagon"
 
 #: src/views/Password.js:155
-#: src/views/Settings.js:2234
+#: src/views/Settings.js:2253
 msgid "Restarting"
 msgstr "Ponovni zagon spletne strani"
 
 #: src/views/Password.js:160
-#: src/views/Settings.js:2239
+#: src/views/Settings.js:2258
 msgid "Restarting Restreamer Core ..."
 msgstr "Ponovni zagon jedra Restreamerja ..."
 
-#: src/views/Settings.js:1108
+#: src/views/Settings.js:1118
 msgid "Restarting the application failed."
 msgstr "Ponovni zagon aplikacije ni uspel."
 
@@ -2290,7 +2302,7 @@ msgstr "Ponovni zagon aplikacije ni uspel."
 msgid "Restreamer instructions"
 msgstr "Navodila za ponovno snemanje"
 
-#: src/views/Settings.js:1328
+#: src/views/Settings.js:1338
 msgid "Restreamer Service"
 msgstr "Storitev ponastavljanja"
 
@@ -2300,11 +2312,11 @@ msgstr "Pridobivanje podatkov o toku ..."
 
 #: src/views/Edit/Wizard/Error.js:26
 #: src/views/Invalid.js:43
-#: src/views/Settings.js:1209
+#: src/views/Settings.js:1219
 msgid "Retry"
 msgstr "Ponovitev"
 
-#: src/views/Edit/Sources/VirtualVideo.js:118
+#: src/views/Edit/Sources/VirtualVideo.js:119
 msgid "RGB test pattern"
 msgstr "Preskusni vzorec RGB"
 
@@ -2313,12 +2325,12 @@ msgid "Rotate"
 msgstr "Obračanje"
 
 #: src/views/Main/index.js:415
-#: src/views/Settings.js:1239
-#: src/views/Settings.js:1920
+#: src/views/Settings.js:1249
+#: src/views/Settings.js:1939
 msgid "RTMP"
 msgstr "RTMP"
 
-#: src/views/Settings.js:1997
+#: src/views/Settings.js:2016
 msgid "RTMP app for publishing."
 msgstr "Aplikacija RTMP za objavo."
 
@@ -2326,45 +2338,45 @@ msgstr "Aplikacija RTMP za objavo."
 msgid "RTMP output"
 msgstr "Izhod RTMP"
 
-#: src/views/Settings.js:1962
+#: src/views/Settings.js:1981
 msgid "RTMP Port"
 msgstr "Pristanišče RTMP"
 
 #: src/views/Edit/Wizard/Sources/InternalRTMP.js:154
-#: src/views/Settings.js:1925
+#: src/views/Settings.js:1944
 msgid "RTMP server"
 msgstr "Strežnik RTMP"
 
-#: src/views/Edit/Sources/Network.js:924
+#: src/views/Edit/Sources/Network.js:925
 #: src/views/Edit/Wizard/Sources/InternalRTMP.js:74
 msgid "RTMP server is not enabled"
 msgstr "Strežnik RTMP ni omogočen"
 
-#: src/views/Settings.js:1970
+#: src/views/Settings.js:1989
 msgid "RTMP server listen address."
 msgstr "Naslov za poslušanje strežnika RTMP."
 
-#: src/views/Settings.js:2010
+#: src/views/Settings.js:2029
 msgid "RTMP token for publishing and playing. The token is the value of the URL query parameter 'token.'"
 msgstr "žeton RTMP za objavo in predvajanje. Token je vrednost parametra poizvedbe URL 'token'."
 
-#: src/views/Settings.js:1976
+#: src/views/Settings.js:1995
 msgid "RTMPS Port"
 msgstr "Pristanišče RTMPS"
 
-#: src/views/Settings.js:1933
+#: src/views/Settings.js:1952
 msgid "RTMPS server"
 msgstr "Strežnik RTMPS"
 
-#: src/views/Settings.js:1984
+#: src/views/Settings.js:2003
 msgid "RTMPS server listen address."
 msgstr "Naslov za poslušanje strežnika RTMPS."
 
-#: src/views/Edit/Sources/Network.js:527
+#: src/views/Edit/Sources/Network.js:528
 msgid "RTSP"
 msgstr "RTSP"
 
-#: src/views/Edit/Sources/VirtualVideo.js:155
+#: src/views/Edit/Sources/VirtualVideo.js:156
 msgid "Rule"
 msgstr "Pravilo"
 
@@ -2380,12 +2392,12 @@ msgstr "Vzorčenje"
 #: src/views/Publication/Add.js:567
 #: src/views/Publication/Edit.js:601
 #: src/views/Publication/Player.js:542
-#: src/views/Settings.js:2224
+#: src/views/Settings.js:2243
 msgid "Save"
 msgstr "Shrani"
 
 #: src/misc/filters/video/Scale.js:43
-#: src/views/Edit/Sources/VirtualVideo.js:148
+#: src/views/Edit/Sources/VirtualVideo.js:149
 msgid "Scale"
 msgstr "Lestvica"
 
@@ -2395,7 +2407,7 @@ msgstr "Lestvica"
 msgid "Scale size"
 msgstr "Velikost lestvice"
 
-#: src/views/Settings.js:1855
+#: src/views/Settings.js:1874
 msgid "Seconds to keep files in cache."
 msgstr "Sekunde za shranjevanje datotek v predpomnilniku."
 
@@ -2411,7 +2423,7 @@ msgstr "Sekunde do zaključka procesa, ki je bil zaustavljen."
 msgid "Seconds until the snapshot/thumbnail of the video source is updated."
 msgstr "Sekunde do posodobitve posnetka/malenkosti vira videoposnetka."
 
-#: src/views/Settings.js:1589
+#: src/views/Settings.js:1608
 msgid "Security"
 msgstr "Varnost"
 
@@ -2436,18 +2448,18 @@ msgstr "Segment bo po preteku tega časa prekinjen na naslednjem ključnem okvir
 msgid "Segmentation"
 msgstr "Segmentacija"
 
-#: src/views/Edit/Sources/ALSA.js:108
-#: src/views/Edit/Sources/AVFoundation.js:172
-#: src/views/Edit/Sources/Framebuffer.js:99
-#: src/views/Edit/Sources/Raspicam.js:105
-#: src/views/Edit/Sources/V4L.js:106
+#: src/views/Edit/Sources/ALSA.js:109
+#: src/views/Edit/Sources/AVFoundation.js:173
+#: src/views/Edit/Sources/Framebuffer.js:100
+#: src/views/Edit/Sources/Raspicam.js:106
+#: src/views/Edit/Sources/V4L.js:107
 #: src/views/Edit/Wizard/Sources/AVFoundation.js:120
 #: src/views/Edit/Wizard/Sources/Raspicam.js:95
 #: src/views/Edit/Wizard/Sources/V4L.js:114
 msgid "Select a device:"
 msgstr "Izberite napravo:"
 
-#: src/views/Edit/Sources/VirtualAudio.js:84
+#: src/views/Edit/Sources/VirtualAudio.js:85
 msgid "Select audio source:"
 msgstr "Izberite vir zvoka:"
 
@@ -2456,11 +2468,11 @@ msgstr "Izberite vir zvoka:"
 msgid "Select RTMP or SRT (if enabled) for less latency."
 msgstr "Izberite RTMP ali SRT (če je omogočeno) za manjšo zakasnitev."
 
-#: src/views/Edit/Sources/VirtualVideo.js:114
+#: src/views/Edit/Sources/VirtualVideo.js:115
 msgid "Select source ..."
 msgstr "Izberite vir ..."
 
-#: src/views/Edit/Sources/VirtualVideo.js:108
+#: src/views/Edit/Sources/VirtualVideo.js:109
 msgid "Select video source:"
 msgstr "Izberite vir videoposnetka:"
 
@@ -2488,18 +2500,18 @@ msgstr "Izbrani kanal"
 msgid "Selection"
 msgstr "Izbor"
 
-#: src/views/Settings.js:1284
+#: src/views/Settings.js:1294
 msgid "Send anonymous metrics (helps us for future development)"
 msgstr "Pošljite anonimne metrike (pomagajo nam pri prihodnjem razvoju)"
 
-#: src/views/Edit/Sources/Network.js:954
-#: src/views/Edit/Sources/Network.js:1048
+#: src/views/Edit/Sources/Network.js:955
+#: src/views/Edit/Sources/Network.js:1049
 #: src/views/Edit/Wizard/Sources/InternalRTMP.js:102
 #: src/views/Edit/Wizard/Sources/InternalSRT.js:102
 msgid "Send stream to address ..."
 msgstr "Pošlji tok na naslov ..."
 
-#: src/views/Edit/Sources/Network.js:893
+#: src/views/Edit/Sources/Network.js:894
 #: src/views/Edit/Wizard/Sources/InternalHLS.js:48
 msgid "Send stream to this address:"
 msgstr "Pošljite tok na ta naslov:"
@@ -2521,8 +2533,8 @@ msgstr "URL strežnika"
 
 #: src/Header.js:257
 #: src/views/Login.js:246
-#: src/views/Settings.js:1233
-#: src/views/Settings.js:1314
+#: src/views/Settings.js:1243
+#: src/views/Settings.js:1324
 msgid "Service"
 msgstr "Storitev"
 
@@ -2531,7 +2543,7 @@ msgstr "Storitev"
 msgid "Service name"
 msgstr "Ime storitve"
 
-#: src/views/Settings.js:1365
+#: src/views/Settings.js:1375
 msgid "Service token for monitoring."
 msgstr "Storitveni žeton za spremljanje."
 
@@ -2543,35 +2555,35 @@ msgstr "Seje"
 msgid "Set the rav1e configuration using a :-separated list of key=value parameters."
 msgstr "Nastavitev konfiguracije rav1e z uporabo :-razdeljenega seznama parametrov ključ=vrednost."
 
-#: src/views/Settings.js:1516
+#: src/views/Settings.js:1535
 msgid "Sets a bandwidth limit in Mbit per second for outgoing HLS data transfer. All services, such as RTMP and outgoing processes, are included in the calculation. If the bandwidth is exceeded, HLS viewers receive the HTTP status code 509 (Bandwidth Limit Exceeded). 0 is unlimited."
 msgstr "Nastavi omejitev pasovne širine v Mbit na sekundo za izhodni prenos podatkov HLS. V izračun so vključene vse storitve, kot so RTMP in odhodni procesi. Če je pasovna širina presežena, gledalci HLS prejmejo kodo stanja HTTP 509 (Presežena omejitev pasovne širine). 0 pomeni neomejeno."
 
-#: src/views/Settings.js:1499
+#: src/views/Settings.js:1518
 msgid "Sets a viewer limit for HLS sessions. If the limit is exceeded, HLS viewers receive the HTTP status code 509 (Bandwidth Limit Exceeded). 0 is unlimited."
 msgstr "Nastavi omejitev gledalcev za seje HLS. Če je omejitev presežena, gledalci HLS prejmejo kodo stanja HTTP 509 (omejitev pasovne širine presežena). 0 pomeni neomejeno."
 
-#: src/views/Settings.js:1319
+#: src/views/Settings.js:1329
 msgid "Setting for connection to the service."
 msgstr "Nastavitev za povezavo s storitvijo."
 
-#: src/views/Settings.js:1219
+#: src/views/Settings.js:1229
 msgid "Settings"
 msgstr "Nastavitve"
 
-#: src/views/Settings.js:1221
+#: src/views/Settings.js:1231
 msgid "Settings (expert mode)"
 msgstr "Nastavitve (strokovni način)"
 
-#: src/views/Settings.js:1770
+#: src/views/Settings.js:1789
 msgid "Settings for /data path. The access is protected by"
 msgstr "Nastavitve za pot /data. Dostop je zaščiten z"
 
-#: src/views/Settings.js:1696
+#: src/views/Settings.js:1715
 msgid "Settings for /memfs path."
 msgstr "Nastavitve za pot /memfs."
 
-#: src/views/Settings.js:1051
+#: src/views/Settings.js:1061
 msgid "Settings saved. All changes will be applied after restarting the application."
 msgstr "Shranjene nastavitve. Vse spremembe se bodo uporabile po ponovnem zagonu aplikacije."
 
@@ -2587,7 +2599,7 @@ msgstr "Prikaže referenco na projekt."
 msgid "Sign up (free)"
 msgstr "Prijavite se (brezplačno)"
 
-#: src/views/Edit/Sources/VirtualAudio.js:89
+#: src/views/Edit/Sources/VirtualAudio.js:90
 msgid "Silence"
 msgstr "Tišina"
 
@@ -2595,7 +2607,7 @@ msgstr "Tišina"
 msgid "Silence Audio"
 msgstr "Tišina zvoka"
 
-#: src/views/Edit/Sources/VirtualAudio.js:91
+#: src/views/Edit/Sources/VirtualAudio.js:92
 msgid "Sine"
 msgstr "Sine"
 
@@ -2616,7 +2628,7 @@ msgstr "Posnetek"
 msgid "Social-login (OAuth2, 2FA)"
 msgstr "Prijava v družabnem omrežju (OAuth2, 2FA)"
 
-#: src/views/Edit/Sources/Network.js:540
+#: src/views/Edit/Sources/Network.js:541
 msgid "Socket timeout (microseconds)"
 msgstr "Časovna omejitev vtičnice (mikrosekunde)"
 
@@ -2625,8 +2637,8 @@ msgid "Software"
 msgstr "Programska oprema"
 
 #: src/misc/controls/Source.js:74
-#: src/views/Edit/Sources/VirtualAudio.js:88
-#: src/views/Edit/Sources/VirtualVideo.js:112
+#: src/views/Edit/Sources/VirtualAudio.js:89
+#: src/views/Edit/Sources/VirtualVideo.js:113
 #: src/views/Publication/Add.js:475
 #: src/views/Publication/Edit.js:515
 msgid "Source"
@@ -2648,8 +2660,8 @@ msgid "Speed Preset"
 msgstr "Prednastavitev hitrosti"
 
 #: src/views/Main/index.js:425
-#: src/views/Settings.js:1240
-#: src/views/Settings.js:2019
+#: src/views/Settings.js:1250
+#: src/views/Settings.js:2038
 msgid "SRT"
 msgstr "SRT"
 
@@ -2658,20 +2670,20 @@ msgid "SRT output"
 msgstr "Izhod SRT"
 
 #: src/views/Edit/Wizard/Sources/InternalSRT.js:152
-#: src/views/Settings.js:2024
+#: src/views/Settings.js:2043
 msgid "SRT server"
 msgstr "Strežnik SRT"
 
-#: src/views/Edit/Sources/Network.js:1018
+#: src/views/Edit/Sources/Network.js:1019
 #: src/views/Edit/Wizard/Sources/InternalSRT.js:74
 msgid "SRT server is not enabled"
 msgstr "Strežnik SRT ni omogočen"
 
-#: src/views/Settings.js:2046
+#: src/views/Settings.js:2065
 msgid "SRT server listen address."
 msgstr "Naslov za poslušanje strežnika SRT."
 
-#: src/views/Settings.js:2059
+#: src/views/Settings.js:2078
 msgid "SRT token for publishing and playing. The token is the value of the streamid parameter 'token.'"
 msgstr "Žeton SRT za objavo in predvajanje. Token je vrednost parametra streamid 'token'."
 
@@ -2679,21 +2691,21 @@ msgstr "Žeton SRT za objavo in predvajanje. Token je vrednost parametra streami
 msgid "Stale timeout (seconds)"
 msgstr "Časovna omejitev za zastaranje (sekunde)"
 
-#: src/views/Edit/Sources/Network.js:717
+#: src/views/Edit/Sources/Network.js:718
 msgid "start_at_zero"
 msgstr "start_at_zero"
 
-#: src/views/Settings.js:1621
+#: src/views/Settings.js:1640
 msgid "Statistics"
 msgstr "Statistika"
 
 #: src/misc/controls/HLS.js:65
-#: src/views/Settings.js:1238
-#: src/views/Settings.js:1688
+#: src/views/Settings.js:1248
+#: src/views/Settings.js:1707
 msgid "Storage"
 msgstr "Shranjevanje"
 
-#: src/views/Settings.js:1679
+#: src/views/Settings.js:1698
 msgid "Stores the viewer statistics to the disk."
 msgstr "Na disk shrani statistiko pregledovalnika."
 
@@ -2761,14 +2773,14 @@ msgstr "URL toka"
 msgid "Support datarhei Restreamer"
 msgstr "Podpora datarhei Restreamer"
 
-#: src/views/Edit/Sources/Network.js:771
+#: src/views/Edit/Sources/Network.js:772
 #: src/views/Edit/Wizard/Sources/Network.js:72
 msgid "Supports HTTP (HLS, DASH), RTP, RTSP, RTMP, SRT and more."
 msgstr "Podpira HTTP (HLS, DASH), RTP, RTSP, RTMP, SRT in druge."
 
 #: src/Footer.js:184
 #: src/Header.js:275
-#: src/views/Settings.js:2095
+#: src/views/Settings.js:2114
 msgid "System"
 msgstr "Sistem"
 
@@ -2789,11 +2801,11 @@ msgstr "Predloga, ki se uporablja za ustvarjanje spletnega mesta publikacije. Gu
 msgid "Terms"
 msgstr "Pogoji"
 
-#: src/views/Edit/Sources/VirtualVideo.js:116
+#: src/views/Edit/Sources/VirtualVideo.js:117
 msgid "Test pattern"
 msgstr "Preskusni vzorec"
 
-#: src/views/Edit/Sources/VirtualVideo.js:117
+#: src/views/Edit/Sources/VirtualVideo.js:118
 msgid "Test pattern (extended)"
 msgstr "Preskusni vzorec (razširjen)"
 
@@ -2801,15 +2813,15 @@ msgstr "Preskusni vzorec (razširjen)"
 msgid "Text colors"
 msgstr "Barve besedila"
 
-#: src/views/Edit/Sources/VirtualAudio.js:131
+#: src/views/Edit/Sources/VirtualAudio.js:132
 msgid "The amplitude (0.0 - 1.0) of the generated audio stream"
 msgstr "Amplituda (0,0 - 1,0) ustvarjenega zvočnega toka"
 
-#: src/views/Settings.js:1304
+#: src/views/Settings.js:1314
 msgid "The application is using an older version of the settings."
 msgstr "Aplikacija uporablja starejšo različico nastavitev."
 
-#: src/views/Edit/Sources/Network.js:844
+#: src/views/Edit/Sources/Network.js:845
 msgid "The available FFmpeg binary doesn't support any of the required protocols."
 msgstr "Razpoložljivi binarni program FFmpeg ne podpira nobenega od zahtevanih protokolov."
 
@@ -2817,7 +2829,7 @@ msgstr "Razpoložljivi binarni program FFmpeg ne podpira nobenega od zahtevanih 
 msgid "The bitrate of the audio stream."
 msgstr "Bitna hitrost zvočnega toka."
 
-#: src/views/Edit/Sources/VirtualAudio.js:150
+#: src/views/Edit/Sources/VirtualAudio.js:151
 msgid "The carrier frequency"
 msgstr "Nosilna frekvenca"
 
@@ -2852,7 +2864,7 @@ msgstr "Postavitev zvočnega toka."
 msgid "The maximum number of playlist segments. 0 will contain all the segments. 6 is recommended."
 msgstr "Največje število segmentov seznama predvajanja. 0 vsebuje vse segmente. Priporočljivo je 6."
 
-#: src/views/Edit/Sources/VirtualAudio.js:119
+#: src/views/Edit/Sources/VirtualAudio.js:120
 msgid "The noise color"
 msgstr "Barva šuma"
 
@@ -2861,8 +2873,8 @@ msgid "The person who associated a work with this deed has dedicated the work to
 msgstr "Oseba, ki je delo povezala s tem dejanjem, je delo namenila javni domeni tako, da se je odpovedala vsem svojim pravicam do dela po vsem svetu v skladu z zakonom o avtorskih pravicah, vključno z vsemi sorodnimi in sosedskimi pravicami, kolikor je to dovoljeno z zakonom. Delo lahko kopirate, spreminjate, razširjate in izvajate, tudi v komercialne namene, vse to brez prošnje za dovoljenje."
 
 #: src/views/Settings.js:1409
-msgid "The public reachable domain name of the host this Restreamer is running on. Separate multiple domain names by a comma."
-msgstr "Javno dosegljivo ime domene gostitelja, v katerem deluje ta predvajalnik. Več domenskih imen ločite z vejico."
+#~ msgid "The public reachable domain name of the host this Restreamer is running on. Separate multiple domain names by a comma."
+#~ msgstr "Javno dosegljivo ime domene gostitelja, v katerem deluje ta predvajalnik. Več domenskih imen ločite z vejico."
 
 #: src/views/Publication/Edit.js:317
 msgid "The publication service \"{0}\" could not be deleted"
@@ -2889,15 +2901,15 @@ msgstr "Za izhod RTMP je potreben strežnik RTMP."
 msgid "The sample rate of the audio stream."
 msgstr "Vzorčna frekvenca zvočnega toka."
 
-#: src/views/Edit/Sources/AudioLoop.js:95
-#: src/views/Edit/Sources/VideoLoop.js:103
+#: src/views/Edit/Sources/AudioLoop.js:96
+#: src/views/Edit/Sources/VideoLoop.js:104
 #: src/views/Playersite.js:231
 #: src/views/Publication/Player.js:206
 msgid "The selected file is too big (<0/>). Only <1/> are allowed."
 msgstr "Izbrana datoteka je prevelika (<0/>). Dovoljene so samo <1/>."
 
-#: src/views/Edit/Sources/AudioLoop.js:88
-#: src/views/Edit/Sources/VideoLoop.js:96
+#: src/views/Edit/Sources/AudioLoop.js:89
+#: src/views/Edit/Sources/VideoLoop.js:97
 #: src/views/Playersite.js:224
 #: src/views/Publication/Player.js:199
 msgid "The selected file type ({0}) is not allowed. Allowed file types are {1}"
@@ -2943,11 +2955,11 @@ msgstr "Vir videoposnetka ne zagotavlja združljivega zvočnega toka. Priporoča
 msgid "The video source is compatible. Select the desired resolution:"
 msgstr "Vir videoposnetka je združljiv. Izberite želeno ločljivost:"
 
-#: src/views/Settings.js:1276
+#: src/views/Settings.js:1286
 msgid "There are updates available. Here you get more information."
 msgstr "Na voljo so posodobitve. Tukaj dobite več informacij."
 
-#: src/views/Settings.js:1004
+#: src/views/Settings.js:1014
 msgid "There was a problem storing the settings. Settings not saved."
 msgstr "Pri shranjevanju nastavitev je prišlo do težave. Nastavitve niso shranjene."
 
@@ -2955,8 +2967,8 @@ msgstr "Pri shranjevanju nastavitev je prišlo do težave. Nastavitve niso shran
 msgid "There was an error connecting to Restreamer Core at {0}."
 msgstr "Pri povezovanju z jedrom Restreamer Core je prišlo do napake na naslovu {0}."
 
-#: src/views/Edit/Sources/AudioLoop.js:102
-#: src/views/Edit/Sources/VideoLoop.js:110
+#: src/views/Edit/Sources/AudioLoop.js:103
+#: src/views/Edit/Sources/VideoLoop.js:111
 #: src/views/Playersite.js:238
 #: src/views/Publication/Player.js:213
 msgid "There was an error during upload: {0}"
@@ -2966,7 +2978,7 @@ msgstr "Med nalaganjem je prišlo do napake: {0}"
 msgid "There was an error setting up the stream."
 msgstr "Pri nastavljanju toka je prišlo do napake."
 
-#: src/views/Settings.js:1002
+#: src/views/Settings.js:1012
 msgid "There were some errors in the settings. Settings not saved."
 msgstr "V nastavitvah je bilo nekaj napak. Nastavitve niso bile shranjene."
 
@@ -3010,7 +3022,7 @@ msgstr "Ta licenca omogoča ponovni uporabi, da gradivo distribuirajo, remiksira
 msgid "This license allows reusers to distribute, remix, adapt, and build upon the material in any medium or format, so long as attribution is given to the creator. The license allows for commercial use. If you remix, adapt, or build upon the material, you must license the modified material under identical terms."
 msgstr "Ta licenca omogoča ponovni uporabi, da gradivo distribuirajo, remiksirajo, prilagajajo in nadgrajujejo v katerem koli mediju ali formatu, če navedejo avtorja. Licenca dovoljuje komercialno uporabo. Če gradivo remiksirate, prilagodite ali gradite na njem, morate spremenjeno gradivo licencirati pod enakimi pogoji."
 
-#: src/views/Edit/Sources/Network.js:781
+#: src/views/Edit/Sources/Network.js:782
 msgid "This protocol is unknown or not supported by the available FFmpeg binary."
 msgstr "Ta protokol je neznan ali ga razpoložljivi binarni program FFmpeg ne podpira."
 
@@ -3046,7 +3058,7 @@ msgstr "Vrstice ploščic"
 msgid "Tiles"
 msgstr "Ploščice"
 
-#: src/views/Settings.js:1666
+#: src/views/Settings.js:1685
 msgid "Time until an inactive viewer connection is treated as closed."
 msgstr "Čas, dokler se neaktivna povezava gledalca ne obravnava kot zaprta."
 
@@ -3054,9 +3066,9 @@ msgstr "Čas, dokler se neaktivna povezava gledalca ne obravnava kot zaprta."
 msgid "To stabilize the system, increase the HLS segment length for the keyframe interval by 2-3 * (Processing and Control)."
 msgstr "Za stabilizacijo sistema povečajte dolžino segmenta HLS za interval ključnih slik za 2-3 * (Obdelava in nadzor)."
 
-#: src/views/Settings.js:1357
-#: src/views/Settings.js:2002
-#: src/views/Settings.js:2051
+#: src/views/Settings.js:1367
+#: src/views/Settings.js:2021
+#: src/views/Settings.js:2070
 msgid "Token"
 msgstr "Žeton"
 
@@ -3197,16 +3209,16 @@ msgstr "Uglaševanje"
 #~ msgid "Type"
 #~ msgstr ""
 
-#: src/views/Edit/Sources/Network.js:531
+#: src/views/Edit/Sources/Network.js:532
 #: src/views/Edit/Wizard/Sources/Network.js:77
 msgid "UDP transport"
 msgstr "Prenos UDP"
 
-#: src/views/Settings.js:1204
+#: src/views/Settings.js:1214
 msgid "Unable to load the config."
 msgstr "Konfiguracije ni mogoče naložiti."
 
-#: src/views/Settings.js:1339
+#: src/views/Settings.js:1349
 msgid "Unique ident on the service."
 msgstr "Edinstvena identiteta storitve."
 
@@ -3214,8 +3226,8 @@ msgstr "Edinstvena identiteta storitve."
 msgid "Unknown"
 msgstr "Neznano"
 
-#: src/views/Edit/Sources/AudioLoop.js:105
-#: src/views/Edit/Sources/VideoLoop.js:113
+#: src/views/Edit/Sources/AudioLoop.js:106
+#: src/views/Edit/Sources/VideoLoop.js:114
 #: src/views/Playersite.js:241
 #: src/views/Publication/Player.js:216
 msgid "Unknown upload error"
@@ -3229,8 +3241,8 @@ msgstr "Neizbrano"
 msgid "Update details (Changelog)"
 msgstr "Podrobnosti posodobitve (Changelog)"
 
-#: src/views/Edit/Sources/AudioLoop.js:146
-#: src/views/Edit/Sources/VideoLoop.js:154
+#: src/views/Edit/Sources/AudioLoop.js:147
+#: src/views/Edit/Sources/VideoLoop.js:155
 #: src/views/Playersite.js:514
 #: src/views/Playersite.js:534
 #: src/views/Playersite.js:672
@@ -3239,16 +3251,16 @@ msgstr "Podrobnosti posodobitve (Changelog)"
 msgid "Upload"
 msgstr "Naložite"
 
-#: src/views/Edit/Sources/AudioLoop.js:138
+#: src/views/Edit/Sources/AudioLoop.js:139
 msgid "Upload an audio file ({0}) in order to loop it."
 msgstr "Naložite zvočno datoteko ({0}), da bi jo zazankali."
 
-#: src/views/Edit/Sources/VideoLoop.js:146
+#: src/views/Edit/Sources/VideoLoop.js:147
 msgid "Upload an image or video file ({0}) in order to loop it."
 msgstr "Naložite sliko ali videoposnetek ({0}), če želite ustvariti zanko."
 
-#: src/views/Edit/Sources/AudioLoop.js:149
-#: src/views/Edit/Sources/VideoLoop.js:157
+#: src/views/Edit/Sources/AudioLoop.js:150
+#: src/views/Edit/Sources/VideoLoop.js:158
 #: src/views/Playersite.js:537
 #: src/views/Playersite.js:675
 msgid "Uploading the file failed"
@@ -3284,7 +3296,7 @@ msgstr "Uporabite svoje avtorske pravice in izberite pravilno licenco za slike. 
 msgid "Use your copyright and choose the right image licence. Whether free for all or highly restricted. Briefly discuss what others are allowed to do with your image."
 msgstr "Uporabite svoje avtorske pravice in izberite pravo licenco za slike. Ne glede na to, ali je brezplačna za vse ali zelo omejena. Na kratko razpravljajte o tem, kaj lahko drugi počnejo z vašo sliko."
 
-#: src/views/Edit/Sources/Network.js:722
+#: src/views/Edit/Sources/Network.js:723
 msgid "use_wallclock_as_timestamps"
 msgstr "use_wallclock_as_timestamps"
 
@@ -3292,7 +3304,7 @@ msgstr "use_wallclock_as_timestamps"
 msgid "User registration"
 msgstr "Registracija uporabnika"
 
-#: src/views/Edit/Sources/Network.js:793
+#: src/views/Edit/Sources/Network.js:794
 #: src/views/Edit/Wizard/Sources/Network.js:84
 #: src/views/Login.js:272
 #: src/views/Publication/Services/DaCast.js:131
@@ -3301,17 +3313,17 @@ msgstr "Registracija uporabnika"
 #: src/views/Publication/Services/Red5.js:146
 #: src/views/Publication/Services/RTSP.js:153
 #: src/views/Publication/Services/WOWZA.js:168
-#: src/views/Settings.js:1556
-#: src/views/Settings.js:1714
+#: src/views/Settings.js:1575
+#: src/views/Settings.js:1733
 msgid "Username"
 msgstr "Uporabniško ime"
 
-#: src/views/Settings.js:1562
-#: src/views/Settings.js:1722
+#: src/views/Settings.js:1581
+#: src/views/Settings.js:1741
 msgid "Username for authorization."
 msgstr "Uporabniško ime za avtorizacijo."
 
-#: src/views/Edit/Sources/Network.js:798
+#: src/views/Edit/Sources/Network.js:799
 #: src/views/Edit/Wizard/Sources/Network.js:90
 msgid "Username for the device."
 msgstr "Uporabniško ime za napravo."
@@ -3324,7 +3336,7 @@ msgstr "V4L2_M2M je eksperimentalen."
 msgid "Variable frame rate (VFR)"
 msgstr "Spremenljiva hitrost sličic (VFR)"
 
-#: src/views/Edit/Sources/VirtualAudio.js:116
+#: src/views/Edit/Sources/VirtualAudio.js:117
 msgid "velvet"
 msgstr "žamet"
 
@@ -3336,9 +3348,9 @@ msgstr "Navpični flip"
 msgid "Video"
 msgstr "Videoposnetek"
 
-#: src/views/Edit/Sources/AVFoundation.js:126
-#: src/views/Edit/Sources/Raspicam.js:98
-#: src/views/Edit/Sources/V4L.js:112
+#: src/views/Edit/Sources/AVFoundation.js:127
+#: src/views/Edit/Sources/Raspicam.js:99
+#: src/views/Edit/Sources/V4L.js:113
 #: src/views/Edit/Wizard/Sources/AVFoundation.js:82
 #: src/views/Edit/Wizard/Sources/Raspicam.js:86
 #: src/views/Edit/Wizard/Sources/V4L.js:105
@@ -3357,7 +3369,7 @@ msgstr "Nastavitve videoposnetkov"
 msgid "Video setup"
 msgstr "Nastavitev videoposnetka"
 
-#: src/views/Edit/Sources/VideoAudio.js:45
+#: src/views/Edit/Sources/VideoAudio.js:46
 msgid "Video source"
 msgstr "Vir videoposnetka"
 
@@ -3368,12 +3380,12 @@ msgstr "Vir videoposnetka"
 msgid "Viewer"
 msgstr "Pregledovalnik"
 
-#: src/views/Edit/Sources/VirtualAudio.js:115
+#: src/views/Edit/Sources/VirtualAudio.js:116
 msgid "violet"
 msgstr "vijolična"
 
-#: src/views/Edit/Sources/VirtualAudio.js:187
-#: src/views/Edit/Sources/VirtualVideo.js:206
+#: src/views/Edit/Sources/VirtualAudio.js:188
+#: src/views/Edit/Sources/VirtualVideo.js:207
 msgid "Virtual source"
 msgstr "Virtualni vir"
 
@@ -3401,7 +3413,7 @@ msgstr "Katero prednastavitev hitrosti uporabiti."
 msgid "Where to store the HLS playlist and segments. In-Memory is recommended."
 msgstr "Kam shraniti seznam predvajanja HLS in segmente. Priporočljivo je v pomnilniku."
 
-#: src/views/Edit/Sources/VirtualAudio.js:111
+#: src/views/Edit/Sources/VirtualAudio.js:112
 msgid "white"
 msgstr "bela"
 
@@ -3409,7 +3421,7 @@ msgstr "bela"
 msgid "Width"
 msgstr "Širina"
 
-#: src/views/Settings.js:1701
+#: src/views/Settings.js:1720
 msgid "Write protection"
 msgstr "Zaščita pri pisanju"
 
@@ -3425,7 +3437,7 @@ msgstr "Da"
 msgid "You can't abort the wizard because at least one input must be defined."
 msgstr "Čarovnika ne morete prekiniti, ker mora biti opredeljen vsaj en vnos."
 
-#: src/views/Settings.js:2288
+#: src/views/Settings.js:2307
 msgid "You have changed the configuration. In order for the changes to take effect, you have to restart the application. Do you want to restart now?"
 msgstr "Spremenili ste konfiguracijo. Da bi spremembe začele veljati, morate znova zagnati aplikacijo. Ali želite zdaj znova zagnati aplikacijo?"
 
@@ -3446,6 +3458,6 @@ msgstr "Vaš tok je treba kodirati, vendar ni na voljo ustreznega kodirnika."
 msgid "Your stream needs to be encoded. Choose the desired encoder:"
 msgstr "Vaš tok je treba kodirati. Izberite želeni kodirnik:"
 
-#: src/views/Edit/Sources/VirtualVideo.js:119
+#: src/views/Edit/Sources/VirtualVideo.js:120
 msgid "YUV test pattern"
 msgstr "Preskusni vzorec YUV"

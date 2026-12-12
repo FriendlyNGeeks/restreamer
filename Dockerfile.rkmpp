@@ -5,7 +5,7 @@ COPY ui/package.json ui/package-lock.json ./
 RUN npm ci --legacy-peer-deps --no-audit --no-fund
 COPY ui/ ./
 ENV PUBLIC_URL=./ GENERATE_SOURCEMAP=false
-RUN npm run build
+RUN npm run i18n-compile && npm run build
 
 FROM datarhei/restreamer@sha256:813acc9d41d2953b1e7fbb5b281f9a1f68d07fef4e1b30e34472b12d3db9426a AS restreamer
 

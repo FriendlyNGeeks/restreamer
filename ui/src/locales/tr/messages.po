@@ -48,8 +48,8 @@ msgstr "7 (+ parçalanmış MP4 biçimi)"
 #: src/views/Edit/Profile.js:599
 #: src/views/Edit/Wizard/Abort.js:14
 #: src/views/Publication/Edit.js:631
-#: src/views/Settings.js:2278
-#: src/views/Settings.js:2300
+#: src/views/Settings.js:2297
+#: src/views/Settings.js:2319
 msgid "Abort"
 msgstr "Durdur"
 
@@ -94,7 +94,7 @@ msgstr ""
 msgid "Additional channels to display on the playersite."
 msgstr ""
 
-#: src/views/Edit/Sources/Network.js:765
+#: src/views/Edit/Sources/Network.js:766
 #: src/views/Edit/Wizard/Sources/Network.js:66
 #: src/views/Publication/Services/Azure.js:98
 #: src/views/Publication/Services/Brightcove.js:95
@@ -111,7 +111,7 @@ msgstr ""
 #: src/views/Publication/Services/SRT.js:161
 #: src/views/Publication/Services/UDP.js:127
 #: src/views/Publication/Services/WOWZA.js:132
-#: src/views/Settings.js:1396
+#: src/views/Settings.js:1406
 msgid "Address"
 msgstr "Adres"
 
@@ -119,16 +119,16 @@ msgstr "Adres"
 msgid "Address for the background image."
 msgstr "Arka plan resmi için adres"
 
-#: src/views/Settings.js:1426
+#: src/views/Settings.js:1445
 msgid "Address to listen on for HTTP requests."
 msgstr "HTTP istekleri için dinlenecek adres."
 
-#: src/views/Settings.js:1440
+#: src/views/Settings.js:1459
 msgid "Address to listen on for HTTPS requests."
 msgstr "HTTPS istekleri için dinlenecek adres."
 
-#: src/views/Edit/Sources/Network.js:972
-#: src/views/Edit/Sources/Network.js:1066
+#: src/views/Edit/Sources/Network.js:973
+#: src/views/Edit/Sources/Network.js:1067
 #: src/views/Edit/Wizard/Sources/InternalRTMP.js:122
 #: src/views/Edit/Wizard/Sources/InternalSRT.js:122
 msgid "Address:"
@@ -142,7 +142,7 @@ msgstr "Yayın sitesi renklerini ve arka planını istediğiniz gibi ayarlayın.
 msgid "Advanced monitoring"
 msgstr "Gelişmiş izleme"
 
-#: src/views/Edit/Sources/Network.js:518
+#: src/views/Edit/Sources/Network.js:519
 #: src/views/Publication/Services/DASH.js:204
 #: src/views/Publication/Services/HLS.js:193
 #: src/views/Publication/Services/Icecast.js:172
@@ -176,23 +176,23 @@ msgstr "Tümü"
 msgid "All frames"
 msgstr "Tüm çerçeveler"
 
-#: src/views/Settings.js:1257
+#: src/views/Settings.js:1267
 msgid "All important system settings."
 msgstr "Tüm önemli sistem ayarları."
 
-#: src/views/Settings.js:1594
+#: src/views/Settings.js:1613
 msgid "Allow all referrer"
 msgstr "Tüm yönlendirenlere izin ver"
 
-#: src/views/Settings.js:1634
+#: src/views/Settings.js:1653
 msgid "Allow counting how many viewers the stream has."
 msgstr "Akışın kaç izleyicisi olduğunu saymaya izin verin."
 
-#: src/views/Edit/Sources/ALSA.js:156
+#: src/views/Edit/Sources/ALSA.js:157
 msgid "ALSA"
 msgstr "ALSA"
 
-#: src/views/Edit/Sources/VirtualAudio.js:126
+#: src/views/Edit/Sources/VirtualAudio.js:127
 msgid "Amplitude"
 msgstr "Genlik"
 
@@ -200,11 +200,11 @@ msgstr "Genlik"
 msgid "An environment variable sets this value."
 msgstr "Bir ortam değişkeni bu değeri ayarlar."
 
-#: src/views/Settings.js:1000
+#: src/views/Settings.js:1010
 msgid "API endpoint not found. Settings not saved."
 msgstr "API uç noktası bulunamadı. Ayarlar kaydedilmedi."
 
-#: src/views/Settings.js:1989
+#: src/views/Settings.js:2008
 msgid "App"
 msgstr "Uygulama"
 
@@ -222,8 +222,8 @@ msgstr "Sihirbazı iptal etmek istediğinizden emin misiniz?"
 msgid "Audio"
 msgstr "Ses"
 
-#: src/views/Edit/Sources/ALSA.js:114
-#: src/views/Edit/Sources/AVFoundation.js:159
+#: src/views/Edit/Sources/ALSA.js:115
+#: src/views/Edit/Sources/AVFoundation.js:160
 msgid "Audio device"
 msgstr "Ses cihazı"
 
@@ -262,8 +262,8 @@ msgstr "Auth0 Kiracı"
 msgid "Author"
 msgstr "Yazar"
 
-#: src/views/Settings.js:1236
-#: src/views/Settings.js:1529
+#: src/views/Settings.js:1246
+#: src/views/Settings.js:1548
 msgid "Authorization"
 msgstr "Yetkilendirme"
 
@@ -275,6 +275,10 @@ msgstr "Otomatik"
 msgid "Automatic cleanup of all media data"
 msgstr "Tüm medya verilerinin otomatik olarak temizlenmesi"
 
+#: src/views/Settings.js:1427
+msgid "Automatically detect the public IP when no address is set"
+msgstr ""
+
 #: src/views/Publication/Player.js:524
 msgid "Autoplay"
 msgstr "Otomatik Oynatma"
@@ -283,11 +287,11 @@ msgstr "Otomatik Oynatma"
 msgid "Available"
 msgstr "Mevcut"
 
-#: src/views/Edit/Sources/AVFoundation.js:221
+#: src/views/Edit/Sources/AVFoundation.js:222
 msgid "AVFoundation"
 msgstr "AVFoundation"
 
-#: src/views/Edit/Sources/Network.js:730
+#: src/views/Edit/Sources/Network.js:731
 msgid "avoid_negative_ts"
 msgstr "avoid_negative_ts"
 
@@ -331,7 +335,7 @@ msgstr "Yedekleme URL'si"
 msgid "Bandwidth"
 msgstr "Bant Genişliği"
 
-#: src/views/Settings.js:1485
+#: src/views/Settings.js:1504
 msgid "Bandwidth control"
 msgstr "Bant genişliği kontrolü"
 
@@ -340,11 +344,11 @@ msgid "Banner"
 msgstr "Banner"
 
 #: src/views/Login.js:241
-#: src/views/Settings.js:1534
+#: src/views/Settings.js:1553
 msgid "Basic"
 msgstr "Temel"
 
-#: src/views/Edit/Sources/VirtualAudio.js:157
+#: src/views/Edit/Sources/VirtualAudio.js:158
 msgid "Beep factor"
 msgstr "Bip faktörü"
 
@@ -353,11 +357,11 @@ msgstr "Bip faktörü"
 msgid "Bitrate"
 msgstr "Bit Hızı"
 
-#: src/views/Settings.js:1903
+#: src/views/Settings.js:1922
 msgid "Block cache types"
 msgstr "Blok önbellek türleri"
 
-#: src/views/Edit/Sources/VirtualAudio.js:114
+#: src/views/Edit/Sources/VirtualAudio.js:115
 msgid "blue"
 msgstr "mavi"
 
@@ -370,7 +374,7 @@ msgstr "Alt alan"
 msgid "Briefly describe what the audience will see during the live stream."
 msgstr "Canlı yayın sırasında izleyicilerin ne göreceğini kısaca açıklayın."
 
-#: src/views/Edit/Sources/VirtualAudio.js:113
+#: src/views/Edit/Sources/VirtualAudio.js:114
 msgid "brown"
 msgstr "kahverengi"
 
@@ -386,15 +390,15 @@ msgstr "Yüksekliğe göre"
 msgid "By width"
 msgstr "Genişliğe göre"
 
-#: src/views/Settings.js:1805
+#: src/views/Settings.js:1824
 msgid "Cache for files on /data."
 msgstr "/data üzerindeki dosyalar için önbellek."
 
-#: src/views/Settings.js:1847
+#: src/views/Settings.js:1866
 msgid "Cache time (Seconds)"
 msgstr "Önbellek süresi (Saniye)"
 
-#: src/views/Settings.js:1888
+#: src/views/Settings.js:1907
 msgid "Cache types"
 msgstr "Önbellek türleri"
 
@@ -402,11 +406,11 @@ msgstr "Önbellek türleri"
 msgid "Capture buffer"
 msgstr "Tampon yakalama"
 
-#: src/views/Edit/Sources/AVFoundation.js:197
+#: src/views/Edit/Sources/AVFoundation.js:198
 msgid "Capture clicks"
 msgstr "Tıklamaları yakalayın"
 
-#: src/views/Edit/Sources/AVFoundation.js:194
+#: src/views/Edit/Sources/AVFoundation.js:195
 msgid "Capture cursor"
 msgstr "İmleci yakala"
 
@@ -414,11 +418,11 @@ msgstr "İmleci yakala"
 msgid "Channel \"{0}\" saved"
 msgstr "Kanal \"{0}\" kaydedildi"
 
-#: src/views/Edit/Sources/ALSA.js:129
+#: src/views/Edit/Sources/ALSA.js:130
 msgid "Channels"
 msgstr "Kanallar"
 
-#: src/views/Settings.js:1266
+#: src/views/Settings.js:1276
 msgid "Check for updates"
 msgstr "Güncellemeleri kontrol edin"
 
@@ -434,15 +438,15 @@ msgstr "Bir video akışı seçin"
 msgid "Choose an audio stream"
 msgstr "Bir ses akışı seçin"
 
-#: src/views/Edit/Sources/ALSA.js:96
-#: src/views/Edit/Sources/Framebuffer.js:80
-#: src/views/Edit/Sources/Raspicam.js:93
-#: src/views/Edit/Sources/V4L.js:93
+#: src/views/Edit/Sources/ALSA.js:97
+#: src/views/Edit/Sources/Framebuffer.js:81
+#: src/views/Edit/Sources/Raspicam.js:94
+#: src/views/Edit/Sources/V4L.js:94
 msgid "Choose an input device ..."
 msgstr "Bir giriş cihazı seçin ..."
 
-#: src/views/Edit/Sources/Network.js:948
-#: src/views/Edit/Sources/Network.js:1042
+#: src/views/Edit/Sources/Network.js:949
+#: src/views/Edit/Sources/Network.js:1043
 #: src/views/Edit/Wizard/Sources/InternalRTMP.js:96
 #: src/views/Edit/Wizard/Sources/InternalSRT.js:96
 msgid "Choose an input stream ..."
@@ -479,7 +483,7 @@ msgstr "Chunk"
 #: src/views/Publication/Add.js:558
 #: src/views/Publication/Edit.js:595
 #: src/views/Publication/Player.js:536
-#: src/views/Settings.js:2219
+#: src/views/Settings.js:2238
 msgid "Close"
 msgstr "Kapat"
 
@@ -493,7 +497,7 @@ msgstr "Kod enjeksiyonu"
 msgid "Codec"
 msgstr "Kodek"
 
-#: src/views/Edit/Sources/VirtualAudio.js:110
+#: src/views/Edit/Sources/VirtualAudio.js:111
 msgid "Color"
 msgstr "Renk"
 
@@ -501,7 +505,7 @@ msgstr "Renk"
 msgid "Command"
 msgstr "Komuta"
 
-#: src/views/Settings.js:1376
+#: src/views/Settings.js:1386
 msgid "Config"
 msgstr "Yapılandırma"
 
@@ -553,7 +557,7 @@ msgstr "İçerik"
 msgid "Content URL"
 msgstr "İçerik URL'si"
 
-#: src/views/Edit/Sources/Network.js:715
+#: src/views/Edit/Sources/Network.js:716
 msgid "copyts"
 msgstr "copyts"
 
@@ -593,18 +597,18 @@ msgstr "Creative Commons"
 #: src/misc/filters/audio/Resample.js:114
 #: src/misc/filters/audio/Volume.js:58
 #: src/misc/filters/video/Framerate.js:48
-#: src/views/Edit/Sources/ALSA.js:101
-#: src/views/Edit/Sources/AVFoundation.js:120
-#: src/views/Edit/Sources/AVFoundation.js:153
-#: src/views/Edit/Sources/V4L.js:99
+#: src/views/Edit/Sources/ALSA.js:102
+#: src/views/Edit/Sources/AVFoundation.js:121
+#: src/views/Edit/Sources/AVFoundation.js:154
+#: src/views/Edit/Sources/V4L.js:100
 msgid "Custom ..."
 msgstr "Özel ..."
 
-#: src/views/Edit/Sources/ALSA.js:115
+#: src/views/Edit/Sources/ALSA.js:116
 msgid "Custom audio device"
 msgstr "Özel ses cihazı"
 
-#: src/views/Edit/Sources/AVFoundation.js:160
+#: src/views/Edit/Sources/AVFoundation.js:161
 msgid "Custom audio index"
 msgstr "Özel ses dizini"
 
@@ -621,7 +625,7 @@ msgstr "Özel kod enjeksiyonu"
 msgid "Custom delay"
 msgstr "Özel gecikme"
 
-#: src/views/Edit/Sources/Framebuffer.js:88
+#: src/views/Edit/Sources/Framebuffer.js:89
 msgid "Custom device"
 msgstr "Özel cihaz"
 
@@ -635,7 +639,7 @@ msgstr "Özel format"
 msgid "Custom framerate"
 msgstr "Özel kare hızı"
 
-#: src/views/Settings.js:1382
+#: src/views/Settings.js:1392
 msgid "Custom JSON config for datarhei Core."
 msgstr "datarhei Core için özel JSON yapılandırması."
 
@@ -653,7 +657,7 @@ msgstr "Özel düzen"
 msgid "Custom sampling (Hz)"
 msgstr "Özel örnekleme (Hz)"
 
-#: src/views/Edit/Sources/VirtualVideo.js:149
+#: src/views/Edit/Sources/VirtualVideo.js:150
 msgid "Custom scale"
 msgstr "Özel ölçek"
 
@@ -663,11 +667,11 @@ msgstr "Özel ölçek"
 msgid "Custom size"
 msgstr "Özel boyut"
 
-#: src/views/Edit/Sources/V4L.js:113
+#: src/views/Edit/Sources/V4L.js:114
 msgid "Custom video device"
 msgstr "Özel video cihazı"
 
-#: src/views/Edit/Sources/AVFoundation.js:127
+#: src/views/Edit/Sources/AVFoundation.js:128
 msgid "Custom video index"
 msgstr "Özel video dizini"
 
@@ -677,7 +681,7 @@ msgstr "Özel video dizini"
 msgid "Data copied to clipboard"
 msgstr "Panoya kopyalanan veriler"
 
-#: src/views/Edit/Sources/VirtualVideo.js:167
+#: src/views/Edit/Sources/VirtualVideo.js:168
 msgid "Death color"
 msgstr "Yayın kapalı rengi"
 
@@ -690,8 +694,8 @@ msgstr "Desibel (dB)"
 msgid "Decoder"
 msgstr "Kod Çözücü"
 
-#: src/views/Edit/Sources/AVFoundation.js:115
-#: src/views/Edit/Sources/AVFoundation.js:149
+#: src/views/Edit/Sources/AVFoundation.js:116
+#: src/views/Edit/Sources/AVFoundation.js:150
 #: src/views/Edit/Wizard/Sources/AVFoundation.js:76
 #: src/views/Edit/Wizard/Sources/AVFoundation.js:105
 #: src/views/Playersite.js:483
@@ -700,13 +704,17 @@ msgstr "Kod Çözücü"
 msgid "Default"
 msgstr "Varsayılan"
 
-#: src/views/Edit/Sources/Network.js:656
+#: src/views/Edit/Sources/Network.js:657
 msgid "Default {0}"
 msgstr "Varsayılan {0}"
 
-#: src/views/Edit/Sources/Network.js:696
+#: src/views/Edit/Sources/Network.js:697
 msgid "Default {0} ({1} seconds)"
 msgstr "Varsayılan {0} ({1} saniye)"
+
+#: src/views/Settings.js:1411
+msgid "Default hostname or IP address"
+msgstr ""
 
 #: src/misc/filters/video/Bwdif.js:128
 msgid "Deinterlace (bwdif)"
@@ -728,7 +736,7 @@ msgstr "Deinterlace paritesi"
 msgid "Delay"
 msgstr "Gecikme"
 
-#: src/views/Edit/Sources/ALSA.js:132
+#: src/views/Edit/Sources/ALSA.js:133
 msgid "Delay (ms)"
 msgstr "Gecikme (ms)"
 
@@ -759,7 +767,7 @@ msgstr "Açıklama"
 msgid "Design"
 msgstr "Tasarım"
 
-#: src/views/Edit/Sources/Framebuffer.js:87
+#: src/views/Edit/Sources/Framebuffer.js:88
 #: src/views/Edit/Wizard/Audio.js:87
 #: src/views/Publication/Services/Framebuffer.js:93
 msgid "Device"
@@ -781,12 +789,12 @@ msgid "Disconnecting ..."
 msgstr "Bağlantı kesiliyor ..."
 
 #: src/misc/controls/HLS.js:70
-#: src/views/Settings.js:1767
+#: src/views/Settings.js:1786
 msgid "Disk"
 msgstr "Depolama Alanı"
 
-#: src/views/Settings.js:1802
-#: src/views/Settings.js:1810
+#: src/views/Settings.js:1821
+#: src/views/Settings.js:1829
 msgid "Disk cache"
 msgstr "Disk önbelleği"
 
@@ -795,7 +803,7 @@ msgstr "Disk önbelleği"
 msgid "Disk storage"
 msgstr "Disk kapasitesi"
 
-#: src/views/Settings.js:2310
+#: src/views/Settings.js:2329
 msgid "Do you really want to restart the application now?"
 msgstr "Uygulamayı gerçekten şimdi yeniden başlatmak istiyor musunuz?"
 
@@ -860,7 +868,7 @@ msgstr "DÜZENLEME: Oynatıcı"
 msgid "EDIT: Publication Website"
 msgstr "DÜZENLEME: Yayın Web Sitesi"
 
-#: src/views/Settings.js:1466
+#: src/views/Settings.js:1485
 msgid "Email"
 msgstr "Eposta"
 
@@ -873,7 +881,7 @@ msgstr "Siteye Ekle"
 msgid "Enable"
 msgstr "Etkinleştir"
 
-#: src/views/Edit/Sources/VirtualAudio.js:162
+#: src/views/Edit/Sources/VirtualAudio.js:163
 msgid "Enable a periodic beep every second with this value times the carrier frequency"
 msgstr "Taşıyıcı frekansının bu değerle çarpımıyla her saniye de bir periyodik bip sesini etkinleştirin"
 
@@ -896,7 +904,7 @@ msgstr "Şuan etkin"
 msgid "Enable primary stream"
 msgstr "Birincil akışı etkinleştirin"
 
-#: src/views/Edit/Sources/Network.js:929
+#: src/views/Edit/Sources/Network.js:930
 #: src/views/Edit/Wizard/Sources/InternalRTMP.js:79
 msgid "Enable RTMP server ..."
 msgstr "RTMP sunucusunu etkinleştir ..."
@@ -909,16 +917,16 @@ msgstr "RTMPS aktarımını etkinleştir"
 msgid "Enable snapshots"
 msgstr "Anlık görüntüleri etkinleştirin"
 
-#: src/views/Edit/Sources/Network.js:1023
+#: src/views/Edit/Sources/Network.js:1024
 #: src/views/Edit/Wizard/Sources/InternalSRT.js:79
 msgid "Enable SRT server ..."
 msgstr "SRT sunucusunu etkinleştir ..."
 
-#: src/views/Settings.js:1549
+#: src/views/Settings.js:1568
 msgid "Enabling authorization is strongly advised. Otherwise, anybody can access this instance."
 msgstr "Yetkilendirmenin etkinleştirilmesi şiddetle tavsiye edilir. Aksi takdirde, herkes bu örneğe erişebilir."
 
-#: src/views/Settings.js:1709
+#: src/views/Settings.js:1728
 msgid "Enabling basic auth is strongly advised. Otherwise, anybody could write data to /memfs."
 msgstr "Temel yetkilendirmenin etkinleştirilmesi şiddetle tavsiye edilir. Aksi takdirde, herhangi biri /memfs'e veri yazabilir."
 
@@ -946,10 +954,14 @@ msgstr "Yeni kanal için bir ad girin."
 msgid "Enter password"
 msgstr "Şifre girin"
 
-#: src/views/Edit/Sources/Network.js:758
+#: src/views/Edit/Sources/Network.js:759
 #: src/views/Edit/Wizard/Sources/Network.js:59
 msgid "Enter the address of your network source:"
 msgstr "Ağ kaynağınızın adresini girin:"
+
+#: src/views/Settings.js:1419
+msgid "Enter the hostname or IP address clients use to reach this Restreamer. The first entry is used in stream URLs. Separate additional addresses with commas. Do not include a protocol or port."
+msgstr ""
 
 #: src/views/Password.js:110
 msgid "Enter username"
@@ -963,7 +975,7 @@ msgstr "Entropi kodlayıcı"
 #: src/views/Incompatible.js:30
 #: src/views/Invalid.js:29
 #: src/views/Publication/Process.js:63
-#: src/views/Settings.js:1202
+#: src/views/Settings.js:1212
 msgid "Error"
 msgstr "Hata"
 
@@ -986,7 +998,7 @@ msgstr "Kanal listesinin (canlı sohbet) üzerindeki alanı genişletir."
 msgid "Expands the area under the channel description (comment boxes)."
 msgstr "Kanal açıklamasının (yorum kutuları) altındaki alanı genişletir."
 
-#: src/views/Settings.js:1293
+#: src/views/Settings.js:1303
 msgid "Expert mode"
 msgstr "Uzman modu"
 
@@ -1064,12 +1076,12 @@ msgstr "Oyuncu sitesi güncellenemedi"
 msgid "Failed to verify the source. Please check the address."
 msgstr "Kaynak doğrulanamadı. Lütfen adresi kontrol edin."
 
-#: src/views/Settings.js:2181
+#: src/views/Settings.js:2200
 msgid "FFmpeg"
 msgstr "FFmpeg"
 
-#: src/views/Edit/Sources/AudioLoop.js:142
-#: src/views/Edit/Sources/VideoLoop.js:150
+#: src/views/Edit/Sources/AudioLoop.js:143
+#: src/views/Edit/Sources/VideoLoop.js:151
 msgid "File path"
 msgstr "Dosya yolu"
 
@@ -1085,7 +1097,7 @@ msgstr "Tamamla"
 msgid "Fix size"
 msgstr "Sabit boyut"
 
-#: src/views/Edit/Sources/VirtualVideo.js:182
+#: src/views/Edit/Sources/VirtualVideo.js:183
 msgid "Flags"
 msgstr "Bayraklar"
 
@@ -1097,7 +1109,7 @@ msgstr "Javascripts için."
 msgid "For Stylesheets."
 msgstr "Stil Sayfaları için."
 
-#: src/views/Edit/Sources/Network.js:561
+#: src/views/Edit/Sources/Network.js:562
 msgid "Force input framerate"
 msgstr "Giriş kare hızını zorla"
 
@@ -1122,13 +1134,13 @@ msgstr "Çerçeve düşmeleri"
 msgid "Frame is passed through (Passthrough)"
 msgstr "Çerçeve geçirilir (Passthrough)"
 
-#: src/views/Edit/Sources/Framebuffer.js:129
+#: src/views/Edit/Sources/Framebuffer.js:130
 msgid "Framebuffer"
 msgstr "Framebuffer"
 
 #: src/misc/coders/settings/Video.js:135
 #: src/misc/filters/video/Framerate.js:65
-#: src/views/Edit/Sources/Network.js:574
+#: src/views/Edit/Sources/Network.js:575
 msgid "Framerate"
 msgstr "Çerçeve hızı"
 
@@ -1140,13 +1152,13 @@ msgstr "Kare hızı dönüştürme (kare enterpolasyonu)"
 msgid "Framerate mode"
 msgstr "Kare hızı modu"
 
-#: src/views/Edit/Sources/VirtualAudio.js:145
+#: src/views/Edit/Sources/VirtualAudio.js:146
 msgid "Frequency (Hz)"
 msgstr "Frekans (Hz)"
 
 #: src/views/Edit/index.js:418
 #: src/views/Edit/index.js:430
-#: src/views/Edit/Sources/Network.js:612
+#: src/views/Edit/Sources/Network.js:613
 #: src/views/Playersite.js:328
 #: src/views/Playersite.js:341
 #: src/views/Publication/Add.js:414
@@ -1158,8 +1170,8 @@ msgstr "Frekans (Hz)"
 #: src/views/Publication/Services/RTMP.js:181
 #: src/views/Publication/Services/RTSP.js:169
 #: src/views/Publication/Services/SRT.js:177
-#: src/views/Settings.js:1231
-#: src/views/Settings.js:1252
+#: src/views/Settings.js:1241
+#: src/views/Settings.js:1262
 msgid "General"
 msgstr "Genel"
 
@@ -1189,7 +1201,7 @@ msgstr "Google Analiz Kimliği"
 msgid "Google Analytics Tracker Name"
 msgstr "Google Analiz İzleyici Adı"
 
-#: src/views/Edit/Sources/V4L.js:154
+#: src/views/Edit/Sources/V4L.js:155
 #: src/views/Edit/Wizard/Sources/V4L.js:140
 msgid "Hardware device"
 msgstr "Donanım cihazı"
@@ -1218,7 +1230,7 @@ msgstr "HLS çıktısı"
 msgid "HLS server"
 msgstr "HLS sunucu"
 
-#: src/views/Settings.js:1626
+#: src/views/Settings.js:1645
 msgid "HLS statistic for the In-memory storage"
 msgstr "Bellek içi depolama için HLS istatistiği"
 
@@ -1230,31 +1242,31 @@ msgstr "Yan çevir"
 msgid "Hosted Restreamer interface"
 msgstr "Barındırılan Restreamer arayüzü"
 
-#: src/views/Edit/Sources/Network.js:551
+#: src/views/Edit/Sources/Network.js:552
 msgid "HTTP and HTTPS"
 msgstr "HTTP ve HTTPS"
 
-#: src/views/Settings.js:1418
+#: src/views/Settings.js:1437
 msgid "HTTP port"
 msgstr "HTTP bağlantı noktası"
 
-#: src/views/Settings.js:1448
+#: src/views/Settings.js:1467
 msgid "HTTPS (SSL/TLS)"
 msgstr "HTTPS (SSL/TLS)"
 
-#: src/views/Settings.js:1432
+#: src/views/Settings.js:1451
 msgid "HTTPS port"
 msgstr "HTTPS bağlantı noktası"
 
-#: src/views/Settings.js:1352
+#: src/views/Settings.js:1362
 msgid "Human readable name on the service."
 msgstr "Hizmette insan tarafından okunabilir ad."
 
-#: src/views/Settings.js:2255
+#: src/views/Settings.js:2274
 msgid "If you changed the ports, it might be that Restreamer Core restarted already, but it is now available on a different port."
 msgstr "Bağlantı noktalarını değiştirdiyseniz, Restreamer Core zaten yeniden başlatılmış olabilir, ancak şimdi farklı bir bağlantı noktasında kullanılabilir."
 
-#: src/views/Settings.js:2249
+#: src/views/Settings.js:2268
 msgid "If you enabled Let's Encrypt TLS it might take some time to acquire the certificates. Make sure that Restreamer Core is reachable via port 80 from the internet. Please check the console log of Restreamer Core."
 msgstr "Let's Encrypt TLS'yi etkinleştirdiyseniz sertifikaların alınması biraz zaman alabilir. Restreamer Core'a internetten 80 numaralı bağlantı noktası üzerinden erişilebildiğinden emin olun. Lütfen Restreamer Core'un konsol günlüğünü kontrol edin."
 
@@ -1262,7 +1274,7 @@ msgstr "Let's Encrypt TLS'yi etkinleştirdiyseniz sertifikaların alınması bir
 msgid "iframe code"
 msgstr "iframe kodu"
 
-#: src/views/Settings.js:1641
+#: src/views/Settings.js:1660
 msgid "Ignore IP ranges"
 msgstr "IP aralıklarını yoksay"
 
@@ -1285,7 +1297,7 @@ msgid "In order to proceed anyways, you can provide <0>hints</0> about the avail
 msgstr ""
 
 #: src/misc/controls/HLS.js:67
-#: src/views/Settings.js:1693
+#: src/views/Settings.js:1712
 msgid "In-memory"
 msgstr "Bellek içi"
 
@@ -1323,8 +1335,8 @@ msgstr "Enjekte 3"
 msgid "Inject 4"
 msgstr "Enjekte 4"
 
-#: src/views/Edit/Sources/Network.js:961
-#: src/views/Edit/Sources/Network.js:1055
+#: src/views/Edit/Sources/Network.js:962
+#: src/views/Edit/Sources/Network.js:1056
 #: src/views/Edit/Wizard/Sources/InternalRTMP.js:111
 #: src/views/Edit/Wizard/Sources/InternalSRT.js:111
 msgid "Input stream"
@@ -1362,11 +1374,11 @@ msgstr "Anahtar kare aralığı (saniye)"
 msgid "Layout"
 msgstr "Düzen"
 
-#: src/views/Settings.js:1453
+#: src/views/Settings.js:1472
 msgid "Let's Encrypt certification"
 msgstr "Let's Encrypt sertifikası"
 
-#: src/views/Settings.js:1461
+#: src/views/Settings.js:1480
 msgid "Let's Encrypt requires one or more public domain names and an accessible port 80/TCP."
 msgstr "Let's Encrypt bir veya daha fazla genel alan adı ve erişilebilir bir port 80/TCP gerektirir."
 
@@ -1374,7 +1386,7 @@ msgstr "Let's Encrypt bir veya daha fazla genel alan adı ve erişilebilir bir p
 msgid "Level"
 msgstr "Seviye"
 
-#: src/views/Settings.js:2162
+#: src/views/Settings.js:2181
 msgid "Level of system protocol."
 msgstr "Sistem protokolü seviyesi."
 
@@ -1384,7 +1396,7 @@ msgstr "Sistem protokolü seviyesi."
 msgid "License"
 msgstr "Lisans"
 
-#: src/views/Edit/Sources/VirtualVideo.js:176
+#: src/views/Edit/Sources/VirtualVideo.js:177
 msgid "Life color"
 msgstr "Yaşam rengi"
 
@@ -1411,15 +1423,15 @@ msgstr "Bağlantı"
 msgid "Link, mouseover"
 msgstr "Bağlantı, fareyle üzerine gelme"
 
-#: src/views/Settings.js:1911
+#: src/views/Settings.js:1930
 msgid "List of file extensions not to cache (e.g. \".m3u8\"), one per line. Leave empty for none."
 msgstr "Önbelleğe kaydedilmesi istenmeyen dosya uzantılarını her biri birer satırda listeleyin."
 
-#: src/views/Settings.js:1896
+#: src/views/Settings.js:1915
 msgid "List of file extensions to cache (e.g. \".html\"), one per line. Leave empty to cache all file types."
 msgstr "Önbelleğe alınacak dosya uzantılarının listesi (örn. \".html\"), her satır için bir tane. Tüm dosya türlerini önbelleğe almak için boş bırakın."
 
-#: src/views/Settings.js:1649
+#: src/views/Settings.js:1668
 msgid "List of IP ranges in CIDR notation, e.g., 127.0.0.1/32, that the statistics will not record—one IP range per line. Leave empty to record all sessions."
 msgstr "İstatistiklerin kaydetmeyeceği CIDR gösterimindeki IP aralıklarının listesi, örneğin 127.0.0.1/32, her satır için bir IP aralığı. Tüm oturumları kaydetmek için boş bırakın."
 
@@ -1467,13 +1479,13 @@ msgstr "Vimeo Live RTMP Hizmetine Canlı Akış"
 msgid "Livesource ID"
 msgstr "Canlı Kaynak Kimliği"
 
-#: src/views/Settings.js:2114
+#: src/views/Settings.js:2133
 msgid "Log level"
 msgstr "Günlük seviyesi"
 
 #: src/misc/modals/Process.js:153
-#: src/views/Settings.js:1241
-#: src/views/Settings.js:2090
+#: src/views/Settings.js:1251
+#: src/views/Settings.js:2109
 msgid "Logging"
 msgstr "Günlük kaydı"
 
@@ -1496,7 +1508,7 @@ msgstr "Giriş başarısız oldu: {0}"
 msgid "Login failed: Couldn't load API details"
 msgstr "Giriş başarısız oldu: API ayrıntıları yüklenemedi"
 
-#: src/views/Settings.js:1539
+#: src/views/Settings.js:1558
 msgid "Login/JWT authorization"
 msgstr "Giriş/JWT yetkilendirmesi"
 
@@ -1508,8 +1520,8 @@ msgstr "Logo"
 msgid "Logout"
 msgstr "Oturum Kapatma"
 
-#: src/views/Edit/Sources/AudioLoop.js:194
-#: src/views/Edit/Sources/VideoLoop.js:202
+#: src/views/Edit/Sources/AudioLoop.js:195
+#: src/views/Edit/Sources/VideoLoop.js:203
 msgid "Loop"
 msgstr "Döngü"
 
@@ -1562,19 +1574,19 @@ msgstr "İşaretli çerçeveler"
 msgid "Master playlist (increases browser/client compatibility)"
 msgstr "Ana oynatma listesi (tarayıcı/istemci uyumluluğunu artırır)"
 
-#: src/views/Settings.js:1841
+#: src/views/Settings.js:1860
 msgid "Maximum allowed cache size, 0 for unlimited."
 msgstr "İzin verilen maksimum önbellek boyutu, sınırsız için 0."
 
-#: src/views/Settings.js:1749
+#: src/views/Settings.js:1768
 msgid "Maximum allowed megabytes of RAM for /memfs, 0 for unlimited."
 msgstr "Memfs için izin verilen maksimum megabayt RAM, sınırsız için 0."
 
-#: src/views/Settings.js:1794
+#: src/views/Settings.js:1813
 msgid "Maximum allowed megabytes to consume from hard disk. 0 for unlimited."
 msgstr "Sabit diskten tüketilmesine izin verilen maksimum megabayt. Sınırsız için 0."
 
-#: src/views/Settings.js:1508
+#: src/views/Settings.js:1527
 msgid "Maximum bandwidth Mbit/s"
 msgstr "Maksimum bant genişliği Mbit/s"
 
@@ -1582,34 +1594,34 @@ msgstr "Maksimum bant genişliği Mbit/s"
 msgid "Maximum delay in milliseconds."
 msgstr "Milisaniye cinsinden maksimum gecikme."
 
-#: src/views/Settings.js:1861
+#: src/views/Settings.js:1880
 msgid "Maximum file size (Megabytes)"
 msgstr "Maksimum dosya boyutu (Megabayt)"
 
-#: src/views/Settings.js:1881
+#: src/views/Settings.js:1900
 msgid "Maximum file size to put in cache."
 msgstr "Önbelleğe koymak için maksimum dosya boyutu."
 
-#: src/views/Settings.js:2201
+#: src/views/Settings.js:2220
 msgid "Maximum log histroy"
 msgstr "Maksimum günlük geçmişi"
 
-#: src/views/Settings.js:2168
 #: src/views/Settings.js:2187
+#: src/views/Settings.js:2206
 msgid "Maximum log lines"
 msgstr "Maksimum günlük satırları"
 
-#: src/views/Settings.js:1741
-#: src/views/Settings.js:1786
-#: src/views/Settings.js:1821
+#: src/views/Settings.js:1760
+#: src/views/Settings.js:1805
+#: src/views/Settings.js:1840
 msgid "Maximum size (Megabytes)"
 msgstr "Maksimum boyut (Megabayt)"
 
-#: src/views/Settings.js:1658
+#: src/views/Settings.js:1677
 msgid "Maximum viewer idle time (Seconds)"
 msgstr "Maksimum izleyici boşta kalma süresi (Saniye)"
 
-#: src/views/Settings.js:1491
+#: src/views/Settings.js:1510
 msgid "Maximum viewers"
 msgstr "Maksimum izleyici"
 
@@ -1639,11 +1651,11 @@ msgstr "Meta bilgisi"
 msgid "Metadata"
 msgstr "Metadata"
 
-#: src/views/Edit/Sources/Network.js:639
+#: src/views/Edit/Sources/Network.js:640
 msgid "Mininum {0}, default {1}"
 msgstr "Mininum {0}, varsayılan {1}"
 
-#: src/views/Edit/Sources/VirtualVideo.js:158
+#: src/views/Edit/Sources/VirtualVideo.js:159
 msgid "Mold"
 msgstr "Kalıp"
 
@@ -1653,7 +1665,7 @@ msgstr "Kalıp"
 msgid "More about licenses here"
 msgstr "Lisanslar hakkında daha fazla bilgi için"
 
-#: src/views/Settings.js:1321
+#: src/views/Settings.js:1331
 msgid "More about the service"
 msgstr "Hizmet hakkında daha fazla bilgi"
 
@@ -1665,11 +1677,11 @@ msgstr "Twitter'ın telif hakkı hakkında daha fazla bilgi <0>burada</0>."
 msgid "More about YouTube's copyright <0>here</0>."
 msgstr "YouTube'un telif hakkı hakkında daha fazla bilgi <0>burada</0>."
 
-#: src/views/Settings.js:1833
+#: src/views/Settings.js:1852
 msgid "Must be larger than maximum file size in cache."
 msgstr "Önbellekteki maksimum dosya boyutundan daha büyük olmalıdır."
 
-#: src/views/Settings.js:1873
+#: src/views/Settings.js:1892
 msgid "Must be smaller than maximum cache size."
 msgstr "Maksimum önbellek boyutundan daha küçük olmalıdır."
 
@@ -1693,7 +1705,7 @@ msgstr "Sessiz sağ"
 #: src/misc/controls/Metadata.js:76
 #: src/misc/controls/Metadata.js:98
 #: src/views/Playersite.js:521
-#: src/views/Settings.js:1344
+#: src/views/Settings.js:1354
 msgid "Name"
 msgstr "Adı"
 
@@ -1701,12 +1713,12 @@ msgstr "Adı"
 msgid "Name for the template. If the name already exists, it will be overwritten."
 msgstr "Şablon için ad. İsim zaten mevcutsa, üzerine yazılacaktır."
 
-#: src/views/Settings.js:1235
-#: src/views/Settings.js:1391
+#: src/views/Settings.js:1245
+#: src/views/Settings.js:1401
 msgid "Network"
 msgstr "Ağ"
 
-#: src/views/Edit/Sources/Network.js:1190
+#: src/views/Edit/Sources/Network.js:1191
 #: src/views/Edit/Wizard/Sources/Network.js:123
 msgid "Network source"
 msgstr "Ağ kaynağı"
@@ -1730,7 +1742,7 @@ msgstr "Sonraki: Video kurulumu"
 msgid "No"
 msgstr "Hayır"
 
-#: src/views/Edit/Sources/NoAudio.js:45
+#: src/views/Edit/Sources/NoAudio.js:46
 #: src/views/Edit/Wizard/Audio.js:98
 msgid "No audio"
 msgstr "Ses yok"
@@ -1773,16 +1785,16 @@ msgstr "Video yok"
 msgid "No video stream available"
 msgstr "Video akışı yok"
 
-#: src/views/Settings.js:1337
+#: src/views/Settings.js:1347
 msgid "Node ID"
 msgstr "Düğüm Kimliği"
 
-#: src/views/Edit/Sources/VirtualAudio.js:90
+#: src/views/Edit/Sources/VirtualAudio.js:91
 msgid "Noise"
 msgstr "Gürültü"
 
 #: src/misc/filters/video/Scale.js:45
-#: src/views/Edit/Sources/AVFoundation.js:145
+#: src/views/Edit/Sources/AVFoundation.js:146
 #: src/views/Edit/Summary.js:31
 #: src/views/Edit/Summary.js:107
 #: src/views/Edit/Wizard/Sources/AVFoundation.js:98
@@ -1794,12 +1806,12 @@ msgstr "Hiçbiri"
 msgid "Notes"
 msgstr "Notlar"
 
-#: src/views/Settings.js:2176
 #: src/views/Settings.js:2195
+#: src/views/Settings.js:2214
 msgid "Number of log lines to keep."
 msgstr "Tutulacak günlük satırı sayısı."
 
-#: src/views/Settings.js:2209
+#: src/views/Settings.js:2228
 msgid "Number of logs to keep for each process."
 msgstr "Her işlem için tutulacak günlük sayısı."
 
@@ -1819,14 +1831,14 @@ msgstr "Kodlanan karo sayısı."
 msgid "Number of tiles rows to encode with."
 msgstr "Kodlanacak karo satır sayısı."
 
-#: src/views/Edit/Sources/AudioLoop.js:168
-#: src/views/Edit/Sources/VideoLoop.js:176
+#: src/views/Edit/Sources/AudioLoop.js:169
+#: src/views/Edit/Sources/VideoLoop.js:177
 #: src/views/Playersite.js:854
 #: src/views/Publication/Player.js:567
 msgid "OK"
 msgstr "TAMAM"
 
-#: src/views/Settings.js:1613
+#: src/views/Settings.js:1632
 msgid "One referrer per line, e.g. http://www.example.com"
 msgstr "Satır başına bir yönlendirici, örneğin http://www.example.com"
 
@@ -1843,15 +1855,15 @@ msgid "Pan"
 msgstr "Pan"
 
 #: src/views/Publication/Services/Core.js:238
-#: src/views/Settings.js:2064
+#: src/views/Settings.js:2083
 msgid "Passphrase"
 msgstr "Parola"
 
-#: src/views/Settings.js:2081
+#: src/views/Settings.js:2100
 msgid "Passphrase for SRT encryption."
 msgstr "SRT şifrelemesi için parola."
 
-#: src/views/Settings.js:2073
+#: src/views/Settings.js:2092
 msgid "Passphrase must be between 10 and 79 characters long"
 msgstr "Parola 10 ila 79 karakter uzunluğunda olmalıdır"
 
@@ -1859,7 +1871,7 @@ msgstr "Parola 10 ila 79 karakter uzunluğunda olmalıdır"
 msgid "Passthrough (copy) should only be disabled if necessary. Each encoding requires additional CPU/GPU resources."
 msgstr "Passthrough (kopyalama) yalnızca gerekli olduğunda devre dışı bırakılmalıdır. Her kodlama ek CPU/GPU kaynakları gerektirir."
 
-#: src/views/Edit/Sources/Network.js:805
+#: src/views/Edit/Sources/Network.js:806
 #: src/views/Edit/Wizard/Sources/Network.js:97
 #: src/views/Login.js:282
 #: src/views/Publication/Services/Akamai.js:134
@@ -1869,26 +1881,26 @@ msgstr "Passthrough (kopyalama) yalnızca gerekli olduğunda devre dışı bıra
 #: src/views/Publication/Services/Red5.js:157
 #: src/views/Publication/Services/RTSP.js:156
 #: src/views/Publication/Services/WOWZA.js:178
-#: src/views/Settings.js:1569
-#: src/views/Settings.js:1727
+#: src/views/Settings.js:1588
+#: src/views/Settings.js:1746
 msgid "Password"
 msgstr "Şifre"
 
-#: src/views/Settings.js:1575
-#: src/views/Settings.js:1735
+#: src/views/Settings.js:1594
+#: src/views/Settings.js:1754
 msgid "Password for authorization."
 msgstr "Yetkilendirme için şifre."
 
-#: src/views/Edit/Sources/Network.js:810
+#: src/views/Edit/Sources/Network.js:811
 #: src/views/Edit/Wizard/Sources/Network.js:103
 msgid "Password for the device."
 msgstr "Cihaz için şifre."
 
-#: src/views/Settings.js:1671
+#: src/views/Settings.js:1690
 msgid "Persist viewer statistics"
 msgstr "İzleyici istatistiklerini sürdür"
 
-#: src/views/Edit/Sources/VirtualAudio.js:112
+#: src/views/Edit/Sources/VirtualAudio.js:113
 msgid "pink"
 msgstr "pembe"
 
@@ -1909,8 +1921,8 @@ msgid "Platforms"
 msgstr "Platformlar"
 
 #: src/views/Publication/Player.js:384
-#: src/views/Settings.js:1237
-#: src/views/Settings.js:1584
+#: src/views/Settings.js:1247
+#: src/views/Settings.js:1603
 msgid "Playback"
 msgstr "Oynatma"
 
@@ -1970,7 +1982,7 @@ msgstr "Lütfen <0>process log</0> kontrol edin"
 msgid "Please contact the operator of the service and check what happens."
 msgstr "Lütfen servis operatörüyle iletişime geçin ve ne olduğunu kontrol edin."
 
-#: src/views/Settings.js:1474
+#: src/views/Settings.js:1493
 msgid "Please enter your email address to signify agreement with the Let's Encrypt CA's terms of service and to be notified in case of issues."
 msgstr "Let's Encrypt CA'nın hizmet koşullarını kabul ettiğinizi belirtmek ve sorun olması durumunda bilgilendirilmek için lütfen e-posta adresinizi girin."
 
@@ -1983,8 +1995,8 @@ msgstr "Let's Encrypt CA'nın hizmet koşullarını kabul ettiğinizi belirtmek 
 msgid "Please get in touch with the operator of the service and check what happens."
 msgstr "Lütfen hizmetin operatörü ile iletişime geçin ve neler olduğunu kontrol edin."
 
-#: src/views/Edit/Sources/AudioLoop.js:84
-#: src/views/Edit/Sources/VideoLoop.js:92
+#: src/views/Edit/Sources/AudioLoop.js:85
+#: src/views/Edit/Sources/VideoLoop.js:93
 #: src/views/Playersite.js:220
 #: src/views/Publication/Player.js:195
 msgid "Please select a file to upload."
@@ -2002,7 +2014,7 @@ msgstr "Lütfen bekleyin. Prob akışı verileri ..."
 msgid "Please wait. Setting up the stream ..."
 msgstr "Lütfen bekleyin. Akış kurulumu ..."
 
-#: src/views/Settings.js:2038
+#: src/views/Settings.js:2057
 msgid "Port"
 msgstr "Port"
 
@@ -2032,19 +2044,19 @@ msgstr "Birincil akış"
 msgid "Primary stream key"
 msgstr "Birincil akış anahtarı"
 
-#: src/views/Edit/Sources/ALSA.js:136
-#: src/views/Edit/Sources/AudioLoop.js:155
-#: src/views/Edit/Sources/AVFoundation.js:201
-#: src/views/Edit/Sources/Framebuffer.js:110
-#: src/views/Edit/Sources/Network.js:822
-#: src/views/Edit/Sources/Network.js:904
-#: src/views/Edit/Sources/Network.js:985
-#: src/views/Edit/Sources/Network.js:1079
-#: src/views/Edit/Sources/Raspicam.js:125
-#: src/views/Edit/Sources/V4L.js:134
-#: src/views/Edit/Sources/VideoLoop.js:163
-#: src/views/Edit/Sources/VirtualAudio.js:169
-#: src/views/Edit/Sources/VirtualVideo.js:188
+#: src/views/Edit/Sources/ALSA.js:137
+#: src/views/Edit/Sources/AudioLoop.js:156
+#: src/views/Edit/Sources/AVFoundation.js:202
+#: src/views/Edit/Sources/Framebuffer.js:111
+#: src/views/Edit/Sources/Network.js:823
+#: src/views/Edit/Sources/Network.js:905
+#: src/views/Edit/Sources/Network.js:986
+#: src/views/Edit/Sources/Network.js:1080
+#: src/views/Edit/Sources/Raspicam.js:126
+#: src/views/Edit/Sources/V4L.js:135
+#: src/views/Edit/Sources/VideoLoop.js:164
+#: src/views/Edit/Sources/VirtualAudio.js:170
+#: src/views/Edit/Sources/VirtualVideo.js:189
 msgid "Probe"
 msgstr "Prob"
 
@@ -2088,7 +2100,7 @@ msgstr "İşleme ve Kontrol"
 msgid "Profile"
 msgstr "Profil"
 
-#: src/views/Edit/Sources/Network.js:856
+#: src/views/Edit/Sources/Network.js:857
 #: src/views/Publication/Services/Akamai.js:144
 #: src/views/Publication/Services/Akamai.js:182
 #: src/views/Publication/Services/Azure.js:89
@@ -2119,8 +2131,8 @@ msgid "Protocols"
 msgstr "Protokoller"
 
 #: src/views/Settings.js:1401
-msgid "Public domain/s"
-msgstr "Kamu malı/ları"
+#~ msgid "Public domain/s"
+#~ msgstr "Kamu malı/ları"
 
 #: src/views/Publication/Edit.js:117
 #: src/views/Publication/Edit.js:127
@@ -2135,11 +2147,11 @@ msgstr "Yayın web sitesi ayarları kaydedildi"
 msgid "Publications"
 msgstr "Yayınlar"
 
-#: src/views/Edit/Sources/Network.js:1154
+#: src/views/Edit/Sources/Network.js:1155
 msgid "Pull Mode"
 msgstr "Çekme Modu"
 
-#: src/views/Edit/Sources/Network.js:1153
+#: src/views/Edit/Sources/Network.js:1154
 msgid "Pull or recieve the data:"
 msgstr "Verileri çekin veya alın:"
 
@@ -2154,7 +2166,7 @@ msgstr "QP"
 msgid "Quality"
 msgstr "Kalite"
 
-#: src/views/Edit/Sources/Raspicam.js:144
+#: src/views/Edit/Sources/Raspicam.js:145
 #: src/views/Edit/Wizard/Sources/Raspicam.js:117
 msgid "Raspberry Pi camera"
 msgstr "Raspberry Pi kamera"
@@ -2166,7 +2178,7 @@ msgstr "Raspberry Pi kamera"
 msgid "Rate control"
 msgstr "Oran kontrolü"
 
-#: src/views/Edit/Sources/VirtualVideo.js:161
+#: src/views/Edit/Sources/VirtualVideo.js:162
 msgid "Ratio"
 msgstr "Oran"
 
@@ -2174,11 +2186,11 @@ msgstr "Oran"
 msgid "rav1e Parameters"
 msgstr "rav1e Parametreler"
 
-#: src/views/Edit/Sources/Network.js:556
+#: src/views/Edit/Sources/Network.js:557
 msgid "Read input at native speed"
 msgstr "Girdiyi yerel hızda okuyun"
 
-#: src/views/Edit/Sources/Network.js:1155
+#: src/views/Edit/Sources/Network.js:1156
 msgid "Receive Mode"
 msgstr "Alma Modu"
 
@@ -2198,7 +2210,7 @@ msgstr "Yeniden bağlanma gecikmesi (saniye)"
 msgid "Reconnecting in {0}s"
 msgstr "{0} sn içinde yeniden bağlanıyor"
 
-#: src/views/Settings.js:2246
+#: src/views/Settings.js:2265
 msgid "Reconnecting to Restreamer Core failed for the last {RETRIES} seconds."
 msgstr "Restreamer Core'a yeniden bağlanma son {RETRIES} saniye için başarısız oldu."
 
@@ -2206,12 +2218,12 @@ msgstr "Restreamer Core'a yeniden bağlanma son {RETRIES} saniye için başarıs
 msgid "Reconnecting to Restreamer Core failed."
 msgstr "Restreamer Core'a yeniden bağlanma başarısız oldu."
 
-#: src/views/Edit/Sources/ALSA.js:122
-#: src/views/Edit/Sources/AVFoundation.js:181
-#: src/views/Edit/Sources/Network.js:965
-#: src/views/Edit/Sources/Network.js:1059
-#: src/views/Edit/Sources/Raspicam.js:111
-#: src/views/Edit/Sources/V4L.js:120
+#: src/views/Edit/Sources/ALSA.js:123
+#: src/views/Edit/Sources/AVFoundation.js:182
+#: src/views/Edit/Sources/Network.js:966
+#: src/views/Edit/Sources/Network.js:1060
+#: src/views/Edit/Sources/Raspicam.js:112
+#: src/views/Edit/Sources/V4L.js:121
 #: src/views/Edit/Wizard/Sources/AVFoundation.js:135
 #: src/views/Edit/Wizard/Sources/InternalRTMP.js:115
 #: src/views/Edit/Wizard/Sources/InternalSRT.js:115
@@ -2233,7 +2245,7 @@ msgid "Register user"
 msgstr "Kullanıcı oluştur"
 
 #: src/views/Password.js:178
-#: src/views/Settings.js:2266
+#: src/views/Settings.js:2285
 msgid "Reload"
 msgstr "Yeniden Yükle"
 
@@ -2245,11 +2257,11 @@ msgstr ""
 #~ msgid "Remove Stream"
 #~ msgstr ""
 
-#: src/views/Settings.js:1754
+#: src/views/Settings.js:1773
 msgid "Remove the oldest entries if the /memfs is full"
 msgstr "/memfs doluysa en eski girdileri kaldırın"
 
-#: src/views/Settings.js:1942
+#: src/views/Settings.js:1961
 msgid "Requires activation"
 msgstr "Aktivasyon gerektirir"
 
@@ -2261,28 +2273,28 @@ msgstr "Logoyu sil"
 msgid "Reset poster"
 msgstr "Posteri sıfırla"
 
-#: src/views/Settings.js:1300
-#: src/views/Settings.js:2283
-#: src/views/Settings.js:2296
-#: src/views/Settings.js:2305
+#: src/views/Settings.js:1310
+#: src/views/Settings.js:2302
+#: src/views/Settings.js:2315
+#: src/views/Settings.js:2324
 msgid "Restart"
 msgstr "Yeniden Başlat"
 
-#: src/views/Settings.js:2274
+#: src/views/Settings.js:2293
 msgid "Restart required"
 msgstr "Yeniden başlatma gerekli"
 
 #: src/views/Password.js:155
-#: src/views/Settings.js:2234
+#: src/views/Settings.js:2253
 msgid "Restarting"
 msgstr "Yeniden Başlatma"
 
 #: src/views/Password.js:160
-#: src/views/Settings.js:2239
+#: src/views/Settings.js:2258
 msgid "Restarting Restreamer Core ..."
 msgstr "Restreamer Çekirdeği Yeniden Başlatılıyor ..."
 
-#: src/views/Settings.js:1108
+#: src/views/Settings.js:1118
 msgid "Restarting the application failed."
 msgstr "Uygulama yeniden başlatılamadı."
 
@@ -2290,7 +2302,7 @@ msgstr "Uygulama yeniden başlatılamadı."
 msgid "Restreamer instructions"
 msgstr "Restreamer talimatları"
 
-#: src/views/Settings.js:1328
+#: src/views/Settings.js:1338
 msgid "Restreamer Service"
 msgstr "Restreamer Hizmeti"
 
@@ -2300,11 +2312,11 @@ msgstr "Akış verileri alınıyor..."
 
 #: src/views/Edit/Wizard/Error.js:26
 #: src/views/Invalid.js:43
-#: src/views/Settings.js:1209
+#: src/views/Settings.js:1219
 msgid "Retry"
 msgstr "Yeniden dene"
 
-#: src/views/Edit/Sources/VirtualVideo.js:118
+#: src/views/Edit/Sources/VirtualVideo.js:119
 msgid "RGB test pattern"
 msgstr "RGB test deseni"
 
@@ -2313,12 +2325,12 @@ msgid "Rotate"
 msgstr "Döndür"
 
 #: src/views/Main/index.js:415
-#: src/views/Settings.js:1239
-#: src/views/Settings.js:1920
+#: src/views/Settings.js:1249
+#: src/views/Settings.js:1939
 msgid "RTMP"
 msgstr "RTMP"
 
-#: src/views/Settings.js:1997
+#: src/views/Settings.js:2016
 msgid "RTMP app for publishing."
 msgstr "Yayınlamak için RTMP uygulaması."
 
@@ -2326,45 +2338,45 @@ msgstr "Yayınlamak için RTMP uygulaması."
 msgid "RTMP output"
 msgstr "RTMP çıkışı"
 
-#: src/views/Settings.js:1962
+#: src/views/Settings.js:1981
 msgid "RTMP Port"
 msgstr "RTMP Bağlantı Noktası"
 
 #: src/views/Edit/Wizard/Sources/InternalRTMP.js:154
-#: src/views/Settings.js:1925
+#: src/views/Settings.js:1944
 msgid "RTMP server"
 msgstr "RTMP sunucusu"
 
-#: src/views/Edit/Sources/Network.js:924
+#: src/views/Edit/Sources/Network.js:925
 #: src/views/Edit/Wizard/Sources/InternalRTMP.js:74
 msgid "RTMP server is not enabled"
 msgstr "RTMP sunucusu etkin değil"
 
-#: src/views/Settings.js:1970
+#: src/views/Settings.js:1989
 msgid "RTMP server listen address."
 msgstr "RTMP sunucusu dinleme adresi."
 
-#: src/views/Settings.js:2010
+#: src/views/Settings.js:2029
 msgid "RTMP token for publishing and playing. The token is the value of the URL query parameter 'token.'"
 msgstr "Yayınlama ve oynatma için RTMP belirteci. Belirteç, URL sorgu parametresi 'token'ın değeridir."
 
-#: src/views/Settings.js:1976
+#: src/views/Settings.js:1995
 msgid "RTMPS Port"
 msgstr "RTMPS Bağlantı Noktası"
 
-#: src/views/Settings.js:1933
+#: src/views/Settings.js:1952
 msgid "RTMPS server"
 msgstr "RTMPS sunucusu"
 
-#: src/views/Settings.js:1984
+#: src/views/Settings.js:2003
 msgid "RTMPS server listen address."
 msgstr "RTMPS sunucusu dinleme adresi."
 
-#: src/views/Edit/Sources/Network.js:527
+#: src/views/Edit/Sources/Network.js:528
 msgid "RTSP"
 msgstr "RTSP"
 
-#: src/views/Edit/Sources/VirtualVideo.js:155
+#: src/views/Edit/Sources/VirtualVideo.js:156
 msgid "Rule"
 msgstr "Kural"
 
@@ -2380,12 +2392,12 @@ msgstr "Örnek"
 #: src/views/Publication/Add.js:567
 #: src/views/Publication/Edit.js:601
 #: src/views/Publication/Player.js:542
-#: src/views/Settings.js:2224
+#: src/views/Settings.js:2243
 msgid "Save"
 msgstr "Kaydet"
 
 #: src/misc/filters/video/Scale.js:43
-#: src/views/Edit/Sources/VirtualVideo.js:148
+#: src/views/Edit/Sources/VirtualVideo.js:149
 msgid "Scale"
 msgstr "Ölçekle"
 
@@ -2395,7 +2407,7 @@ msgstr "Ölçekle"
 msgid "Scale size"
 msgstr "Ölçek boyutu"
 
-#: src/views/Settings.js:1855
+#: src/views/Settings.js:1874
 msgid "Seconds to keep files in cache."
 msgstr "Dosyaları önbellekte tutmak için saniye."
 
@@ -2411,7 +2423,7 @@ msgstr "Kararlı bir işlem sonlandırılıncaya kadar geçen saniye."
 msgid "Seconds until the snapshot/thumbnail of the video source is updated."
 msgstr "Video kaynağının anlık görüntüsü/küçük resmi güncellenene kadar geçen saniye."
 
-#: src/views/Settings.js:1589
+#: src/views/Settings.js:1608
 msgid "Security"
 msgstr "Güvenlik"
 
@@ -2436,18 +2448,18 @@ msgstr "Segment, bu süre geçtikten sonra bir sonraki ana karede kesilecektir. 
 msgid "Segmentation"
 msgstr "Parçalara ayrılma"
 
-#: src/views/Edit/Sources/ALSA.js:108
-#: src/views/Edit/Sources/AVFoundation.js:172
-#: src/views/Edit/Sources/Framebuffer.js:99
-#: src/views/Edit/Sources/Raspicam.js:105
-#: src/views/Edit/Sources/V4L.js:106
+#: src/views/Edit/Sources/ALSA.js:109
+#: src/views/Edit/Sources/AVFoundation.js:173
+#: src/views/Edit/Sources/Framebuffer.js:100
+#: src/views/Edit/Sources/Raspicam.js:106
+#: src/views/Edit/Sources/V4L.js:107
 #: src/views/Edit/Wizard/Sources/AVFoundation.js:120
 #: src/views/Edit/Wizard/Sources/Raspicam.js:95
 #: src/views/Edit/Wizard/Sources/V4L.js:114
 msgid "Select a device:"
 msgstr "Bir cihaz seçin:"
 
-#: src/views/Edit/Sources/VirtualAudio.js:84
+#: src/views/Edit/Sources/VirtualAudio.js:85
 msgid "Select audio source:"
 msgstr "Ses kaynağını seçin:"
 
@@ -2456,11 +2468,11 @@ msgstr "Ses kaynağını seçin:"
 msgid "Select RTMP or SRT (if enabled) for less latency."
 msgstr "Daha az gecikme için RTMP veya SRT'yi (etkinleştirilmişse) seçin."
 
-#: src/views/Edit/Sources/VirtualVideo.js:114
+#: src/views/Edit/Sources/VirtualVideo.js:115
 msgid "Select source ..."
 msgstr "Kaynak seçin..."
 
-#: src/views/Edit/Sources/VirtualVideo.js:108
+#: src/views/Edit/Sources/VirtualVideo.js:109
 msgid "Select video source:"
 msgstr "Video kaynağını seçin:"
 
@@ -2488,18 +2500,18 @@ msgstr "Seçilen kanal"
 msgid "Selection"
 msgstr "Seçim"
 
-#: src/views/Settings.js:1284
+#: src/views/Settings.js:1294
 msgid "Send anonymous metrics (helps us for future development)"
 msgstr "Anonim ölçümler gönderin (gelecekteki gelişim için bize yardımcı olur)"
 
-#: src/views/Edit/Sources/Network.js:954
-#: src/views/Edit/Sources/Network.js:1048
+#: src/views/Edit/Sources/Network.js:955
+#: src/views/Edit/Sources/Network.js:1049
 #: src/views/Edit/Wizard/Sources/InternalRTMP.js:102
 #: src/views/Edit/Wizard/Sources/InternalSRT.js:102
 msgid "Send stream to address ..."
 msgstr "Akışı adrese gönder ..."
 
-#: src/views/Edit/Sources/Network.js:893
+#: src/views/Edit/Sources/Network.js:894
 #: src/views/Edit/Wizard/Sources/InternalHLS.js:48
 msgid "Send stream to this address:"
 msgstr "Bu adrese akış gönderin:"
@@ -2521,8 +2533,8 @@ msgstr "Sunucu adresi"
 
 #: src/Header.js:257
 #: src/views/Login.js:246
-#: src/views/Settings.js:1233
-#: src/views/Settings.js:1314
+#: src/views/Settings.js:1243
+#: src/views/Settings.js:1324
 msgid "Service"
 msgstr "Hizmet"
 
@@ -2531,7 +2543,7 @@ msgstr "Hizmet"
 msgid "Service name"
 msgstr "Hizmet adı"
 
-#: src/views/Settings.js:1365
+#: src/views/Settings.js:1375
 msgid "Service token for monitoring."
 msgstr "İzleme için hizmet belirteci."
 
@@ -2543,35 +2555,35 @@ msgstr "Oturumlar"
 msgid "Set the rav1e configuration using a :-separated list of key=value parameters."
 msgstr "Anahtar=değer parametrelerinin :-ayrılmış bir listesini kullanarak rav1e yapılandırmasını ayarlayın."
 
-#: src/views/Settings.js:1516
+#: src/views/Settings.js:1535
 msgid "Sets a bandwidth limit in Mbit per second for outgoing HLS data transfer. All services, such as RTMP and outgoing processes, are included in the calculation. If the bandwidth is exceeded, HLS viewers receive the HTTP status code 509 (Bandwidth Limit Exceeded). 0 is unlimited."
 msgstr "Giden HLS veri aktarımı için saniyede Mbit cinsinden bir bant genişliği sınırı belirler. RTMP ve giden işlemler gibi tüm hizmetler hesaplamaya dahil edilir. Bant genişliği aşılırsa, HLS izleyicileri HTTP durum kodu 509 (Bant Genişliği Sınırı Aşıldı) alır. 0 sınırsızdır."
 
-#: src/views/Settings.js:1499
+#: src/views/Settings.js:1518
 msgid "Sets a viewer limit for HLS sessions. If the limit is exceeded, HLS viewers receive the HTTP status code 509 (Bandwidth Limit Exceeded). 0 is unlimited."
 msgstr "HLS oturumları için bir görüntüleyici sınırı belirler. Sınır aşılırsa, HLS izleyicileri HTTP durum kodu 509 (Bant Genişliği Sınırı Aşıldı) alır. 0 sınırsızdır."
 
-#: src/views/Settings.js:1319
+#: src/views/Settings.js:1329
 msgid "Setting for connection to the service."
 msgstr "Hizmete bağlantı için ayar."
 
-#: src/views/Settings.js:1219
+#: src/views/Settings.js:1229
 msgid "Settings"
 msgstr "Ayarlar"
 
-#: src/views/Settings.js:1221
+#: src/views/Settings.js:1231
 msgid "Settings (expert mode)"
 msgstr "Ayarlar (uzman modu)"
 
-#: src/views/Settings.js:1770
+#: src/views/Settings.js:1789
 msgid "Settings for /data path. The access is protected by"
 msgstr "Veri yolu için ayarlar. Erişim şu şekilde korunur"
 
-#: src/views/Settings.js:1696
+#: src/views/Settings.js:1715
 msgid "Settings for /memfs path."
 msgstr "Memfs yolu için ayarlar."
 
-#: src/views/Settings.js:1051
+#: src/views/Settings.js:1061
 msgid "Settings saved. All changes will be applied after restarting the application."
 msgstr "Ayarlar kaydedildi. Tüm değişiklikler uygulama yeniden başlatıldıktan sonra uygulanacaktır."
 
@@ -2587,7 +2599,7 @@ msgstr "Projeye bir referans gösterir."
 msgid "Sign up (free)"
 msgstr "Kaydolun (ücretsiz)"
 
-#: src/views/Edit/Sources/VirtualAudio.js:89
+#: src/views/Edit/Sources/VirtualAudio.js:90
 msgid "Silence"
 msgstr "Sessizlik"
 
@@ -2595,7 +2607,7 @@ msgstr "Sessizlik"
 msgid "Silence Audio"
 msgstr "Sesi Sustur"
 
-#: src/views/Edit/Sources/VirtualAudio.js:91
+#: src/views/Edit/Sources/VirtualAudio.js:92
 msgid "Sine"
 msgstr "Sinüs"
 
@@ -2616,7 +2628,7 @@ msgstr "Anlık görüntü"
 msgid "Social-login (OAuth2, 2FA)"
 msgstr "Sosyal giriş (OAuth2, 2FA)"
 
-#: src/views/Edit/Sources/Network.js:540
+#: src/views/Edit/Sources/Network.js:541
 msgid "Socket timeout (microseconds)"
 msgstr "Soket zaman aşımı (mikrosaniye)"
 
@@ -2625,8 +2637,8 @@ msgid "Software"
 msgstr "Yazılım"
 
 #: src/misc/controls/Source.js:74
-#: src/views/Edit/Sources/VirtualAudio.js:88
-#: src/views/Edit/Sources/VirtualVideo.js:112
+#: src/views/Edit/Sources/VirtualAudio.js:89
+#: src/views/Edit/Sources/VirtualVideo.js:113
 #: src/views/Publication/Add.js:475
 #: src/views/Publication/Edit.js:515
 msgid "Source"
@@ -2648,8 +2660,8 @@ msgid "Speed Preset"
 msgstr "Hız Ön Ayarı"
 
 #: src/views/Main/index.js:425
-#: src/views/Settings.js:1240
-#: src/views/Settings.js:2019
+#: src/views/Settings.js:1250
+#: src/views/Settings.js:2038
 msgid "SRT"
 msgstr "SRT"
 
@@ -2658,20 +2670,20 @@ msgid "SRT output"
 msgstr "SRT çıkışı"
 
 #: src/views/Edit/Wizard/Sources/InternalSRT.js:152
-#: src/views/Settings.js:2024
+#: src/views/Settings.js:2043
 msgid "SRT server"
 msgstr "SRT sunucusu"
 
-#: src/views/Edit/Sources/Network.js:1018
+#: src/views/Edit/Sources/Network.js:1019
 #: src/views/Edit/Wizard/Sources/InternalSRT.js:74
 msgid "SRT server is not enabled"
 msgstr "SRT sunucu etkin değil"
 
-#: src/views/Settings.js:2046
+#: src/views/Settings.js:2065
 msgid "SRT server listen address."
 msgstr "SRT sunucusu dinleme adresi."
 
-#: src/views/Settings.js:2059
+#: src/views/Settings.js:2078
 msgid "SRT token for publishing and playing. The token is the value of the streamid parameter 'token.'"
 msgstr "Yayınlama ve oynatma için SRT belirteci. Belirteç, streamid parametresi 'token'ın değeridir."
 
@@ -2679,21 +2691,21 @@ msgstr "Yayınlama ve oynatma için SRT belirteci. Belirteç, streamid parametre
 msgid "Stale timeout (seconds)"
 msgstr "Eski zaman aşımı (saniye)"
 
-#: src/views/Edit/Sources/Network.js:717
+#: src/views/Edit/Sources/Network.js:718
 msgid "start_at_zero"
 msgstr "start_at_zero"
 
-#: src/views/Settings.js:1621
+#: src/views/Settings.js:1640
 msgid "Statistics"
 msgstr "İstatistikler"
 
 #: src/misc/controls/HLS.js:65
-#: src/views/Settings.js:1238
-#: src/views/Settings.js:1688
+#: src/views/Settings.js:1248
+#: src/views/Settings.js:1707
 msgid "Storage"
 msgstr "Depolama"
 
-#: src/views/Settings.js:1679
+#: src/views/Settings.js:1698
 msgid "Stores the viewer statistics to the disk."
 msgstr "Görüntüleyici istatistiklerini diske kaydeder."
 
@@ -2761,14 +2773,14 @@ msgstr "Akış URL'si"
 msgid "Support datarhei Restreamer"
 msgstr "Destek datarhei Restreamer"
 
-#: src/views/Edit/Sources/Network.js:771
+#: src/views/Edit/Sources/Network.js:772
 #: src/views/Edit/Wizard/Sources/Network.js:72
 msgid "Supports HTTP (HLS, DASH), RTP, RTSP, RTMP, SRT and more."
 msgstr "HTTP (HLS, DASH), RTP, RTSP, RTMP, SRT ve daha fazlasını destekler."
 
 #: src/Footer.js:184
 #: src/Header.js:275
-#: src/views/Settings.js:2095
+#: src/views/Settings.js:2114
 msgid "System"
 msgstr "Sistem"
 
@@ -2789,11 +2801,11 @@ msgstr "Yayın web sitesini oluşturmak için kullanılacak şablon. Sil düğme
 msgid "Terms"
 msgstr "Şartlar"
 
-#: src/views/Edit/Sources/VirtualVideo.js:116
+#: src/views/Edit/Sources/VirtualVideo.js:117
 msgid "Test pattern"
 msgstr "Test şablonu"
 
-#: src/views/Edit/Sources/VirtualVideo.js:117
+#: src/views/Edit/Sources/VirtualVideo.js:118
 msgid "Test pattern (extended)"
 msgstr "Test şablonu (genişletilmiş)"
 
@@ -2801,15 +2813,15 @@ msgstr "Test şablonu (genişletilmiş)"
 msgid "Text colors"
 msgstr "Metin renkleri"
 
-#: src/views/Edit/Sources/VirtualAudio.js:131
+#: src/views/Edit/Sources/VirtualAudio.js:132
 msgid "The amplitude (0.0 - 1.0) of the generated audio stream"
 msgstr "Oluşturulan ses akışının genliği (0.0 - 1.0)"
 
-#: src/views/Settings.js:1304
+#: src/views/Settings.js:1314
 msgid "The application is using an older version of the settings."
 msgstr "Uygulama, ayarların eski bir sürümünü kullanıyor."
 
-#: src/views/Edit/Sources/Network.js:844
+#: src/views/Edit/Sources/Network.js:845
 msgid "The available FFmpeg binary doesn't support any of the required protocols."
 msgstr "Mevcut FFmpeg ikili dosyası gerekli protokollerin hiçbirini desteklemiyor."
 
@@ -2817,7 +2829,7 @@ msgstr "Mevcut FFmpeg ikili dosyası gerekli protokollerin hiçbirini desteklemi
 msgid "The bitrate of the audio stream."
 msgstr "Ses akışının bit hızı."
 
-#: src/views/Edit/Sources/VirtualAudio.js:150
+#: src/views/Edit/Sources/VirtualAudio.js:151
 msgid "The carrier frequency"
 msgstr "Taşıyıcı frekansı"
 
@@ -2852,7 +2864,7 @@ msgstr "Ses akışının düzeni."
 msgid "The maximum number of playlist segments. 0 will contain all the segments. 6 is recommended."
 msgstr "Çalma listesi segmentlerinin maksimum sayısı. 0 tüm segmentleri içerecektir. 6 tavsiye edilir."
 
-#: src/views/Edit/Sources/VirtualAudio.js:119
+#: src/views/Edit/Sources/VirtualAudio.js:120
 msgid "The noise color"
 msgstr "Gürültü rengi"
 
@@ -2861,8 +2873,8 @@ msgid "The person who associated a work with this deed has dedicated the work to
 msgstr "Bir çalışmayı bu senetle ilişkilendiren kişi, yasaların izin verdiği ölçüde, tüm ilgili ve komşu haklar da dahil olmak üzere, telif hakkı yasası uyarınca dünya çapında çalışma üzerindeki tüm haklarından feragat ederek çalışmayı kamu malı haline getirmiştir. Çalışmayı, ticari amaçlarla bile olsa, izin almaksızın kopyalayabilir, değiştirebilir, dağıtabilir ve icra edebilirsiniz."
 
 #: src/views/Settings.js:1409
-msgid "The public reachable domain name of the host this Restreamer is running on. Separate multiple domain names by a comma."
-msgstr "Bu Restreamer'ın üzerinde çalıştığı ana bilgisayarın genel erişilebilir alan adı. Birden fazla alan adını virgülle ayırın."
+#~ msgid "The public reachable domain name of the host this Restreamer is running on. Separate multiple domain names by a comma."
+#~ msgstr "Bu Restreamer'ın üzerinde çalıştığı ana bilgisayarın genel erişilebilir alan adı. Birden fazla alan adını virgülle ayırın."
 
 #: src/views/Publication/Edit.js:317
 msgid "The publication service \"{0}\" could not be deleted"
@@ -2889,15 +2901,15 @@ msgstr "RTMP çıktısı için RTMP Sunucusu gerekir."
 msgid "The sample rate of the audio stream."
 msgstr "Ses akışının örnekleme hızı."
 
-#: src/views/Edit/Sources/AudioLoop.js:95
-#: src/views/Edit/Sources/VideoLoop.js:103
+#: src/views/Edit/Sources/AudioLoop.js:96
+#: src/views/Edit/Sources/VideoLoop.js:104
 #: src/views/Playersite.js:231
 #: src/views/Publication/Player.js:206
 msgid "The selected file is too big (<0/>). Only <1/> are allowed."
 msgstr "Seçilen dosya çok büyük (<0/>). Yalnızca <1/>'e izin verilir."
 
-#: src/views/Edit/Sources/AudioLoop.js:88
-#: src/views/Edit/Sources/VideoLoop.js:96
+#: src/views/Edit/Sources/AudioLoop.js:89
+#: src/views/Edit/Sources/VideoLoop.js:97
 #: src/views/Playersite.js:224
 #: src/views/Publication/Player.js:199
 msgid "The selected file type ({0}) is not allowed. Allowed file types are {1}"
@@ -2943,11 +2955,11 @@ msgstr "Video kaynağı uyumlu bir ses akışı sağlamıyor. <0>Sessiz ses</0> 
 msgid "The video source is compatible. Select the desired resolution:"
 msgstr "Video kaynağı uyumludur. İstediğiniz çözünürlüğü seçin:"
 
-#: src/views/Settings.js:1276
+#: src/views/Settings.js:1286
 msgid "There are updates available. Here you get more information."
 msgstr "Mevcut güncellemeler var. Buradan daha fazla bilgi alabilirsiniz."
 
-#: src/views/Settings.js:1004
+#: src/views/Settings.js:1014
 msgid "There was a problem storing the settings. Settings not saved."
 msgstr "Ayarların kaydedilmesinde bir sorun oluştu. Ayarlar kaydedilmedi."
 
@@ -2955,8 +2967,8 @@ msgstr "Ayarların kaydedilmesinde bir sorun oluştu. Ayarlar kaydedilmedi."
 msgid "There was an error connecting to Restreamer Core at {0}."
 msgstr "Restreamer Core'a {0} adresinden bağlanırken bir hata oluştu."
 
-#: src/views/Edit/Sources/AudioLoop.js:102
-#: src/views/Edit/Sources/VideoLoop.js:110
+#: src/views/Edit/Sources/AudioLoop.js:103
+#: src/views/Edit/Sources/VideoLoop.js:111
 #: src/views/Playersite.js:238
 #: src/views/Publication/Player.js:213
 msgid "There was an error during upload: {0}"
@@ -2966,7 +2978,7 @@ msgstr "Yükleme sırasında bir hata oluştu: {0}"
 msgid "There was an error setting up the stream."
 msgstr "Akışın kurulumunda bir hata oluştu."
 
-#: src/views/Settings.js:1002
+#: src/views/Settings.js:1012
 msgid "There were some errors in the settings. Settings not saved."
 msgstr "Ayarlarda bazı hatalar vardı. Ayarlar kaydedilmedi."
 
@@ -3010,7 +3022,7 @@ msgstr "Bu lisans, yaratıcıya atıfta bulunulduğu sürece, yeniden kullanıc�
 msgid "This license allows reusers to distribute, remix, adapt, and build upon the material in any medium or format, so long as attribution is given to the creator. The license allows for commercial use. If you remix, adapt, or build upon the material, you must license the modified material under identical terms."
 msgstr "Bu lisans, yaratıcıya atıfta bulunulduğu sürece, yeniden kullanıcıların materyali herhangi bir ortam veya formatta dağıtmasına, remikslemesine, uyarlamasına ve üzerine inşa etmesine izin verir. Lisans ticari kullanıma izin verir. Materyali yeniden karıştırır, uyarlar veya üzerine inşa ederseniz, değiştirilmiş materyali aynı koşullar altında lisanslamanız gerekir."
 
-#: src/views/Edit/Sources/Network.js:781
+#: src/views/Edit/Sources/Network.js:782
 msgid "This protocol is unknown or not supported by the available FFmpeg binary."
 msgstr "Bu profil bilinmiyor ya da FFmpeg tarafından desteklenmiyor."
 
@@ -3046,7 +3058,7 @@ msgstr "Karo Sıraları"
 msgid "Tiles"
 msgstr "Fayanslar"
 
-#: src/views/Settings.js:1666
+#: src/views/Settings.js:1685
 msgid "Time until an inactive viewer connection is treated as closed."
 msgstr "Etkin olmayan bir görüntüleyici bağlantısının kapalı olarak değerlendirilmesine kadar geçen süre."
 
@@ -3054,9 +3066,9 @@ msgstr "Etkin olmayan bir görüntüleyici bağlantısının kapalı olarak değ
 msgid "To stabilize the system, increase the HLS segment length for the keyframe interval by 2-3 * (Processing and Control)."
 msgstr "Sistemi stabilize etmek için, ana kare aralığı için HLS segment uzunluğunu 2-3 * (İşleme ve Kontrol) kadar artırın."
 
-#: src/views/Settings.js:1357
-#: src/views/Settings.js:2002
-#: src/views/Settings.js:2051
+#: src/views/Settings.js:1367
+#: src/views/Settings.js:2021
+#: src/views/Settings.js:2070
 msgid "Token"
 msgstr "Token"
 
@@ -3197,16 +3209,16 @@ msgstr "Tune"
 #~ msgid "Type"
 #~ msgstr ""
 
-#: src/views/Edit/Sources/Network.js:531
+#: src/views/Edit/Sources/Network.js:532
 #: src/views/Edit/Wizard/Sources/Network.js:77
 msgid "UDP transport"
 msgstr "UDP aktarımı"
 
-#: src/views/Settings.js:1204
+#: src/views/Settings.js:1214
 msgid "Unable to load the config."
 msgstr "Yapılandırma yüklenemiyor."
 
-#: src/views/Settings.js:1339
+#: src/views/Settings.js:1349
 msgid "Unique ident on the service."
 msgstr "Hizmette benzersiz kimlik."
 
@@ -3214,8 +3226,8 @@ msgstr "Hizmette benzersiz kimlik."
 msgid "Unknown"
 msgstr "Bilinmiyor"
 
-#: src/views/Edit/Sources/AudioLoop.js:105
-#: src/views/Edit/Sources/VideoLoop.js:113
+#: src/views/Edit/Sources/AudioLoop.js:106
+#: src/views/Edit/Sources/VideoLoop.js:114
 #: src/views/Playersite.js:241
 #: src/views/Publication/Player.js:216
 msgid "Unknown upload error"
@@ -3229,8 +3241,8 @@ msgstr "Seçilmemiş"
 msgid "Update details (Changelog)"
 msgstr "Güncelleme ayrıntıları (Changelog)"
 
-#: src/views/Edit/Sources/AudioLoop.js:146
-#: src/views/Edit/Sources/VideoLoop.js:154
+#: src/views/Edit/Sources/AudioLoop.js:147
+#: src/views/Edit/Sources/VideoLoop.js:155
 #: src/views/Playersite.js:514
 #: src/views/Playersite.js:534
 #: src/views/Playersite.js:672
@@ -3239,16 +3251,16 @@ msgstr "Güncelleme ayrıntıları (Changelog)"
 msgid "Upload"
 msgstr "Yükle"
 
-#: src/views/Edit/Sources/AudioLoop.js:138
+#: src/views/Edit/Sources/AudioLoop.js:139
 msgid "Upload an audio file ({0}) in order to loop it."
 msgstr "Döngü yapmak için bir ses dosyası ({0}) yükleyin."
 
-#: src/views/Edit/Sources/VideoLoop.js:146
+#: src/views/Edit/Sources/VideoLoop.js:147
 msgid "Upload an image or video file ({0}) in order to loop it."
 msgstr "Döngü oluşturmak için bir resim veya video dosyası ({0}) yükleyin."
 
-#: src/views/Edit/Sources/AudioLoop.js:149
-#: src/views/Edit/Sources/VideoLoop.js:157
+#: src/views/Edit/Sources/AudioLoop.js:150
+#: src/views/Edit/Sources/VideoLoop.js:158
 #: src/views/Playersite.js:537
 #: src/views/Playersite.js:675
 msgid "Uploading the file failed"
@@ -3284,7 +3296,7 @@ msgstr "Telif hakkınızı kullanın ve doğru görsel lisansını seçin. Herke
 msgid "Use your copyright and choose the right image licence. Whether free for all or highly restricted. Briefly discuss what others are allowed to do with your image."
 msgstr "Telif hakkınızı kullanın ve doğru görsel lisansını seçin. İster herkes için ücretsiz ister oldukça kısıtlı olsun. Başkalarının görselinizle ne yapmasına izin verildiğini kısaca tartışın."
 
-#: src/views/Edit/Sources/Network.js:722
+#: src/views/Edit/Sources/Network.js:723
 msgid "use_wallclock_as_timestamps"
 msgstr "use_wallclock_as_timestamps"
 
@@ -3292,7 +3304,7 @@ msgstr "use_wallclock_as_timestamps"
 msgid "User registration"
 msgstr "Kullanıcı kaydı"
 
-#: src/views/Edit/Sources/Network.js:793
+#: src/views/Edit/Sources/Network.js:794
 #: src/views/Edit/Wizard/Sources/Network.js:84
 #: src/views/Login.js:272
 #: src/views/Publication/Services/DaCast.js:131
@@ -3301,17 +3313,17 @@ msgstr "Kullanıcı kaydı"
 #: src/views/Publication/Services/Red5.js:146
 #: src/views/Publication/Services/RTSP.js:153
 #: src/views/Publication/Services/WOWZA.js:168
-#: src/views/Settings.js:1556
-#: src/views/Settings.js:1714
+#: src/views/Settings.js:1575
+#: src/views/Settings.js:1733
 msgid "Username"
 msgstr "Kullanıcı Adı"
 
-#: src/views/Settings.js:1562
-#: src/views/Settings.js:1722
+#: src/views/Settings.js:1581
+#: src/views/Settings.js:1741
 msgid "Username for authorization."
 msgstr "Yetkilendirme için kullanıcı adı."
 
-#: src/views/Edit/Sources/Network.js:798
+#: src/views/Edit/Sources/Network.js:799
 #: src/views/Edit/Wizard/Sources/Network.js:90
 msgid "Username for the device."
 msgstr "Cihaz için kullanıcı adı."
@@ -3324,7 +3336,7 @@ msgstr "V4L2_M2M deneyseldir."
 msgid "Variable frame rate (VFR)"
 msgstr "Değişken kare hızı (VFR)"
 
-#: src/views/Edit/Sources/VirtualAudio.js:116
+#: src/views/Edit/Sources/VirtualAudio.js:117
 msgid "velvet"
 msgstr "kadife"
 
@@ -3336,9 +3348,9 @@ msgstr "Dikey Çevirme"
 msgid "Video"
 msgstr "Video"
 
-#: src/views/Edit/Sources/AVFoundation.js:126
-#: src/views/Edit/Sources/Raspicam.js:98
-#: src/views/Edit/Sources/V4L.js:112
+#: src/views/Edit/Sources/AVFoundation.js:127
+#: src/views/Edit/Sources/Raspicam.js:99
+#: src/views/Edit/Sources/V4L.js:113
 #: src/views/Edit/Wizard/Sources/AVFoundation.js:82
 #: src/views/Edit/Wizard/Sources/Raspicam.js:86
 #: src/views/Edit/Wizard/Sources/V4L.js:105
@@ -3357,7 +3369,7 @@ msgstr "Video ayarları"
 msgid "Video setup"
 msgstr "Video kurulumu"
 
-#: src/views/Edit/Sources/VideoAudio.js:45
+#: src/views/Edit/Sources/VideoAudio.js:46
 msgid "Video source"
 msgstr "Video kaynağı"
 
@@ -3368,12 +3380,12 @@ msgstr "Video kaynağı"
 msgid "Viewer"
 msgstr "Görüntüleyici"
 
-#: src/views/Edit/Sources/VirtualAudio.js:115
+#: src/views/Edit/Sources/VirtualAudio.js:116
 msgid "violet"
 msgstr "menekşe"
 
-#: src/views/Edit/Sources/VirtualAudio.js:187
-#: src/views/Edit/Sources/VirtualVideo.js:206
+#: src/views/Edit/Sources/VirtualAudio.js:188
+#: src/views/Edit/Sources/VirtualVideo.js:207
 msgid "Virtual source"
 msgstr "Sanal kaynak"
 
@@ -3401,7 +3413,7 @@ msgstr "Hangi hız ön ayarının kullanılacağı."
 msgid "Where to store the HLS playlist and segments. In-Memory is recommended."
 msgstr "HLS çalma listesinin ve segmentlerin nerede saklanacağı. Bellek İçi önerilir."
 
-#: src/views/Edit/Sources/VirtualAudio.js:111
+#: src/views/Edit/Sources/VirtualAudio.js:112
 msgid "white"
 msgstr "beyaz"
 
@@ -3409,7 +3421,7 @@ msgstr "beyaz"
 msgid "Width"
 msgstr "Genişlik"
 
-#: src/views/Settings.js:1701
+#: src/views/Settings.js:1720
 msgid "Write protection"
 msgstr "Koruma yazın"
 
@@ -3425,7 +3437,7 @@ msgstr "Evet"
 msgid "You can't abort the wizard because at least one input must be defined."
 msgstr "Sihirbazı iptal edemezsiniz çünkü en az bir girdi tanımlanmış olmalıdır."
 
-#: src/views/Settings.js:2288
+#: src/views/Settings.js:2307
 msgid "You have changed the configuration. In order for the changes to take effect, you have to restart the application. Do you want to restart now?"
 msgstr "Yapılandırmayı değiştirdiniz. Değişikliklerin etkili olması için uygulamayı yeniden başlatmanız gerekir. Şimdi yeniden başlatmak istiyor musunuz?"
 
@@ -3446,6 +3458,6 @@ msgstr "Akışınızın kodlanması gerekiyor, ancak uygun bir kodlayıcı mevcu
 msgid "Your stream needs to be encoded. Choose the desired encoder:"
 msgstr "Akışınızın kodlanması gerekir. İstediğiniz kodlayıcıyı seçin:"
 
-#: src/views/Edit/Sources/VirtualVideo.js:119
+#: src/views/Edit/Sources/VirtualVideo.js:120
 msgid "YUV test pattern"
 msgstr "YUV test deseni"

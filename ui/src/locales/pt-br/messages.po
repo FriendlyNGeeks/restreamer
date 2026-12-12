@@ -48,8 +48,8 @@ msgstr "7 (+ formato MP4 fragmentado)"
 #: src/views/Edit/Profile.js:599
 #: src/views/Edit/Wizard/Abort.js:14
 #: src/views/Publication/Edit.js:631
-#: src/views/Settings.js:2278
-#: src/views/Settings.js:2300
+#: src/views/Settings.js:2297
+#: src/views/Settings.js:2319
 msgid "Abort"
 msgstr "Abortar"
 
@@ -94,7 +94,7 @@ msgstr ""
 msgid "Additional channels to display on the playersite."
 msgstr ""
 
-#: src/views/Edit/Sources/Network.js:765
+#: src/views/Edit/Sources/Network.js:766
 #: src/views/Edit/Wizard/Sources/Network.js:66
 #: src/views/Publication/Services/Azure.js:98
 #: src/views/Publication/Services/Brightcove.js:95
@@ -111,7 +111,7 @@ msgstr ""
 #: src/views/Publication/Services/SRT.js:161
 #: src/views/Publication/Services/UDP.js:127
 #: src/views/Publication/Services/WOWZA.js:132
-#: src/views/Settings.js:1396
+#: src/views/Settings.js:1406
 msgid "Address"
 msgstr "Endereço"
 
@@ -119,16 +119,16 @@ msgstr "Endereço"
 msgid "Address for the background image."
 msgstr "Endereço para a imagem de fundo."
 
-#: src/views/Settings.js:1426
+#: src/views/Settings.js:1445
 msgid "Address to listen on for HTTP requests."
 msgstr "Endereço para ouvir os pedidos HTTP."
 
-#: src/views/Settings.js:1440
+#: src/views/Settings.js:1459
 msgid "Address to listen on for HTTPS requests."
 msgstr "Endereço para ouvir os pedidos de HTTPS."
 
-#: src/views/Edit/Sources/Network.js:972
-#: src/views/Edit/Sources/Network.js:1066
+#: src/views/Edit/Sources/Network.js:973
+#: src/views/Edit/Sources/Network.js:1067
 #: src/views/Edit/Wizard/Sources/InternalRTMP.js:122
 #: src/views/Edit/Wizard/Sources/InternalSRT.js:122
 msgid "Address:"
@@ -142,7 +142,7 @@ msgstr "Ajuste as cores e o fundo do site de publicação como você quiser."
 msgid "Advanced monitoring"
 msgstr "Monitoramento avançado"
 
-#: src/views/Edit/Sources/Network.js:518
+#: src/views/Edit/Sources/Network.js:519
 #: src/views/Publication/Services/DASH.js:204
 #: src/views/Publication/Services/HLS.js:193
 #: src/views/Publication/Services/Icecast.js:172
@@ -176,23 +176,23 @@ msgstr "Todos"
 msgid "All frames"
 msgstr "Todos os quadros"
 
-#: src/views/Settings.js:1257
+#: src/views/Settings.js:1267
 msgid "All important system settings."
 msgstr "Todas as configurações importantes do sistema."
 
-#: src/views/Settings.js:1594
+#: src/views/Settings.js:1613
 msgid "Allow all referrer"
 msgstr "Permitir a todos os encaminhadores"
 
-#: src/views/Settings.js:1634
+#: src/views/Settings.js:1653
 msgid "Allow counting how many viewers the stream has."
 msgstr "Permitir contar quantos espectadores o fluxo tem."
 
-#: src/views/Edit/Sources/ALSA.js:156
+#: src/views/Edit/Sources/ALSA.js:157
 msgid "ALSA"
 msgstr "ALSA"
 
-#: src/views/Edit/Sources/VirtualAudio.js:126
+#: src/views/Edit/Sources/VirtualAudio.js:127
 msgid "Amplitude"
 msgstr "Amplitude"
 
@@ -200,11 +200,11 @@ msgstr "Amplitude"
 msgid "An environment variable sets this value."
 msgstr "Uma variável de ambiente define este valor."
 
-#: src/views/Settings.js:1000
+#: src/views/Settings.js:1010
 msgid "API endpoint not found. Settings not saved."
 msgstr "Ponto final API não encontrado. Configurações não salvas."
 
-#: src/views/Settings.js:1989
+#: src/views/Settings.js:2008
 msgid "App"
 msgstr "App"
 
@@ -222,8 +222,8 @@ msgstr "Você tem certeza de que quer abortar o feiticeiro?"
 msgid "Audio"
 msgstr "Áudio"
 
-#: src/views/Edit/Sources/ALSA.js:114
-#: src/views/Edit/Sources/AVFoundation.js:159
+#: src/views/Edit/Sources/ALSA.js:115
+#: src/views/Edit/Sources/AVFoundation.js:160
 msgid "Audio device"
 msgstr "Dispositivo de áudio"
 
@@ -262,8 +262,8 @@ msgstr "Auth0 Inquilino"
 msgid "Author"
 msgstr "Autor"
 
-#: src/views/Settings.js:1236
-#: src/views/Settings.js:1529
+#: src/views/Settings.js:1246
+#: src/views/Settings.js:1548
 msgid "Authorization"
 msgstr "Autorização"
 
@@ -275,6 +275,10 @@ msgstr "Auto"
 msgid "Automatic cleanup of all media data"
 msgstr "Limpeza automática de todos os dados da mídia"
 
+#: src/views/Settings.js:1427
+msgid "Automatically detect the public IP when no address is set"
+msgstr ""
+
 #: src/views/Publication/Player.js:524
 msgid "Autoplay"
 msgstr "Autoplay"
@@ -283,11 +287,11 @@ msgstr "Autoplay"
 msgid "Available"
 msgstr "Disponível em"
 
-#: src/views/Edit/Sources/AVFoundation.js:221
+#: src/views/Edit/Sources/AVFoundation.js:222
 msgid "AVFoundation"
 msgstr "AVFoundation"
 
-#: src/views/Edit/Sources/Network.js:730
+#: src/views/Edit/Sources/Network.js:731
 msgid "avoid_negative_ts"
 msgstr "avoid_negative_ts"
 
@@ -331,7 +335,7 @@ msgstr "URL de backup"
 msgid "Bandwidth"
 msgstr "Largura de banda"
 
-#: src/views/Settings.js:1485
+#: src/views/Settings.js:1504
 msgid "Bandwidth control"
 msgstr "Controle de largura de banda"
 
@@ -340,11 +344,11 @@ msgid "Banner"
 msgstr "Banner"
 
 #: src/views/Login.js:241
-#: src/views/Settings.js:1534
+#: src/views/Settings.js:1553
 msgid "Basic"
 msgstr "Básico"
 
-#: src/views/Edit/Sources/VirtualAudio.js:157
+#: src/views/Edit/Sources/VirtualAudio.js:158
 msgid "Beep factor"
 msgstr "Fator Beep"
 
@@ -353,11 +357,11 @@ msgstr "Fator Beep"
 msgid "Bitrate"
 msgstr "Taxa de bits"
 
-#: src/views/Settings.js:1903
+#: src/views/Settings.js:1922
 msgid "Block cache types"
 msgstr "Tipos de cache em bloco"
 
-#: src/views/Edit/Sources/VirtualAudio.js:114
+#: src/views/Edit/Sources/VirtualAudio.js:115
 msgid "blue"
 msgstr "azul"
 
@@ -370,7 +374,7 @@ msgstr "Campo inferior"
 msgid "Briefly describe what the audience will see during the live stream."
 msgstr "Descrever brevemente o que o público verá durante a transmissão ao vivo."
 
-#: src/views/Edit/Sources/VirtualAudio.js:113
+#: src/views/Edit/Sources/VirtualAudio.js:114
 msgid "brown"
 msgstr "marrom"
 
@@ -386,15 +390,15 @@ msgstr "Por altura"
 msgid "By width"
 msgstr "Por largura"
 
-#: src/views/Settings.js:1805
+#: src/views/Settings.js:1824
 msgid "Cache for files on /data."
 msgstr "Cache para arquivos em /dados."
 
-#: src/views/Settings.js:1847
+#: src/views/Settings.js:1866
 msgid "Cache time (Seconds)"
 msgstr "Tempo de cache (Segundos)"
 
-#: src/views/Settings.js:1888
+#: src/views/Settings.js:1907
 msgid "Cache types"
 msgstr "Tipos de cachês"
 
@@ -402,11 +406,11 @@ msgstr "Tipos de cachês"
 msgid "Capture buffer"
 msgstr "Tampão de captura"
 
-#: src/views/Edit/Sources/AVFoundation.js:197
+#: src/views/Edit/Sources/AVFoundation.js:198
 msgid "Capture clicks"
 msgstr "Cliques de captura"
 
-#: src/views/Edit/Sources/AVFoundation.js:194
+#: src/views/Edit/Sources/AVFoundation.js:195
 msgid "Capture cursor"
 msgstr "Captura do cursor"
 
@@ -414,11 +418,11 @@ msgstr "Captura do cursor"
 msgid "Channel \"{0}\" saved"
 msgstr "Canal \"{0}\" salvo"
 
-#: src/views/Edit/Sources/ALSA.js:129
+#: src/views/Edit/Sources/ALSA.js:130
 msgid "Channels"
 msgstr "Canais"
 
-#: src/views/Settings.js:1266
+#: src/views/Settings.js:1276
 msgid "Check for updates"
 msgstr "Verificar por atualizações"
 
@@ -434,15 +438,15 @@ msgstr "Escolha um fluxo de vídeo"
 msgid "Choose an audio stream"
 msgstr "Escolha um fluxo de áudio"
 
-#: src/views/Edit/Sources/ALSA.js:96
-#: src/views/Edit/Sources/Framebuffer.js:80
-#: src/views/Edit/Sources/Raspicam.js:93
-#: src/views/Edit/Sources/V4L.js:93
+#: src/views/Edit/Sources/ALSA.js:97
+#: src/views/Edit/Sources/Framebuffer.js:81
+#: src/views/Edit/Sources/Raspicam.js:94
+#: src/views/Edit/Sources/V4L.js:94
 msgid "Choose an input device ..."
 msgstr "Escolha um dispositivo de entrada ..."
 
-#: src/views/Edit/Sources/Network.js:948
-#: src/views/Edit/Sources/Network.js:1042
+#: src/views/Edit/Sources/Network.js:949
+#: src/views/Edit/Sources/Network.js:1043
 #: src/views/Edit/Wizard/Sources/InternalRTMP.js:96
 #: src/views/Edit/Wizard/Sources/InternalSRT.js:96
 msgid "Choose an input stream ..."
@@ -479,7 +483,7 @@ msgstr "Pedaço"
 #: src/views/Publication/Add.js:558
 #: src/views/Publication/Edit.js:595
 #: src/views/Publication/Player.js:536
-#: src/views/Settings.js:2219
+#: src/views/Settings.js:2238
 msgid "Close"
 msgstr "Fechar"
 
@@ -493,7 +497,7 @@ msgstr "Injeção de código"
 msgid "Codec"
 msgstr "Codec"
 
-#: src/views/Edit/Sources/VirtualAudio.js:110
+#: src/views/Edit/Sources/VirtualAudio.js:111
 msgid "Color"
 msgstr "Cor"
 
@@ -501,7 +505,7 @@ msgstr "Cor"
 msgid "Command"
 msgstr "Comando"
 
-#: src/views/Settings.js:1376
+#: src/views/Settings.js:1386
 msgid "Config"
 msgstr "Config"
 
@@ -553,7 +557,7 @@ msgstr "Conteúdo"
 msgid "Content URL"
 msgstr "URL do conteúdo"
 
-#: src/views/Edit/Sources/Network.js:715
+#: src/views/Edit/Sources/Network.js:716
 msgid "copyts"
 msgstr "copyts"
 
@@ -597,18 +601,18 @@ msgstr "Creative Commons"
 #: src/misc/filters/audio/Resample.js:114
 #: src/misc/filters/audio/Volume.js:58
 #: src/misc/filters/video/Framerate.js:48
-#: src/views/Edit/Sources/ALSA.js:101
-#: src/views/Edit/Sources/AVFoundation.js:120
-#: src/views/Edit/Sources/AVFoundation.js:153
-#: src/views/Edit/Sources/V4L.js:99
+#: src/views/Edit/Sources/ALSA.js:102
+#: src/views/Edit/Sources/AVFoundation.js:121
+#: src/views/Edit/Sources/AVFoundation.js:154
+#: src/views/Edit/Sources/V4L.js:100
 msgid "Custom ..."
 msgstr "Personalizado ..."
 
-#: src/views/Edit/Sources/ALSA.js:115
+#: src/views/Edit/Sources/ALSA.js:116
 msgid "Custom audio device"
 msgstr "Dispositivo de áudio personalizado"
 
-#: src/views/Edit/Sources/AVFoundation.js:160
+#: src/views/Edit/Sources/AVFoundation.js:161
 msgid "Custom audio index"
 msgstr "Índice de áudio personalizado"
 
@@ -625,7 +629,7 @@ msgstr "Injeção de código personalizado"
 msgid "Custom delay"
 msgstr "Atraso personalizado"
 
-#: src/views/Edit/Sources/Framebuffer.js:88
+#: src/views/Edit/Sources/Framebuffer.js:89
 msgid "Custom device"
 msgstr "Dispositivo personalizado"
 
@@ -639,7 +643,7 @@ msgstr "Formato personalizado"
 msgid "Custom framerate"
 msgstr "Framerate personalizado"
 
-#: src/views/Settings.js:1382
+#: src/views/Settings.js:1392
 msgid "Custom JSON config for datarhei Core."
 msgstr "Configuração JSON personalizada para datarhei Core."
 
@@ -657,7 +661,7 @@ msgstr "Layout personalizado"
 msgid "Custom sampling (Hz)"
 msgstr "Amostragem personalizada (Hz)"
 
-#: src/views/Edit/Sources/VirtualVideo.js:149
+#: src/views/Edit/Sources/VirtualVideo.js:150
 msgid "Custom scale"
 msgstr "Escala personalizada"
 
@@ -667,11 +671,11 @@ msgstr "Escala personalizada"
 msgid "Custom size"
 msgstr "Tamanho personalizado"
 
-#: src/views/Edit/Sources/V4L.js:113
+#: src/views/Edit/Sources/V4L.js:114
 msgid "Custom video device"
 msgstr "Dispositivo de vídeo personalizado"
 
-#: src/views/Edit/Sources/AVFoundation.js:127
+#: src/views/Edit/Sources/AVFoundation.js:128
 msgid "Custom video index"
 msgstr "Índice de vídeo personalizado"
 
@@ -681,7 +685,7 @@ msgstr "Índice de vídeo personalizado"
 msgid "Data copied to clipboard"
 msgstr "Dados copiados para a prancheta"
 
-#: src/views/Edit/Sources/VirtualVideo.js:167
+#: src/views/Edit/Sources/VirtualVideo.js:168
 msgid "Death color"
 msgstr "Cor da morte"
 
@@ -694,8 +698,8 @@ msgstr "Decibéis (dB)"
 msgid "Decoder"
 msgstr "Decodificador"
 
-#: src/views/Edit/Sources/AVFoundation.js:115
-#: src/views/Edit/Sources/AVFoundation.js:149
+#: src/views/Edit/Sources/AVFoundation.js:116
+#: src/views/Edit/Sources/AVFoundation.js:150
 #: src/views/Edit/Wizard/Sources/AVFoundation.js:76
 #: src/views/Edit/Wizard/Sources/AVFoundation.js:105
 #: src/views/Playersite.js:483
@@ -704,13 +708,17 @@ msgstr "Decodificador"
 msgid "Default"
 msgstr "Predefinição"
 
-#: src/views/Edit/Sources/Network.js:656
+#: src/views/Edit/Sources/Network.js:657
 msgid "Default {0}"
 msgstr "Padrão {0}"
 
-#: src/views/Edit/Sources/Network.js:696
+#: src/views/Edit/Sources/Network.js:697
 msgid "Default {0} ({1} seconds)"
 msgstr "Default {0} ({1} segundos)"
+
+#: src/views/Settings.js:1411
+msgid "Default hostname or IP address"
+msgstr ""
 
 #: src/misc/filters/video/Bwdif.js:128
 msgid "Deinterlace (bwdif)"
@@ -732,7 +740,7 @@ msgstr "Desinterlaçar a paridade"
 msgid "Delay"
 msgstr "Atraso"
 
-#: src/views/Edit/Sources/ALSA.js:132
+#: src/views/Edit/Sources/ALSA.js:133
 msgid "Delay (ms)"
 msgstr "Atraso (ms)"
 
@@ -763,7 +771,7 @@ msgstr "Descrição"
 msgid "Design"
 msgstr "Projeto"
 
-#: src/views/Edit/Sources/Framebuffer.js:87
+#: src/views/Edit/Sources/Framebuffer.js:88
 #: src/views/Edit/Wizard/Audio.js:87
 #: src/views/Publication/Services/Framebuffer.js:93
 msgid "Device"
@@ -785,12 +793,12 @@ msgid "Disconnecting ..."
 msgstr "Desconectando ..."
 
 #: src/misc/controls/HLS.js:70
-#: src/views/Settings.js:1767
+#: src/views/Settings.js:1786
 msgid "Disk"
 msgstr "Disco"
 
-#: src/views/Settings.js:1802
-#: src/views/Settings.js:1810
+#: src/views/Settings.js:1821
+#: src/views/Settings.js:1829
 msgid "Disk cache"
 msgstr "Cache de disco"
 
@@ -799,7 +807,7 @@ msgstr "Cache de disco"
 msgid "Disk storage"
 msgstr "Armazenamento em disco"
 
-#: src/views/Settings.js:2310
+#: src/views/Settings.js:2329
 msgid "Do you really want to restart the application now?"
 msgstr "Você realmente quer reiniciar a aplicação agora?"
 
@@ -864,7 +872,7 @@ msgstr "EDIT: Jogador"
 msgid "EDIT: Publication Website"
 msgstr "EDIT: Site de publicação"
 
-#: src/views/Settings.js:1466
+#: src/views/Settings.js:1485
 msgid "Email"
 msgstr "Email"
 
@@ -877,7 +885,7 @@ msgstr "Embutir"
 msgid "Enable"
 msgstr "Habilitar"
 
-#: src/views/Edit/Sources/VirtualAudio.js:162
+#: src/views/Edit/Sources/VirtualAudio.js:163
 msgid "Enable a periodic beep every second with this value times the carrier frequency"
 msgstr "Habilitar um bip periódico a cada segundo com este valor vezes a freqüência portadora"
 
@@ -900,7 +908,7 @@ msgstr "Habilitar agora"
 msgid "Enable primary stream"
 msgstr "Habilitar o fluxo primário"
 
-#: src/views/Edit/Sources/Network.js:929
+#: src/views/Edit/Sources/Network.js:930
 #: src/views/Edit/Wizard/Sources/InternalRTMP.js:79
 msgid "Enable RTMP server ..."
 msgstr "Habilitar servidor RTMP ..."
@@ -913,16 +921,16 @@ msgstr "Habilitar a transferência de RTMPS"
 msgid "Enable snapshots"
 msgstr "Habilitar instantâneos"
 
-#: src/views/Edit/Sources/Network.js:1023
+#: src/views/Edit/Sources/Network.js:1024
 #: src/views/Edit/Wizard/Sources/InternalSRT.js:79
 msgid "Enable SRT server ..."
 msgstr "Habilitar servidor SRT ..."
 
-#: src/views/Settings.js:1549
+#: src/views/Settings.js:1568
 msgid "Enabling authorization is strongly advised. Otherwise, anybody can access this instance."
 msgstr "Aconselha-se vivamente a autorização. Caso contrário, qualquer pessoa pode ter acesso a esta instância."
 
-#: src/views/Settings.js:1709
+#: src/views/Settings.js:1728
 msgid "Enabling basic auth is strongly advised. Otherwise, anybody could write data to /memfs."
 msgstr "Aconselha-se vivamente que se habilite a auth básica. Caso contrário, qualquer pessoa poderia escrever dados para /memfs."
 
@@ -950,10 +958,14 @@ msgstr "Digite um nome para o novo canal."
 msgid "Enter password"
 msgstr "Digite a senha"
 
-#: src/views/Edit/Sources/Network.js:758
+#: src/views/Edit/Sources/Network.js:759
 #: src/views/Edit/Wizard/Sources/Network.js:59
 msgid "Enter the address of your network source:"
 msgstr "Digite o endereço de sua fonte de rede:"
+
+#: src/views/Settings.js:1419
+msgid "Enter the hostname or IP address clients use to reach this Restreamer. The first entry is used in stream URLs. Separate additional addresses with commas. Do not include a protocol or port."
+msgstr ""
 
 #: src/views/Password.js:110
 msgid "Enter username"
@@ -967,7 +979,7 @@ msgstr "Codificador de entropia"
 #: src/views/Incompatible.js:30
 #: src/views/Invalid.js:29
 #: src/views/Publication/Process.js:63
-#: src/views/Settings.js:1202
+#: src/views/Settings.js:1212
 msgid "Error"
 msgstr "Erro"
 
@@ -990,7 +1002,7 @@ msgstr "Expande a área acima da lista de canais (bate-papo ao vivo)."
 msgid "Expands the area under the channel description (comment boxes)."
 msgstr "Expande a área sob a descrição do canal (caixas de comentários)."
 
-#: src/views/Settings.js:1293
+#: src/views/Settings.js:1303
 msgid "Expert mode"
 msgstr "Modo especialista"
 
@@ -1068,12 +1080,12 @@ msgstr "Falha na atualização do site do jogador"
 msgid "Failed to verify the source. Please check the address."
 msgstr "Falha na verificação da fonte. Por favor, verifique o endereço."
 
-#: src/views/Settings.js:2181
+#: src/views/Settings.js:2200
 msgid "FFmpeg"
 msgstr "FFmpeg"
 
-#: src/views/Edit/Sources/AudioLoop.js:142
-#: src/views/Edit/Sources/VideoLoop.js:150
+#: src/views/Edit/Sources/AudioLoop.js:143
+#: src/views/Edit/Sources/VideoLoop.js:151
 msgid "File path"
 msgstr "Caminho do arquivo"
 
@@ -1089,7 +1101,7 @@ msgstr "Terminar"
 msgid "Fix size"
 msgstr "Tamanho fixo"
 
-#: src/views/Edit/Sources/VirtualVideo.js:182
+#: src/views/Edit/Sources/VirtualVideo.js:183
 msgid "Flags"
 msgstr "Bandeiras"
 
@@ -1101,7 +1113,7 @@ msgstr "Para Javascripts."
 msgid "For Stylesheets."
 msgstr "Para Fichas de Estilo."
 
-#: src/views/Edit/Sources/Network.js:561
+#: src/views/Edit/Sources/Network.js:562
 msgid "Force input framerate"
 msgstr "Forçar o frame de entrada"
 
@@ -1126,13 +1138,13 @@ msgstr "Gotas de moldura"
 msgid "Frame is passed through (Passthrough)"
 msgstr "A moldura é atravessada (Passthrough)"
 
-#: src/views/Edit/Sources/Framebuffer.js:129
+#: src/views/Edit/Sources/Framebuffer.js:130
 msgid "Framebuffer"
 msgstr "Framebuffer"
 
 #: src/misc/coders/settings/Video.js:135
 #: src/misc/filters/video/Framerate.js:65
-#: src/views/Edit/Sources/Network.js:574
+#: src/views/Edit/Sources/Network.js:575
 msgid "Framerate"
 msgstr "Framerate"
 
@@ -1144,13 +1156,13 @@ msgstr "Conversão de taxa de quadros (interpolação de quadros)"
 msgid "Framerate mode"
 msgstr "Modo Framerate"
 
-#: src/views/Edit/Sources/VirtualAudio.js:145
+#: src/views/Edit/Sources/VirtualAudio.js:146
 msgid "Frequency (Hz)"
 msgstr "Freqüência (Hz)"
 
 #: src/views/Edit/index.js:418
 #: src/views/Edit/index.js:430
-#: src/views/Edit/Sources/Network.js:612
+#: src/views/Edit/Sources/Network.js:613
 #: src/views/Playersite.js:328
 #: src/views/Playersite.js:341
 #: src/views/Publication/Add.js:414
@@ -1162,8 +1174,8 @@ msgstr "Freqüência (Hz)"
 #: src/views/Publication/Services/RTMP.js:181
 #: src/views/Publication/Services/RTSP.js:169
 #: src/views/Publication/Services/SRT.js:177
-#: src/views/Settings.js:1231
-#: src/views/Settings.js:1252
+#: src/views/Settings.js:1241
+#: src/views/Settings.js:1262
 msgid "General"
 msgstr "Geral"
 
@@ -1193,7 +1205,7 @@ msgstr "Google Analytics ID"
 msgid "Google Analytics Tracker Name"
 msgstr "Nome do Google Analytics Tracker"
 
-#: src/views/Edit/Sources/V4L.js:154
+#: src/views/Edit/Sources/V4L.js:155
 #: src/views/Edit/Wizard/Sources/V4L.js:140
 msgid "Hardware device"
 msgstr "Dispositivo de ferragens"
@@ -1222,7 +1234,7 @@ msgstr "Saída HLS"
 msgid "HLS server"
 msgstr "Servidor HLS"
 
-#: src/views/Settings.js:1626
+#: src/views/Settings.js:1645
 msgid "HLS statistic for the In-memory storage"
 msgstr "Estatísticas HLS para o armazenamento In-memory"
 
@@ -1234,31 +1246,31 @@ msgstr "Horizontal Flip"
 msgid "Hosted Restreamer interface"
 msgstr "Interface Restreamer hospedado"
 
-#: src/views/Edit/Sources/Network.js:551
+#: src/views/Edit/Sources/Network.js:552
 msgid "HTTP and HTTPS"
 msgstr "HTTP e HTTPS"
 
-#: src/views/Settings.js:1418
+#: src/views/Settings.js:1437
 msgid "HTTP port"
 msgstr "Porta HTTP"
 
-#: src/views/Settings.js:1448
+#: src/views/Settings.js:1467
 msgid "HTTPS (SSL/TLS)"
 msgstr "HTTPS (SSL/TLS)"
 
-#: src/views/Settings.js:1432
+#: src/views/Settings.js:1451
 msgid "HTTPS port"
 msgstr "Porto HTTPS"
 
-#: src/views/Settings.js:1352
+#: src/views/Settings.js:1362
 msgid "Human readable name on the service."
 msgstr "Nome legível pelo ser humano no serviço."
 
-#: src/views/Settings.js:2255
+#: src/views/Settings.js:2274
 msgid "If you changed the ports, it might be that Restreamer Core restarted already, but it is now available on a different port."
 msgstr "Se você mudou os portos, pode ser que o Restreamer Core já tenha reiniciado, mas agora ele está disponível em um porto diferente."
 
-#: src/views/Settings.js:2249
+#: src/views/Settings.js:2268
 msgid "If you enabled Let's Encrypt TLS it might take some time to acquire the certificates. Make sure that Restreamer Core is reachable via port 80 from the internet. Please check the console log of Restreamer Core."
 msgstr "Se você ativou Let's Encrypt TLS, pode levar algum tempo para adquirir os certificados. Certifique-se de que o Restreamer Core esteja acessível via porta 80 a partir da Internet. Por favor, verifique o log do console do Restreamer Core."
 
@@ -1266,7 +1278,7 @@ msgstr "Se você ativou Let's Encrypt TLS, pode levar algum tempo para adquirir 
 msgid "iframe code"
 msgstr "código iframe"
 
-#: src/views/Settings.js:1641
+#: src/views/Settings.js:1660
 msgid "Ignore IP ranges"
 msgstr "Ignorar as faixas de IP"
 
@@ -1289,7 +1301,7 @@ msgid "In order to proceed anyways, you can provide <0>hints</0> about the avail
 msgstr ""
 
 #: src/misc/controls/HLS.js:67
-#: src/views/Settings.js:1693
+#: src/views/Settings.js:1712
 msgid "In-memory"
 msgstr "In-memory"
 
@@ -1327,8 +1339,8 @@ msgstr "Injetar 3"
 msgid "Inject 4"
 msgstr "Injetar 4"
 
-#: src/views/Edit/Sources/Network.js:961
-#: src/views/Edit/Sources/Network.js:1055
+#: src/views/Edit/Sources/Network.js:962
+#: src/views/Edit/Sources/Network.js:1056
 #: src/views/Edit/Wizard/Sources/InternalRTMP.js:111
 #: src/views/Edit/Wizard/Sources/InternalSRT.js:111
 msgid "Input stream"
@@ -1366,11 +1378,11 @@ msgstr "Intervalo do quadro-chave (segundos)"
 msgid "Layout"
 msgstr "Layout"
 
-#: src/views/Settings.js:1453
+#: src/views/Settings.js:1472
 msgid "Let's Encrypt certification"
 msgstr "Vamos encriptar a certificação"
 
-#: src/views/Settings.js:1461
+#: src/views/Settings.js:1480
 msgid "Let's Encrypt requires one or more public domain names and an accessible port 80/TCP."
 msgstr "Vamos Encriptar requer um ou mais nomes de domínio público e uma porta 80/TCP acessível."
 
@@ -1378,7 +1390,7 @@ msgstr "Vamos Encriptar requer um ou mais nomes de domínio público e uma porta
 msgid "Level"
 msgstr "Nível"
 
-#: src/views/Settings.js:2162
+#: src/views/Settings.js:2181
 msgid "Level of system protocol."
 msgstr "Nível de protocolo do sistema."
 
@@ -1388,7 +1400,7 @@ msgstr "Nível de protocolo do sistema."
 msgid "License"
 msgstr "Licença"
 
-#: src/views/Edit/Sources/VirtualVideo.js:176
+#: src/views/Edit/Sources/VirtualVideo.js:177
 msgid "Life color"
 msgstr "Cor da vida"
 
@@ -1415,15 +1427,15 @@ msgstr "Link"
 msgid "Link, mouseover"
 msgstr "Link, mouseover"
 
-#: src/views/Settings.js:1911
+#: src/views/Settings.js:1930
 msgid "List of file extensions not to cache (e.g. \".m3u8\"), one per line. Leave empty for none."
 msgstr "Lista de extensões de arquivo que não são para cache (por exemplo, \".m3u8\"), uma por linha. Deixar vazio para nenhuma."
 
-#: src/views/Settings.js:1896
+#: src/views/Settings.js:1915
 msgid "List of file extensions to cache (e.g. \".html\"), one per line. Leave empty to cache all file types."
 msgstr "Lista de extensões de arquivo para cache (por exemplo, \".html\"), uma por linha. Deixar vazio para o cache de todos os tipos de arquivo."
 
-#: src/views/Settings.js:1649
+#: src/views/Settings.js:1668
 msgid "List of IP ranges in CIDR notation, e.g., 127.0.0.1/32, that the statistics will not record—one IP range per line. Leave empty to record all sessions."
 msgstr "Lista de faixas de IP na notação CIDR, por exemplo, 127.0.0.0.1/32, que as estatísticas não registrarão uma faixa IP por linha. Deixe em branco para registrar todas as sessões."
 
@@ -1471,13 +1483,13 @@ msgstr "Live-Streaming para Vimeo Live RTMP Service"
 msgid "Livesource ID"
 msgstr "Identificação de fonte de vida"
 
-#: src/views/Settings.js:2114
+#: src/views/Settings.js:2133
 msgid "Log level"
 msgstr "Nível de log"
 
 #: src/misc/modals/Process.js:153
-#: src/views/Settings.js:1241
-#: src/views/Settings.js:2090
+#: src/views/Settings.js:1251
+#: src/views/Settings.js:2109
 msgid "Logging"
 msgstr "Logging"
 
@@ -1500,7 +1512,7 @@ msgstr "O login falhou: {0}"
 msgid "Login failed: Couldn't load API details"
 msgstr "O login falhou: Não foi possível carregar detalhes API"
 
-#: src/views/Settings.js:1539
+#: src/views/Settings.js:1558
 msgid "Login/JWT authorization"
 msgstr "Login/JWT autorização"
 
@@ -1512,8 +1524,8 @@ msgstr "Logotipo"
 msgid "Logout"
 msgstr "Logout"
 
-#: src/views/Edit/Sources/AudioLoop.js:194
-#: src/views/Edit/Sources/VideoLoop.js:202
+#: src/views/Edit/Sources/AudioLoop.js:195
+#: src/views/Edit/Sources/VideoLoop.js:203
 msgid "Loop"
 msgstr "Loop"
 
@@ -1566,19 +1578,19 @@ msgstr "Molduras marcadas"
 msgid "Master playlist (increases browser/client compatibility)"
 msgstr "Lista de reprodução principal (aumenta a compatibilidade navegador/cliente)"
 
-#: src/views/Settings.js:1841
+#: src/views/Settings.js:1860
 msgid "Maximum allowed cache size, 0 for unlimited."
 msgstr "Tamanho máximo de cache permitido, 0 para ilimitado."
 
-#: src/views/Settings.js:1749
+#: src/views/Settings.js:1768
 msgid "Maximum allowed megabytes of RAM for /memfs, 0 for unlimited."
 msgstr "Máximo permitido de megabytes de RAM para /memfs, 0 para ilimitado."
 
-#: src/views/Settings.js:1794
+#: src/views/Settings.js:1813
 msgid "Maximum allowed megabytes to consume from hard disk. 0 for unlimited."
 msgstr "Consumo máximo permitido de megabytes a partir do disco rígido. 0 por ilimitado."
 
-#: src/views/Settings.js:1508
+#: src/views/Settings.js:1527
 msgid "Maximum bandwidth Mbit/s"
 msgstr "Largura de banda máxima Mbit/s"
 
@@ -1586,34 +1598,34 @@ msgstr "Largura de banda máxima Mbit/s"
 msgid "Maximum delay in milliseconds."
 msgstr "Atraso máximo em milissegundos."
 
-#: src/views/Settings.js:1861
+#: src/views/Settings.js:1880
 msgid "Maximum file size (Megabytes)"
 msgstr "Tamanho máximo do arquivo (Megabytes)"
 
-#: src/views/Settings.js:1881
+#: src/views/Settings.js:1900
 msgid "Maximum file size to put in cache."
 msgstr "Tamanho máximo de arquivo para colocar em cache."
 
-#: src/views/Settings.js:2201
+#: src/views/Settings.js:2220
 msgid "Maximum log histroy"
 msgstr "Histórico log máximo"
 
-#: src/views/Settings.js:2168
 #: src/views/Settings.js:2187
+#: src/views/Settings.js:2206
 msgid "Maximum log lines"
 msgstr "Máximo de linhas de toras"
 
-#: src/views/Settings.js:1741
-#: src/views/Settings.js:1786
-#: src/views/Settings.js:1821
+#: src/views/Settings.js:1760
+#: src/views/Settings.js:1805
+#: src/views/Settings.js:1840
 msgid "Maximum size (Megabytes)"
 msgstr "Tamanho máximo (Megabytes)"
 
-#: src/views/Settings.js:1658
+#: src/views/Settings.js:1677
 msgid "Maximum viewer idle time (Seconds)"
 msgstr "Tempo máximo de ociosidade do espectador (segundos)"
 
-#: src/views/Settings.js:1491
+#: src/views/Settings.js:1510
 msgid "Maximum viewers"
 msgstr "Máximo de espectadores"
 
@@ -1643,11 +1655,11 @@ msgstr "Meta informação"
 msgid "Metadata"
 msgstr "Metadados"
 
-#: src/views/Edit/Sources/Network.js:639
+#: src/views/Edit/Sources/Network.js:640
 msgid "Mininum {0}, default {1}"
 msgstr "Mininum {0}, padrão {1}"
 
-#: src/views/Edit/Sources/VirtualVideo.js:158
+#: src/views/Edit/Sources/VirtualVideo.js:159
 msgid "Mold"
 msgstr "Molde"
 
@@ -1657,7 +1669,7 @@ msgstr "Molde"
 msgid "More about licenses here"
 msgstr "Mais sobre licenças aqui"
 
-#: src/views/Settings.js:1321
+#: src/views/Settings.js:1331
 msgid "More about the service"
 msgstr "Mais sobre o serviço"
 
@@ -1669,11 +1681,11 @@ msgstr "Mais sobre os direitos autorais do Twitter <0>aqui</0>."
 msgid "More about YouTube's copyright <0>here</0>."
 msgstr "Mais sobre os direitos autorais do YouTube <0>aqui</0>."
 
-#: src/views/Settings.js:1833
+#: src/views/Settings.js:1852
 msgid "Must be larger than maximum file size in cache."
 msgstr "Deve ser maior que o tamanho máximo do arquivo em cache."
 
-#: src/views/Settings.js:1873
+#: src/views/Settings.js:1892
 msgid "Must be smaller than maximum cache size."
 msgstr "Deve ser menor que o tamanho máximo do cache."
 
@@ -1697,7 +1709,7 @@ msgstr "Direito mudo"
 #: src/misc/controls/Metadata.js:76
 #: src/misc/controls/Metadata.js:98
 #: src/views/Playersite.js:521
-#: src/views/Settings.js:1344
+#: src/views/Settings.js:1354
 msgid "Name"
 msgstr "Nome"
 
@@ -1705,12 +1717,12 @@ msgstr "Nome"
 msgid "Name for the template. If the name already exists, it will be overwritten."
 msgstr "Nome para o modelo. Se o nome já existir, ele será sobregravado."
 
-#: src/views/Settings.js:1235
-#: src/views/Settings.js:1391
+#: src/views/Settings.js:1245
+#: src/views/Settings.js:1401
 msgid "Network"
 msgstr "Rede"
 
-#: src/views/Edit/Sources/Network.js:1190
+#: src/views/Edit/Sources/Network.js:1191
 #: src/views/Edit/Wizard/Sources/Network.js:123
 msgid "Network source"
 msgstr "Fonte da rede"
@@ -1734,7 +1746,7 @@ msgstr "A seguir: Configuração do vídeo"
 msgid "No"
 msgstr "Não"
 
-#: src/views/Edit/Sources/NoAudio.js:45
+#: src/views/Edit/Sources/NoAudio.js:46
 #: src/views/Edit/Wizard/Audio.js:98
 msgid "No audio"
 msgstr "Sem áudio"
@@ -1777,16 +1789,16 @@ msgstr "Nenhum vídeo"
 msgid "No video stream available"
 msgstr "Nenhum fluxo de vídeo disponível"
 
-#: src/views/Settings.js:1337
+#: src/views/Settings.js:1347
 msgid "Node ID"
 msgstr "Identificação do nó"
 
-#: src/views/Edit/Sources/VirtualAudio.js:90
+#: src/views/Edit/Sources/VirtualAudio.js:91
 msgid "Noise"
 msgstr "Ruído"
 
 #: src/misc/filters/video/Scale.js:45
-#: src/views/Edit/Sources/AVFoundation.js:145
+#: src/views/Edit/Sources/AVFoundation.js:146
 #: src/views/Edit/Summary.js:31
 #: src/views/Edit/Summary.js:107
 #: src/views/Edit/Wizard/Sources/AVFoundation.js:98
@@ -1798,12 +1810,12 @@ msgstr "Nenhum"
 msgid "Notes"
 msgstr "Notas"
 
-#: src/views/Settings.js:2176
 #: src/views/Settings.js:2195
+#: src/views/Settings.js:2214
 msgid "Number of log lines to keep."
 msgstr "Número de linhas de registro a manter."
 
-#: src/views/Settings.js:2209
+#: src/views/Settings.js:2228
 msgid "Number of logs to keep for each process."
 msgstr "Número de logs a serem mantidos para cada processo."
 
@@ -1823,14 +1835,14 @@ msgstr "Número de blocos codificados com."
 msgid "Number of tiles rows to encode with."
 msgstr "Número de linhas de blocos para codificar."
 
-#: src/views/Edit/Sources/AudioLoop.js:168
-#: src/views/Edit/Sources/VideoLoop.js:176
+#: src/views/Edit/Sources/AudioLoop.js:169
+#: src/views/Edit/Sources/VideoLoop.js:177
 #: src/views/Playersite.js:854
 #: src/views/Publication/Player.js:567
 msgid "OK"
 msgstr "OK"
 
-#: src/views/Settings.js:1613
+#: src/views/Settings.js:1632
 msgid "One referrer per line, e.g. http://www.example.com"
 msgstr "Uma referência por linha, por exemplo http://www.example.com"
 
@@ -1847,15 +1859,15 @@ msgid "Pan"
 msgstr "Pan"
 
 #: src/views/Publication/Services/Core.js:238
-#: src/views/Settings.js:2064
+#: src/views/Settings.js:2083
 msgid "Passphrase"
 msgstr "Passphrase"
 
-#: src/views/Settings.js:2081
+#: src/views/Settings.js:2100
 msgid "Passphrase for SRT encryption."
 msgstr "Frases para criptografia SRT."
 
-#: src/views/Settings.js:2073
+#: src/views/Settings.js:2092
 msgid "Passphrase must be between 10 and 79 characters long"
 msgstr "A frase-senha deve ter entre 10 e 79 caracteres"
 
@@ -1863,7 +1875,7 @@ msgstr "A frase-senha deve ter entre 10 e 79 caracteres"
 msgid "Passthrough (copy) should only be disabled if necessary. Each encoding requires additional CPU/GPU resources."
 msgstr "A passagem (cópia) só deve ser desativada se necessário. Cada codificação requer recursos adicionais de CPU/GPU."
 
-#: src/views/Edit/Sources/Network.js:805
+#: src/views/Edit/Sources/Network.js:806
 #: src/views/Edit/Wizard/Sources/Network.js:97
 #: src/views/Login.js:282
 #: src/views/Publication/Services/Akamai.js:134
@@ -1873,26 +1885,26 @@ msgstr "A passagem (cópia) só deve ser desativada se necessário. Cada codific
 #: src/views/Publication/Services/Red5.js:157
 #: src/views/Publication/Services/RTSP.js:156
 #: src/views/Publication/Services/WOWZA.js:178
-#: src/views/Settings.js:1569
-#: src/views/Settings.js:1727
+#: src/views/Settings.js:1588
+#: src/views/Settings.js:1746
 msgid "Password"
 msgstr "Senha"
 
-#: src/views/Settings.js:1575
-#: src/views/Settings.js:1735
+#: src/views/Settings.js:1594
+#: src/views/Settings.js:1754
 msgid "Password for authorization."
 msgstr "Senha para autorização."
 
-#: src/views/Edit/Sources/Network.js:810
+#: src/views/Edit/Sources/Network.js:811
 #: src/views/Edit/Wizard/Sources/Network.js:103
 msgid "Password for the device."
 msgstr "Senha para o dispositivo."
 
-#: src/views/Settings.js:1671
+#: src/views/Settings.js:1690
 msgid "Persist viewer statistics"
 msgstr "Estatísticas persistentes dos telespectadores"
 
-#: src/views/Edit/Sources/VirtualAudio.js:112
+#: src/views/Edit/Sources/VirtualAudio.js:113
 msgid "pink"
 msgstr "rosa"
 
@@ -1913,8 +1925,8 @@ msgid "Platforms"
 msgstr "Plataformas"
 
 #: src/views/Publication/Player.js:384
-#: src/views/Settings.js:1237
-#: src/views/Settings.js:1584
+#: src/views/Settings.js:1247
+#: src/views/Settings.js:1603
 msgid "Playback"
 msgstr "Reprodução"
 
@@ -1974,7 +1986,7 @@ msgstr "Por favor, verifique o <0>log de processo</0>"
 msgid "Please contact the operator of the service and check what happens."
 msgstr "Favor contatar o operador do serviço e verificar o que acontece."
 
-#: src/views/Settings.js:1474
+#: src/views/Settings.js:1493
 msgid "Please enter your email address to signify agreement with the Let's Encrypt CA's terms of service and to be notified in case of issues."
 msgstr "Por favor, digite seu endereço de e-mail para assinar um acordo com os termos de serviço do Let's Encrypt CA e para ser notificado em caso de problemas."
 
@@ -1987,8 +1999,8 @@ msgstr "Por favor, digite seu endereço de e-mail para assinar um acordo com os 
 msgid "Please get in touch with the operator of the service and check what happens."
 msgstr "Favor entrar em contato com o operador do serviço e verificar o que acontece."
 
-#: src/views/Edit/Sources/AudioLoop.js:84
-#: src/views/Edit/Sources/VideoLoop.js:92
+#: src/views/Edit/Sources/AudioLoop.js:85
+#: src/views/Edit/Sources/VideoLoop.js:93
 #: src/views/Playersite.js:220
 #: src/views/Publication/Player.js:195
 msgid "Please select a file to upload."
@@ -2006,7 +2018,7 @@ msgstr "Por favor, aguarde. Dados do fluxo da sonda ..."
 msgid "Please wait. Setting up the stream ..."
 msgstr "Por favor, aguarde. Preparando o fluxo ..."
 
-#: src/views/Settings.js:2038
+#: src/views/Settings.js:2057
 msgid "Port"
 msgstr "Porto"
 
@@ -2036,19 +2048,19 @@ msgstr "Fluxo primário"
 msgid "Primary stream key"
 msgstr "Chave de fluxo primário"
 
-#: src/views/Edit/Sources/ALSA.js:136
-#: src/views/Edit/Sources/AudioLoop.js:155
-#: src/views/Edit/Sources/AVFoundation.js:201
-#: src/views/Edit/Sources/Framebuffer.js:110
-#: src/views/Edit/Sources/Network.js:822
-#: src/views/Edit/Sources/Network.js:904
-#: src/views/Edit/Sources/Network.js:985
-#: src/views/Edit/Sources/Network.js:1079
-#: src/views/Edit/Sources/Raspicam.js:125
-#: src/views/Edit/Sources/V4L.js:134
-#: src/views/Edit/Sources/VideoLoop.js:163
-#: src/views/Edit/Sources/VirtualAudio.js:169
-#: src/views/Edit/Sources/VirtualVideo.js:188
+#: src/views/Edit/Sources/ALSA.js:137
+#: src/views/Edit/Sources/AudioLoop.js:156
+#: src/views/Edit/Sources/AVFoundation.js:202
+#: src/views/Edit/Sources/Framebuffer.js:111
+#: src/views/Edit/Sources/Network.js:823
+#: src/views/Edit/Sources/Network.js:905
+#: src/views/Edit/Sources/Network.js:986
+#: src/views/Edit/Sources/Network.js:1080
+#: src/views/Edit/Sources/Raspicam.js:126
+#: src/views/Edit/Sources/V4L.js:135
+#: src/views/Edit/Sources/VideoLoop.js:164
+#: src/views/Edit/Sources/VirtualAudio.js:170
+#: src/views/Edit/Sources/VirtualVideo.js:189
 msgid "Probe"
 msgstr "Sonda"
 
@@ -2092,7 +2104,7 @@ msgstr "Processamento e controle"
 msgid "Profile"
 msgstr "Perfil"
 
-#: src/views/Edit/Sources/Network.js:856
+#: src/views/Edit/Sources/Network.js:857
 #: src/views/Publication/Services/Akamai.js:144
 #: src/views/Publication/Services/Akamai.js:182
 #: src/views/Publication/Services/Azure.js:89
@@ -2123,8 +2135,8 @@ msgid "Protocols"
 msgstr "Protocolos"
 
 #: src/views/Settings.js:1401
-msgid "Public domain/s"
-msgstr "Domínio público/s"
+#~ msgid "Public domain/s"
+#~ msgstr "Domínio público/s"
 
 #: src/views/Publication/Edit.js:117
 #: src/views/Publication/Edit.js:127
@@ -2139,11 +2151,11 @@ msgstr "Configurações do site de publicação salvas"
 msgid "Publications"
 msgstr "Publicações"
 
-#: src/views/Edit/Sources/Network.js:1154
+#: src/views/Edit/Sources/Network.js:1155
 msgid "Pull Mode"
 msgstr "Modo Puxar"
 
-#: src/views/Edit/Sources/Network.js:1153
+#: src/views/Edit/Sources/Network.js:1154
 msgid "Pull or recieve the data:"
 msgstr "Puxar ou receber os dados:"
 
@@ -2158,7 +2170,7 @@ msgstr "QP"
 msgid "Quality"
 msgstr "Qualidade"
 
-#: src/views/Edit/Sources/Raspicam.js:144
+#: src/views/Edit/Sources/Raspicam.js:145
 #: src/views/Edit/Wizard/Sources/Raspicam.js:117
 msgid "Raspberry Pi camera"
 msgstr "Câmera Raspberry Pi"
@@ -2170,7 +2182,7 @@ msgstr "Câmera Raspberry Pi"
 msgid "Rate control"
 msgstr "Controle de tarifas"
 
-#: src/views/Edit/Sources/VirtualVideo.js:161
+#: src/views/Edit/Sources/VirtualVideo.js:162
 msgid "Ratio"
 msgstr "Relação"
 
@@ -2178,11 +2190,11 @@ msgstr "Relação"
 msgid "rav1e Parameters"
 msgstr "rav1e Parâmetros"
 
-#: src/views/Edit/Sources/Network.js:556
+#: src/views/Edit/Sources/Network.js:557
 msgid "Read input at native speed"
 msgstr "Ler a entrada em velocidade nativa"
 
-#: src/views/Edit/Sources/Network.js:1155
+#: src/views/Edit/Sources/Network.js:1156
 msgid "Receive Mode"
 msgstr "Modo Receber"
 
@@ -2202,7 +2214,7 @@ msgstr "Retardo de reconexão (segundos)"
 msgid "Reconnecting in {0}s"
 msgstr "Reconexão em {0}s"
 
-#: src/views/Settings.js:2246
+#: src/views/Settings.js:2265
 msgid "Reconnecting to Restreamer Core failed for the last {RETRIES} seconds."
 msgstr "A reconexão ao Restreamer Core falhou durante os últimos {RETRIES} segundos."
 
@@ -2210,12 +2222,12 @@ msgstr "A reconexão ao Restreamer Core falhou durante os últimos {RETRIES} seg
 msgid "Reconnecting to Restreamer Core failed."
 msgstr "A reconexão com o Restreamer Core falhou."
 
-#: src/views/Edit/Sources/ALSA.js:122
-#: src/views/Edit/Sources/AVFoundation.js:181
-#: src/views/Edit/Sources/Network.js:965
-#: src/views/Edit/Sources/Network.js:1059
-#: src/views/Edit/Sources/Raspicam.js:111
-#: src/views/Edit/Sources/V4L.js:120
+#: src/views/Edit/Sources/ALSA.js:123
+#: src/views/Edit/Sources/AVFoundation.js:182
+#: src/views/Edit/Sources/Network.js:966
+#: src/views/Edit/Sources/Network.js:1060
+#: src/views/Edit/Sources/Raspicam.js:112
+#: src/views/Edit/Sources/V4L.js:121
 #: src/views/Edit/Wizard/Sources/AVFoundation.js:135
 #: src/views/Edit/Wizard/Sources/InternalRTMP.js:115
 #: src/views/Edit/Wizard/Sources/InternalSRT.js:115
@@ -2237,7 +2249,7 @@ msgid "Register user"
 msgstr "Registrar usuário"
 
 #: src/views/Password.js:178
-#: src/views/Settings.js:2266
+#: src/views/Settings.js:2285
 msgid "Reload"
 msgstr "Recarregar"
 
@@ -2249,11 +2261,11 @@ msgstr ""
 #~ msgid "Remove Stream"
 #~ msgstr ""
 
-#: src/views/Settings.js:1754
+#: src/views/Settings.js:1773
 msgid "Remove the oldest entries if the /memfs is full"
 msgstr "Remover as entradas mais antigas se o /memfs estiver cheio"
 
-#: src/views/Settings.js:1942
+#: src/views/Settings.js:1961
 msgid "Requires activation"
 msgstr "Requer ativação"
 
@@ -2265,28 +2277,28 @@ msgstr "Restabelecer o logotipo"
 msgid "Reset poster"
 msgstr "Redefinir pôster"
 
-#: src/views/Settings.js:1300
-#: src/views/Settings.js:2283
-#: src/views/Settings.js:2296
-#: src/views/Settings.js:2305
+#: src/views/Settings.js:1310
+#: src/views/Settings.js:2302
+#: src/views/Settings.js:2315
+#: src/views/Settings.js:2324
 msgid "Restart"
 msgstr "Reinicie"
 
-#: src/views/Settings.js:2274
+#: src/views/Settings.js:2293
 msgid "Restart required"
 msgstr "Reinício necessário"
 
 #: src/views/Password.js:155
-#: src/views/Settings.js:2234
+#: src/views/Settings.js:2253
 msgid "Restarting"
 msgstr "Reinicialização"
 
 #: src/views/Password.js:160
-#: src/views/Settings.js:2239
+#: src/views/Settings.js:2258
 msgid "Restarting Restreamer Core ..."
 msgstr "Reiniciando o Núcleo de Restreamer ..."
 
-#: src/views/Settings.js:1108
+#: src/views/Settings.js:1118
 msgid "Restarting the application failed."
 msgstr "A reinicialização do pedido falhou."
 
@@ -2294,7 +2306,7 @@ msgstr "A reinicialização do pedido falhou."
 msgid "Restreamer instructions"
 msgstr "Instruções do Restreamer"
 
-#: src/views/Settings.js:1328
+#: src/views/Settings.js:1338
 msgid "Restreamer Service"
 msgstr "Serviço de Restreamer"
 
@@ -2304,11 +2316,11 @@ msgstr "Recuperando dados do fluxo ..."
 
 #: src/views/Edit/Wizard/Error.js:26
 #: src/views/Invalid.js:43
-#: src/views/Settings.js:1209
+#: src/views/Settings.js:1219
 msgid "Retry"
 msgstr "Tentativa"
 
-#: src/views/Edit/Sources/VirtualVideo.js:118
+#: src/views/Edit/Sources/VirtualVideo.js:119
 msgid "RGB test pattern"
 msgstr "Padrão de teste RGB"
 
@@ -2317,12 +2329,12 @@ msgid "Rotate"
 msgstr "Girar"
 
 #: src/views/Main/index.js:415
-#: src/views/Settings.js:1239
-#: src/views/Settings.js:1920
+#: src/views/Settings.js:1249
+#: src/views/Settings.js:1939
 msgid "RTMP"
 msgstr "RTMP"
 
-#: src/views/Settings.js:1997
+#: src/views/Settings.js:2016
 msgid "RTMP app for publishing."
 msgstr "Aplicação RTMP para publicação."
 
@@ -2330,45 +2342,45 @@ msgstr "Aplicação RTMP para publicação."
 msgid "RTMP output"
 msgstr "Saída RTMP"
 
-#: src/views/Settings.js:1962
+#: src/views/Settings.js:1981
 msgid "RTMP Port"
 msgstr "Porto RTMP"
 
 #: src/views/Edit/Wizard/Sources/InternalRTMP.js:154
-#: src/views/Settings.js:1925
+#: src/views/Settings.js:1944
 msgid "RTMP server"
 msgstr "Servidor RTMP"
 
-#: src/views/Edit/Sources/Network.js:924
+#: src/views/Edit/Sources/Network.js:925
 #: src/views/Edit/Wizard/Sources/InternalRTMP.js:74
 msgid "RTMP server is not enabled"
 msgstr "O servidor RTMP não está habilitado"
 
-#: src/views/Settings.js:1970
+#: src/views/Settings.js:1989
 msgid "RTMP server listen address."
 msgstr "Endereço de escuta do servidor RTMP."
 
-#: src/views/Settings.js:2010
+#: src/views/Settings.js:2029
 msgid "RTMP token for publishing and playing. The token is the value of the URL query parameter 'token.'"
 msgstr "Ficha RTMP para publicação e reprodução. O token é o valor do parâmetro de consulta de URL 'token'"
 
-#: src/views/Settings.js:1976
+#: src/views/Settings.js:1995
 msgid "RTMPS Port"
 msgstr "Porto RTMPS"
 
-#: src/views/Settings.js:1933
+#: src/views/Settings.js:1952
 msgid "RTMPS server"
 msgstr "Servidor RTMPS"
 
-#: src/views/Settings.js:1984
+#: src/views/Settings.js:2003
 msgid "RTMPS server listen address."
 msgstr "Endereço de escuta do servidor RTMPS."
 
-#: src/views/Edit/Sources/Network.js:527
+#: src/views/Edit/Sources/Network.js:528
 msgid "RTSP"
 msgstr "RTSP"
 
-#: src/views/Edit/Sources/VirtualVideo.js:155
+#: src/views/Edit/Sources/VirtualVideo.js:156
 msgid "Rule"
 msgstr "Regra"
 
@@ -2384,12 +2396,12 @@ msgstr "Amostragem"
 #: src/views/Publication/Add.js:567
 #: src/views/Publication/Edit.js:601
 #: src/views/Publication/Player.js:542
-#: src/views/Settings.js:2224
+#: src/views/Settings.js:2243
 msgid "Save"
 msgstr "Salvar"
 
 #: src/misc/filters/video/Scale.js:43
-#: src/views/Edit/Sources/VirtualVideo.js:148
+#: src/views/Edit/Sources/VirtualVideo.js:149
 msgid "Scale"
 msgstr "Escala"
 
@@ -2399,7 +2411,7 @@ msgstr "Escala"
 msgid "Scale size"
 msgstr "Tamanho da escala"
 
-#: src/views/Settings.js:1855
+#: src/views/Settings.js:1874
 msgid "Seconds to keep files in cache."
 msgstr "Segundos para manter os arquivos em cache."
 
@@ -2415,7 +2427,7 @@ msgstr "Segundos até o término de um processo parado."
 msgid "Seconds until the snapshot/thumbnail of the video source is updated."
 msgstr "Segundos até que o instantâneo/imagem da fonte de vídeo seja atualizado."
 
-#: src/views/Settings.js:1589
+#: src/views/Settings.js:1608
 msgid "Security"
 msgstr "Segurança"
 
@@ -2440,18 +2452,18 @@ msgstr "O segmento será cortado no seguinte quadro-chave após este tempo ter p
 msgid "Segmentation"
 msgstr "Segmentação"
 
-#: src/views/Edit/Sources/ALSA.js:108
-#: src/views/Edit/Sources/AVFoundation.js:172
-#: src/views/Edit/Sources/Framebuffer.js:99
-#: src/views/Edit/Sources/Raspicam.js:105
-#: src/views/Edit/Sources/V4L.js:106
+#: src/views/Edit/Sources/ALSA.js:109
+#: src/views/Edit/Sources/AVFoundation.js:173
+#: src/views/Edit/Sources/Framebuffer.js:100
+#: src/views/Edit/Sources/Raspicam.js:106
+#: src/views/Edit/Sources/V4L.js:107
 #: src/views/Edit/Wizard/Sources/AVFoundation.js:120
 #: src/views/Edit/Wizard/Sources/Raspicam.js:95
 #: src/views/Edit/Wizard/Sources/V4L.js:114
 msgid "Select a device:"
 msgstr "Selecione um dispositivo:"
 
-#: src/views/Edit/Sources/VirtualAudio.js:84
+#: src/views/Edit/Sources/VirtualAudio.js:85
 msgid "Select audio source:"
 msgstr "Selecione a fonte de áudio:"
 
@@ -2460,11 +2472,11 @@ msgstr "Selecione a fonte de áudio:"
 msgid "Select RTMP or SRT (if enabled) for less latency."
 msgstr "Selecione RTMP ou SRT (se habilitado) para menos latência."
 
-#: src/views/Edit/Sources/VirtualVideo.js:114
+#: src/views/Edit/Sources/VirtualVideo.js:115
 msgid "Select source ..."
 msgstr "Selecione a fonte ..."
 
-#: src/views/Edit/Sources/VirtualVideo.js:108
+#: src/views/Edit/Sources/VirtualVideo.js:109
 msgid "Select video source:"
 msgstr "Selecione a fonte de vídeo:"
 
@@ -2492,18 +2504,18 @@ msgstr "Canal selecionado"
 msgid "Selection"
 msgstr "Seleção"
 
-#: src/views/Settings.js:1284
+#: src/views/Settings.js:1294
 msgid "Send anonymous metrics (helps us for future development)"
 msgstr "Enviar métricas anônimas (nos ajuda para o desenvolvimento futuro)"
 
-#: src/views/Edit/Sources/Network.js:954
-#: src/views/Edit/Sources/Network.js:1048
+#: src/views/Edit/Sources/Network.js:955
+#: src/views/Edit/Sources/Network.js:1049
 #: src/views/Edit/Wizard/Sources/InternalRTMP.js:102
 #: src/views/Edit/Wizard/Sources/InternalSRT.js:102
 msgid "Send stream to address ..."
 msgstr "Enviar fluxo para o endereço ..."
 
-#: src/views/Edit/Sources/Network.js:893
+#: src/views/Edit/Sources/Network.js:894
 #: src/views/Edit/Wizard/Sources/InternalHLS.js:48
 msgid "Send stream to this address:"
 msgstr "Enviar fluxo para este endereço:"
@@ -2525,8 +2537,8 @@ msgstr "URL do servidor"
 
 #: src/Header.js:257
 #: src/views/Login.js:246
-#: src/views/Settings.js:1233
-#: src/views/Settings.js:1314
+#: src/views/Settings.js:1243
+#: src/views/Settings.js:1324
 msgid "Service"
 msgstr "Serviço"
 
@@ -2535,7 +2547,7 @@ msgstr "Serviço"
 msgid "Service name"
 msgstr "Nome do serviço"
 
-#: src/views/Settings.js:1365
+#: src/views/Settings.js:1375
 msgid "Service token for monitoring."
 msgstr "Ficha de serviço para monitoramento."
 
@@ -2547,35 +2559,35 @@ msgstr "Sessões"
 msgid "Set the rav1e configuration using a :-separated list of key=value parameters."
 msgstr "Defina a configuração do rav1e usando uma lista separada por :- de parâmetros de chave=valor."
 
-#: src/views/Settings.js:1516
+#: src/views/Settings.js:1535
 msgid "Sets a bandwidth limit in Mbit per second for outgoing HLS data transfer. All services, such as RTMP and outgoing processes, are included in the calculation. If the bandwidth is exceeded, HLS viewers receive the HTTP status code 509 (Bandwidth Limit Exceeded). 0 is unlimited."
 msgstr "Define um limite de largura de banda em Mbit por segundo para a transferência de dados HLS de saída. Todos os serviços, tais como RTMP e processos de saída, são incluídos no cálculo. Se a largura de banda for excedida, os visualizadores de HLS recebem o código de status HTTP 509 (Limite de Largura de Banda Excedido). 0 é ilimitado."
 
-#: src/views/Settings.js:1499
+#: src/views/Settings.js:1518
 msgid "Sets a viewer limit for HLS sessions. If the limit is exceeded, HLS viewers receive the HTTP status code 509 (Bandwidth Limit Exceeded). 0 is unlimited."
 msgstr "Define um limite de visualização para as sessões de HLS. Se o limite for excedido, os espectadores de HLS recebem o código de status HTTP 509 (Limite de Largura de Banda Excedido). 0 é ilimitado."
 
-#: src/views/Settings.js:1319
+#: src/views/Settings.js:1329
 msgid "Setting for connection to the service."
 msgstr "Configuração para conexão com o serviço."
 
-#: src/views/Settings.js:1219
+#: src/views/Settings.js:1229
 msgid "Settings"
 msgstr "Configurações"
 
-#: src/views/Settings.js:1221
+#: src/views/Settings.js:1231
 msgid "Settings (expert mode)"
 msgstr "Configurações (modo especialista)"
 
-#: src/views/Settings.js:1770
+#: src/views/Settings.js:1789
 msgid "Settings for /data path. The access is protected by"
 msgstr "Configurações para /dados de caminho. O acesso é protegido por"
 
-#: src/views/Settings.js:1696
+#: src/views/Settings.js:1715
 msgid "Settings for /memfs path."
 msgstr "Configurações para /memfs caminho."
 
-#: src/views/Settings.js:1051
+#: src/views/Settings.js:1061
 msgid "Settings saved. All changes will be applied after restarting the application."
 msgstr "Configurações salvas. Todas as mudanças serão aplicadas após reiniciar a aplicação."
 
@@ -2591,7 +2603,7 @@ msgstr "Mostra uma referência ao projeto."
 msgid "Sign up (free)"
 msgstr "Cadastre-se (gratuito)"
 
-#: src/views/Edit/Sources/VirtualAudio.js:89
+#: src/views/Edit/Sources/VirtualAudio.js:90
 msgid "Silence"
 msgstr "Silêncio"
 
@@ -2599,7 +2611,7 @@ msgstr "Silêncio"
 msgid "Silence Audio"
 msgstr "Áudio do silêncio"
 
-#: src/views/Edit/Sources/VirtualAudio.js:91
+#: src/views/Edit/Sources/VirtualAudio.js:92
 msgid "Sine"
 msgstr "Sine"
 
@@ -2620,7 +2632,7 @@ msgstr "Snapshot"
 msgid "Social-login (OAuth2, 2FA)"
 msgstr "Login social (OAuth2, 2FA)"
 
-#: src/views/Edit/Sources/Network.js:540
+#: src/views/Edit/Sources/Network.js:541
 msgid "Socket timeout (microseconds)"
 msgstr "Tempo limite da tomada (microssegundos)"
 
@@ -2629,8 +2641,8 @@ msgid "Software"
 msgstr "Software"
 
 #: src/misc/controls/Source.js:74
-#: src/views/Edit/Sources/VirtualAudio.js:88
-#: src/views/Edit/Sources/VirtualVideo.js:112
+#: src/views/Edit/Sources/VirtualAudio.js:89
+#: src/views/Edit/Sources/VirtualVideo.js:113
 #: src/views/Publication/Add.js:475
 #: src/views/Publication/Edit.js:515
 msgid "Source"
@@ -2652,8 +2664,8 @@ msgid "Speed Preset"
 msgstr "Velocidade predefinida"
 
 #: src/views/Main/index.js:425
-#: src/views/Settings.js:1240
-#: src/views/Settings.js:2019
+#: src/views/Settings.js:1250
+#: src/views/Settings.js:2038
 msgid "SRT"
 msgstr "SRT"
 
@@ -2662,20 +2674,20 @@ msgid "SRT output"
 msgstr "Saída SRT"
 
 #: src/views/Edit/Wizard/Sources/InternalSRT.js:152
-#: src/views/Settings.js:2024
+#: src/views/Settings.js:2043
 msgid "SRT server"
 msgstr "Servidor SRT"
 
-#: src/views/Edit/Sources/Network.js:1018
+#: src/views/Edit/Sources/Network.js:1019
 #: src/views/Edit/Wizard/Sources/InternalSRT.js:74
 msgid "SRT server is not enabled"
 msgstr "O servidor SRT não está habilitado"
 
-#: src/views/Settings.js:2046
+#: src/views/Settings.js:2065
 msgid "SRT server listen address."
 msgstr "Endereço de escuta do servidor SRT."
 
-#: src/views/Settings.js:2059
+#: src/views/Settings.js:2078
 msgid "SRT token for publishing and playing. The token is the value of the streamid parameter 'token.'"
 msgstr "Ficha SRT para publicação e reprodução. O token é o valor do parâmetro streamid 'token'."
 
@@ -2683,21 +2695,21 @@ msgstr "Ficha SRT para publicação e reprodução. O token é o valor do parâm
 msgid "Stale timeout (seconds)"
 msgstr "Tempo esgotado (segundos)"
 
-#: src/views/Edit/Sources/Network.js:717
+#: src/views/Edit/Sources/Network.js:718
 msgid "start_at_zero"
 msgstr "start_at_zero"
 
-#: src/views/Settings.js:1621
+#: src/views/Settings.js:1640
 msgid "Statistics"
 msgstr "Estatísticas"
 
 #: src/misc/controls/HLS.js:65
-#: src/views/Settings.js:1238
-#: src/views/Settings.js:1688
+#: src/views/Settings.js:1248
+#: src/views/Settings.js:1707
 msgid "Storage"
 msgstr "Armazenamento"
 
-#: src/views/Settings.js:1679
+#: src/views/Settings.js:1698
 msgid "Stores the viewer statistics to the disk."
 msgstr "Armazena as estatísticas do telespectador no disco."
 
@@ -2765,14 +2777,14 @@ msgstr "URL do fluxo"
 msgid "Support datarhei Restreamer"
 msgstr "Suporte datarhei Restreamer"
 
-#: src/views/Edit/Sources/Network.js:771
+#: src/views/Edit/Sources/Network.js:772
 #: src/views/Edit/Wizard/Sources/Network.js:72
 msgid "Supports HTTP (HLS, DASH), RTP, RTSP, RTMP, SRT and more."
 msgstr "Suporta HTTP (HLS, DASH), RTP, RTSP, RTMP, SRT e muito mais."
 
 #: src/Footer.js:184
 #: src/Header.js:275
-#: src/views/Settings.js:2095
+#: src/views/Settings.js:2114
 msgid "System"
 msgstr "Sistema"
 
@@ -2793,11 +2805,11 @@ msgstr "Modelo a ser utilizado para a criação do site de publicação. O botã
 msgid "Terms"
 msgstr "Termos"
 
-#: src/views/Edit/Sources/VirtualVideo.js:116
+#: src/views/Edit/Sources/VirtualVideo.js:117
 msgid "Test pattern"
 msgstr "Padrão de teste"
 
-#: src/views/Edit/Sources/VirtualVideo.js:117
+#: src/views/Edit/Sources/VirtualVideo.js:118
 msgid "Test pattern (extended)"
 msgstr "Padrão de teste (estendido)"
 
@@ -2805,15 +2817,15 @@ msgstr "Padrão de teste (estendido)"
 msgid "Text colors"
 msgstr "Cores do texto"
 
-#: src/views/Edit/Sources/VirtualAudio.js:131
+#: src/views/Edit/Sources/VirtualAudio.js:132
 msgid "The amplitude (0.0 - 1.0) of the generated audio stream"
 msgstr "A amplitude (0,0 - 1,0) do fluxo de áudio gerado"
 
-#: src/views/Settings.js:1304
+#: src/views/Settings.js:1314
 msgid "The application is using an older version of the settings."
 msgstr "A aplicação está usando uma versão mais antiga das configurações."
 
-#: src/views/Edit/Sources/Network.js:844
+#: src/views/Edit/Sources/Network.js:845
 msgid "The available FFmpeg binary doesn't support any of the required protocols."
 msgstr "O binário FFmpeg disponível não suporta nenhum dos protocolos necessários."
 
@@ -2821,7 +2833,7 @@ msgstr "O binário FFmpeg disponível não suporta nenhum dos protocolos necess�
 msgid "The bitrate of the audio stream."
 msgstr "A taxa de bits do fluxo de áudio."
 
-#: src/views/Edit/Sources/VirtualAudio.js:150
+#: src/views/Edit/Sources/VirtualAudio.js:151
 msgid "The carrier frequency"
 msgstr "A freqüência portadora"
 
@@ -2856,7 +2868,7 @@ msgstr "O layout do fluxo de áudio."
 msgid "The maximum number of playlist segments. 0 will contain all the segments. 6 is recommended."
 msgstr "O número máximo de segmentos da playlist. 0 conterá todos os segmentos. 6 é recomendado."
 
-#: src/views/Edit/Sources/VirtualAudio.js:119
+#: src/views/Edit/Sources/VirtualAudio.js:120
 msgid "The noise color"
 msgstr "A cor do ruído"
 
@@ -2865,8 +2877,8 @@ msgid "The person who associated a work with this deed has dedicated the work to
 msgstr "A pessoa que associou uma obra a esta escritura dedicou a obra ao domínio público, renunciando a todos os seus direitos à obra em todo o mundo sob a lei de direitos autorais, incluindo todos os direitos conexos e vizinhos, na medida do permitido por lei. Você pode copiar, modificar, distribuir e executar a obra, mesmo para fins comerciais, tudo sem pedir permissão."
 
 #: src/views/Settings.js:1409
-msgid "The public reachable domain name of the host this Restreamer is running on. Separate multiple domain names by a comma."
-msgstr "O nome de domínio acessível ao público do host em que este Restreamer está funcionando. Separe vários nomes de domínio por uma vírgula."
+#~ msgid "The public reachable domain name of the host this Restreamer is running on. Separate multiple domain names by a comma."
+#~ msgstr "O nome de domínio acessível ao público do host em que este Restreamer está funcionando. Separe vários nomes de domínio por uma vírgula."
 
 #: src/views/Publication/Edit.js:317
 msgid "The publication service \"{0}\" could not be deleted"
@@ -2893,15 +2905,15 @@ msgstr "A saída do RTMP requer o servidor RTMP."
 msgid "The sample rate of the audio stream."
 msgstr "A taxa de amostragem do fluxo de áudio."
 
-#: src/views/Edit/Sources/AudioLoop.js:95
-#: src/views/Edit/Sources/VideoLoop.js:103
+#: src/views/Edit/Sources/AudioLoop.js:96
+#: src/views/Edit/Sources/VideoLoop.js:104
 #: src/views/Playersite.js:231
 #: src/views/Publication/Player.js:206
 msgid "The selected file is too big (<0/>). Only <1/> are allowed."
 msgstr "O arquivo selecionado é muito grande (<0/>). Somente <1/> são permitidos."
 
-#: src/views/Edit/Sources/AudioLoop.js:88
-#: src/views/Edit/Sources/VideoLoop.js:96
+#: src/views/Edit/Sources/AudioLoop.js:89
+#: src/views/Edit/Sources/VideoLoop.js:97
 #: src/views/Playersite.js:224
 #: src/views/Publication/Player.js:199
 msgid "The selected file type ({0}) is not allowed. Allowed file types are {1}"
@@ -2947,11 +2959,11 @@ msgstr "A fonte de vídeo não fornece nenhum fluxo de áudio compatível. <0>Si
 msgid "The video source is compatible. Select the desired resolution:"
 msgstr "A fonte de vídeo é compatível. Selecione a resolução desejada:"
 
-#: src/views/Settings.js:1276
+#: src/views/Settings.js:1286
 msgid "There are updates available. Here you get more information."
 msgstr "Há atualizações disponíveis. Aqui você obtém mais informações."
 
-#: src/views/Settings.js:1004
+#: src/views/Settings.js:1014
 msgid "There was a problem storing the settings. Settings not saved."
 msgstr "Havia um problema no armazenamento das configurações. As configurações não foram salvas."
 
@@ -2959,8 +2971,8 @@ msgstr "Havia um problema no armazenamento das configurações. As configuraçõ
 msgid "There was an error connecting to Restreamer Core at {0}."
 msgstr "Houve um erro de conexão com o Restreamer Core em {0}."
 
-#: src/views/Edit/Sources/AudioLoop.js:102
-#: src/views/Edit/Sources/VideoLoop.js:110
+#: src/views/Edit/Sources/AudioLoop.js:103
+#: src/views/Edit/Sources/VideoLoop.js:111
 #: src/views/Playersite.js:238
 #: src/views/Publication/Player.js:213
 msgid "There was an error during upload: {0}"
@@ -2970,7 +2982,7 @@ msgstr "Houve um erro durante o upload: {0}"
 msgid "There was an error setting up the stream."
 msgstr "Houve um erro ao configurar o fluxo."
 
-#: src/views/Settings.js:1002
+#: src/views/Settings.js:1012
 msgid "There were some errors in the settings. Settings not saved."
 msgstr "Houve alguns erros nas configurações. As configurações não foram salvas."
 
@@ -3014,7 +3026,7 @@ msgstr "Esta licença permite aos reutilizadores distribuir, remixar, adaptar e 
 msgid "This license allows reusers to distribute, remix, adapt, and build upon the material in any medium or format, so long as attribution is given to the creator. The license allows for commercial use. If you remix, adapt, or build upon the material, you must license the modified material under identical terms."
 msgstr "Esta licença permite aos reutilizadores distribuir, remixar, adaptar e construir sobre o material em qualquer meio ou formato, desde que a atribuição seja dada ao criador. A licença permite o uso comercial. Se você remixar, adaptar, ou construir sobre o material, você deve licenciar o material modificado sob termos idênticos."
 
-#: src/views/Edit/Sources/Network.js:781
+#: src/views/Edit/Sources/Network.js:782
 msgid "This protocol is unknown or not supported by the available FFmpeg binary."
 msgstr "Este protocolo é desconhecido ou não suportado pelo binário FFmpeg disponível."
 
@@ -3050,7 +3062,7 @@ msgstr "Fileiras de ladrilhos"
 msgid "Tiles"
 msgstr "Ladrilhos"
 
-#: src/views/Settings.js:1666
+#: src/views/Settings.js:1685
 msgid "Time until an inactive viewer connection is treated as closed."
 msgstr "Tempo até que uma conexão inativa do visor seja tratada como fechada."
 
@@ -3058,9 +3070,9 @@ msgstr "Tempo até que uma conexão inativa do visor seja tratada como fechada."
 msgid "To stabilize the system, increase the HLS segment length for the keyframe interval by 2-3 * (Processing and Control)."
 msgstr "Para estabilizar o sistema, aumentar o comprimento do segmento HLS para o intervalo do quadro-chave em 2-3 * (Processamento e Controle)."
 
-#: src/views/Settings.js:1357
-#: src/views/Settings.js:2002
-#: src/views/Settings.js:2051
+#: src/views/Settings.js:1367
+#: src/views/Settings.js:2021
+#: src/views/Settings.js:2070
 msgid "Token"
 msgstr "Token"
 
@@ -3201,16 +3213,16 @@ msgstr "Tune"
 #~ msgid "Type"
 #~ msgstr ""
 
-#: src/views/Edit/Sources/Network.js:531
+#: src/views/Edit/Sources/Network.js:532
 #: src/views/Edit/Wizard/Sources/Network.js:77
 msgid "UDP transport"
 msgstr "Transporte UDP"
 
-#: src/views/Settings.js:1204
+#: src/views/Settings.js:1214
 msgid "Unable to load the config."
 msgstr "Incapaz de carregar a configuração."
 
-#: src/views/Settings.js:1339
+#: src/views/Settings.js:1349
 msgid "Unique ident on the service."
 msgstr "Identidade única no serviço."
 
@@ -3218,8 +3230,8 @@ msgstr "Identidade única no serviço."
 msgid "Unknown"
 msgstr "Desconhecido"
 
-#: src/views/Edit/Sources/AudioLoop.js:105
-#: src/views/Edit/Sources/VideoLoop.js:113
+#: src/views/Edit/Sources/AudioLoop.js:106
+#: src/views/Edit/Sources/VideoLoop.js:114
 #: src/views/Playersite.js:241
 #: src/views/Publication/Player.js:216
 msgid "Unknown upload error"
@@ -3233,8 +3245,8 @@ msgstr "Não selecionado"
 msgid "Update details (Changelog)"
 msgstr "Detalhes de atualização (Changelog)"
 
-#: src/views/Edit/Sources/AudioLoop.js:146
-#: src/views/Edit/Sources/VideoLoop.js:154
+#: src/views/Edit/Sources/AudioLoop.js:147
+#: src/views/Edit/Sources/VideoLoop.js:155
 #: src/views/Playersite.js:514
 #: src/views/Playersite.js:534
 #: src/views/Playersite.js:672
@@ -3243,16 +3255,16 @@ msgstr "Detalhes de atualização (Changelog)"
 msgid "Upload"
 msgstr "Upload"
 
-#: src/views/Edit/Sources/AudioLoop.js:138
+#: src/views/Edit/Sources/AudioLoop.js:139
 msgid "Upload an audio file ({0}) in order to loop it."
 msgstr "Carregue um arquivo de áudio ({0}) para fazer um loop."
 
-#: src/views/Edit/Sources/VideoLoop.js:146
+#: src/views/Edit/Sources/VideoLoop.js:147
 msgid "Upload an image or video file ({0}) in order to loop it."
 msgstr "Carregue um arquivo de imagem ou vídeo ({0}) para fazer um loop."
 
-#: src/views/Edit/Sources/AudioLoop.js:149
-#: src/views/Edit/Sources/VideoLoop.js:157
+#: src/views/Edit/Sources/AudioLoop.js:150
+#: src/views/Edit/Sources/VideoLoop.js:158
 #: src/views/Playersite.js:537
 #: src/views/Playersite.js:675
 msgid "Uploading the file failed"
@@ -3288,7 +3300,7 @@ msgstr "Use seus direitos autorais e escolha a licença de imagem correta. Seja 
 msgid "Use your copyright and choose the right image licence. Whether free for all or highly restricted. Briefly discuss what others are allowed to do with your image."
 msgstr "Use seus direitos autorais e escolha a licença de imagem correta. Seja gratuita para todos ou altamente restrita. Discuta brevemente o que outros estão autorizados a fazer com sua imagem."
 
-#: src/views/Edit/Sources/Network.js:722
+#: src/views/Edit/Sources/Network.js:723
 msgid "use_wallclock_as_timestamps"
 msgstr "use_wallclock_as_timestamps"
 
@@ -3296,7 +3308,7 @@ msgstr "use_wallclock_as_timestamps"
 msgid "User registration"
 msgstr "Registro de usuário"
 
-#: src/views/Edit/Sources/Network.js:793
+#: src/views/Edit/Sources/Network.js:794
 #: src/views/Edit/Wizard/Sources/Network.js:84
 #: src/views/Login.js:272
 #: src/views/Publication/Services/DaCast.js:131
@@ -3305,17 +3317,17 @@ msgstr "Registro de usuário"
 #: src/views/Publication/Services/Red5.js:146
 #: src/views/Publication/Services/RTSP.js:153
 #: src/views/Publication/Services/WOWZA.js:168
-#: src/views/Settings.js:1556
-#: src/views/Settings.js:1714
+#: src/views/Settings.js:1575
+#: src/views/Settings.js:1733
 msgid "Username"
 msgstr "Nome de usuário"
 
-#: src/views/Settings.js:1562
-#: src/views/Settings.js:1722
+#: src/views/Settings.js:1581
+#: src/views/Settings.js:1741
 msgid "Username for authorization."
 msgstr "Nome de usuário para autorização."
 
-#: src/views/Edit/Sources/Network.js:798
+#: src/views/Edit/Sources/Network.js:799
 #: src/views/Edit/Wizard/Sources/Network.js:90
 msgid "Username for the device."
 msgstr "Nome de usuário para o dispositivo."
@@ -3328,7 +3340,7 @@ msgstr "V4L2_M2M é experimental."
 msgid "Variable frame rate (VFR)"
 msgstr "Taxa de quadros variável (VFR)"
 
-#: src/views/Edit/Sources/VirtualAudio.js:116
+#: src/views/Edit/Sources/VirtualAudio.js:117
 msgid "velvet"
 msgstr "veludo"
 
@@ -3340,9 +3352,9 @@ msgstr "Vertical Flip"
 msgid "Video"
 msgstr "Vídeo"
 
-#: src/views/Edit/Sources/AVFoundation.js:126
-#: src/views/Edit/Sources/Raspicam.js:98
-#: src/views/Edit/Sources/V4L.js:112
+#: src/views/Edit/Sources/AVFoundation.js:127
+#: src/views/Edit/Sources/Raspicam.js:99
+#: src/views/Edit/Sources/V4L.js:113
 #: src/views/Edit/Wizard/Sources/AVFoundation.js:82
 #: src/views/Edit/Wizard/Sources/Raspicam.js:86
 #: src/views/Edit/Wizard/Sources/V4L.js:105
@@ -3361,7 +3373,7 @@ msgstr "Configurações de vídeo"
 msgid "Video setup"
 msgstr "Configuração do vídeo"
 
-#: src/views/Edit/Sources/VideoAudio.js:45
+#: src/views/Edit/Sources/VideoAudio.js:46
 msgid "Video source"
 msgstr "Fonte do vídeo"
 
@@ -3372,12 +3384,12 @@ msgstr "Fonte do vídeo"
 msgid "Viewer"
 msgstr "Visualizador"
 
-#: src/views/Edit/Sources/VirtualAudio.js:115
+#: src/views/Edit/Sources/VirtualAudio.js:116
 msgid "violet"
 msgstr "violeta"
 
-#: src/views/Edit/Sources/VirtualAudio.js:187
-#: src/views/Edit/Sources/VirtualVideo.js:206
+#: src/views/Edit/Sources/VirtualAudio.js:188
+#: src/views/Edit/Sources/VirtualVideo.js:207
 msgid "Virtual source"
 msgstr "Fonte virtual"
 
@@ -3405,7 +3417,7 @@ msgstr "Qual predefinição de velocidade usar."
 msgid "Where to store the HLS playlist and segments. In-Memory is recommended."
 msgstr "Onde armazenar a lista de reprodução e segmentos da HLS. In-Memory é recomendado."
 
-#: src/views/Edit/Sources/VirtualAudio.js:111
+#: src/views/Edit/Sources/VirtualAudio.js:112
 msgid "white"
 msgstr "branco"
 
@@ -3413,7 +3425,7 @@ msgstr "branco"
 msgid "Width"
 msgstr "Largura"
 
-#: src/views/Settings.js:1701
+#: src/views/Settings.js:1720
 msgid "Write protection"
 msgstr "Proteção de escrita"
 
@@ -3429,7 +3441,7 @@ msgstr "Sim"
 msgid "You can't abort the wizard because at least one input must be defined."
 msgstr "Você não pode abortar o assistente porque pelo menos uma entrada deve ser definida."
 
-#: src/views/Settings.js:2288
+#: src/views/Settings.js:2307
 msgid "You have changed the configuration. In order for the changes to take effect, you have to restart the application. Do you want to restart now?"
 msgstr "Você mudou a configuração. Para que as mudanças tenham efeito, você tem que reiniciar a aplicação. Você quer reiniciar agora?"
 
@@ -3450,6 +3462,6 @@ msgstr "Seu fluxo precisa ser codificado, mas não há um codificador adequado d
 msgid "Your stream needs to be encoded. Choose the desired encoder:"
 msgstr "Seu fluxo precisa ser codificado. Escolha o codificador desejado:"
 
-#: src/views/Edit/Sources/VirtualVideo.js:119
+#: src/views/Edit/Sources/VirtualVideo.js:120
 msgid "YUV test pattern"
 msgstr "Padrão de teste YUV"

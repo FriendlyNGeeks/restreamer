@@ -48,8 +48,8 @@ msgstr "7 (+ κατακερματισμένη μορφή MP4)"
 #: src/views/Edit/Profile.js:599
 #: src/views/Edit/Wizard/Abort.js:14
 #: src/views/Publication/Edit.js:631
-#: src/views/Settings.js:2278
-#: src/views/Settings.js:2300
+#: src/views/Settings.js:2297
+#: src/views/Settings.js:2319
 msgid "Abort"
 msgstr "Διακοπή"
 
@@ -94,7 +94,7 @@ msgstr ""
 msgid "Additional channels to display on the playersite."
 msgstr ""
 
-#: src/views/Edit/Sources/Network.js:765
+#: src/views/Edit/Sources/Network.js:766
 #: src/views/Edit/Wizard/Sources/Network.js:66
 #: src/views/Publication/Services/Azure.js:98
 #: src/views/Publication/Services/Brightcove.js:95
@@ -111,7 +111,7 @@ msgstr ""
 #: src/views/Publication/Services/SRT.js:161
 #: src/views/Publication/Services/UDP.js:127
 #: src/views/Publication/Services/WOWZA.js:132
-#: src/views/Settings.js:1396
+#: src/views/Settings.js:1406
 msgid "Address"
 msgstr "Διεύθυνση"
 
@@ -119,16 +119,16 @@ msgstr "Διεύθυνση"
 msgid "Address for the background image."
 msgstr "Διεύθυνση για την εικόνα φόντου."
 
-#: src/views/Settings.js:1426
+#: src/views/Settings.js:1445
 msgid "Address to listen on for HTTP requests."
 msgstr "Διεύθυνση για ακρόαση για αιτήσεις HTTP."
 
-#: src/views/Settings.js:1440
+#: src/views/Settings.js:1459
 msgid "Address to listen on for HTTPS requests."
 msgstr "Διεύθυνση για ακρόαση για αιτήσεις HTTPS."
 
-#: src/views/Edit/Sources/Network.js:972
-#: src/views/Edit/Sources/Network.js:1066
+#: src/views/Edit/Sources/Network.js:973
+#: src/views/Edit/Sources/Network.js:1067
 #: src/views/Edit/Wizard/Sources/InternalRTMP.js:122
 #: src/views/Edit/Wizard/Sources/InternalSRT.js:122
 msgid "Address:"
@@ -142,7 +142,7 @@ msgstr "Προσαρμόστε τα χρώματα και το φόντο του
 msgid "Advanced monitoring"
 msgstr "Προηγμένη παρακολούθηση"
 
-#: src/views/Edit/Sources/Network.js:518
+#: src/views/Edit/Sources/Network.js:519
 #: src/views/Publication/Services/DASH.js:204
 #: src/views/Publication/Services/HLS.js:193
 #: src/views/Publication/Services/Icecast.js:172
@@ -176,23 +176,23 @@ msgstr "Όλα"
 msgid "All frames"
 msgstr "Όλα τα πλαίσια"
 
-#: src/views/Settings.js:1257
+#: src/views/Settings.js:1267
 msgid "All important system settings."
 msgstr "Όλες οι σημαντικές ρυθμίσεις του συστήματος."
 
-#: src/views/Settings.js:1594
+#: src/views/Settings.js:1613
 msgid "Allow all referrer"
 msgstr "Επιτρέψτε όλους τους παραπέμποντες"
 
-#: src/views/Settings.js:1634
+#: src/views/Settings.js:1653
 msgid "Allow counting how many viewers the stream has."
 msgstr "Επιτρέπει την καταμέτρηση του αριθμού των θεατών που έχει η ροή."
 
-#: src/views/Edit/Sources/ALSA.js:156
+#: src/views/Edit/Sources/ALSA.js:157
 msgid "ALSA"
 msgstr "ALSA"
 
-#: src/views/Edit/Sources/VirtualAudio.js:126
+#: src/views/Edit/Sources/VirtualAudio.js:127
 msgid "Amplitude"
 msgstr "Πλάτος"
 
@@ -200,11 +200,11 @@ msgstr "Πλάτος"
 msgid "An environment variable sets this value."
 msgstr "Μια μεταβλητή περιβάλλοντος καθορίζει αυτή την τιμή."
 
-#: src/views/Settings.js:1000
+#: src/views/Settings.js:1010
 msgid "API endpoint not found. Settings not saved."
 msgstr "Το τελικό σημείο API δεν βρέθηκε. Οι ρυθμίσεις δεν έχουν αποθηκευτεί."
 
-#: src/views/Settings.js:1989
+#: src/views/Settings.js:2008
 msgid "App"
 msgstr "Εφαρμογή"
 
@@ -222,8 +222,8 @@ msgstr "Είστε σίγουροι ότι θέλετε να διακόψετε 
 msgid "Audio"
 msgstr "Ήχος"
 
-#: src/views/Edit/Sources/ALSA.js:114
-#: src/views/Edit/Sources/AVFoundation.js:159
+#: src/views/Edit/Sources/ALSA.js:115
+#: src/views/Edit/Sources/AVFoundation.js:160
 msgid "Audio device"
 msgstr "Συσκευή ήχου"
 
@@ -262,8 +262,8 @@ msgstr "Auth0 Μισθωτής"
 msgid "Author"
 msgstr "Συγγραφέας"
 
-#: src/views/Settings.js:1236
-#: src/views/Settings.js:1529
+#: src/views/Settings.js:1246
+#: src/views/Settings.js:1548
 msgid "Authorization"
 msgstr "Εξουσιοδότηση"
 
@@ -275,6 +275,10 @@ msgstr "Auto"
 msgid "Automatic cleanup of all media data"
 msgstr "Αυτόματος καθαρισμός όλων των δεδομένων πολυμέσων"
 
+#: src/views/Settings.js:1427
+msgid "Automatically detect the public IP when no address is set"
+msgstr ""
+
 #: src/views/Publication/Player.js:524
 msgid "Autoplay"
 msgstr "Αυτόματο παιχνίδι"
@@ -283,11 +287,11 @@ msgstr "Αυτόματο παιχνίδι"
 msgid "Available"
 msgstr "Διαθέσιμο"
 
-#: src/views/Edit/Sources/AVFoundation.js:221
+#: src/views/Edit/Sources/AVFoundation.js:222
 msgid "AVFoundation"
 msgstr "Ίδρυμα AVFoundation"
 
-#: src/views/Edit/Sources/Network.js:730
+#: src/views/Edit/Sources/Network.js:731
 msgid "avoid_negative_ts"
 msgstr "avoid_negative_ts"
 
@@ -331,7 +335,7 @@ msgstr "Δημιουργία αντιγράφου ασφαλείας URL"
 msgid "Bandwidth"
 msgstr "Εύρος ζώνης"
 
-#: src/views/Settings.js:1485
+#: src/views/Settings.js:1504
 msgid "Bandwidth control"
 msgstr "Έλεγχος εύρους ζώνης"
 
@@ -340,11 +344,11 @@ msgid "Banner"
 msgstr "Πανό"
 
 #: src/views/Login.js:241
-#: src/views/Settings.js:1534
+#: src/views/Settings.js:1553
 msgid "Basic"
 msgstr "Βασικό"
 
-#: src/views/Edit/Sources/VirtualAudio.js:157
+#: src/views/Edit/Sources/VirtualAudio.js:158
 msgid "Beep factor"
 msgstr "Παράγοντας μπιπ"
 
@@ -353,11 +357,11 @@ msgstr "Παράγοντας μπιπ"
 msgid "Bitrate"
 msgstr "Bitrate"
 
-#: src/views/Settings.js:1903
+#: src/views/Settings.js:1922
 msgid "Block cache types"
 msgstr "Τύποι κρυφής μνήμης μπλοκ"
 
-#: src/views/Edit/Sources/VirtualAudio.js:114
+#: src/views/Edit/Sources/VirtualAudio.js:115
 msgid "blue"
 msgstr "μπλε"
 
@@ -370,7 +374,7 @@ msgstr "Κάτω πεδίο"
 msgid "Briefly describe what the audience will see during the live stream."
 msgstr "Περιγράψτε εν συντομία τι θα δει το κοινό κατά τη διάρκεια της ζωντανής ροής."
 
-#: src/views/Edit/Sources/VirtualAudio.js:113
+#: src/views/Edit/Sources/VirtualAudio.js:114
 msgid "brown"
 msgstr "καφέ"
 
@@ -386,15 +390,15 @@ msgstr "Με ύψος"
 msgid "By width"
 msgstr "Με πλάτος"
 
-#: src/views/Settings.js:1805
+#: src/views/Settings.js:1824
 msgid "Cache for files on /data."
 msgstr "Κρυφή μνήμη για αρχεία στο /data."
 
-#: src/views/Settings.js:1847
+#: src/views/Settings.js:1866
 msgid "Cache time (Seconds)"
 msgstr "Χρόνος προσωρινής αποθήκευσης (δευτερόλεπτα)"
 
-#: src/views/Settings.js:1888
+#: src/views/Settings.js:1907
 msgid "Cache types"
 msgstr "Τύποι κρυφής μνήμης"
 
@@ -402,11 +406,11 @@ msgstr "Τύποι κρυφής μνήμης"
 msgid "Capture buffer"
 msgstr "Απομονωτής σύλληψης"
 
-#: src/views/Edit/Sources/AVFoundation.js:197
+#: src/views/Edit/Sources/AVFoundation.js:198
 msgid "Capture clicks"
 msgstr "Λήψη κλικ"
 
-#: src/views/Edit/Sources/AVFoundation.js:194
+#: src/views/Edit/Sources/AVFoundation.js:195
 msgid "Capture cursor"
 msgstr "Δρομέας σύλληψης"
 
@@ -414,11 +418,11 @@ msgstr "Δρομέας σύλληψης"
 msgid "Channel \"{0}\" saved"
 msgstr "Το κανάλι \"{0}\" αποθηκεύτηκε"
 
-#: src/views/Edit/Sources/ALSA.js:129
+#: src/views/Edit/Sources/ALSA.js:130
 msgid "Channels"
 msgstr "Κανάλια"
 
-#: src/views/Settings.js:1266
+#: src/views/Settings.js:1276
 msgid "Check for updates"
 msgstr "Έλεγχος για ενημερώσεις"
 
@@ -434,15 +438,15 @@ msgstr "Επιλέξτε μια ροή βίντεο"
 msgid "Choose an audio stream"
 msgstr "Επιλέξτε μια ροή ήχου"
 
-#: src/views/Edit/Sources/ALSA.js:96
-#: src/views/Edit/Sources/Framebuffer.js:80
-#: src/views/Edit/Sources/Raspicam.js:93
-#: src/views/Edit/Sources/V4L.js:93
+#: src/views/Edit/Sources/ALSA.js:97
+#: src/views/Edit/Sources/Framebuffer.js:81
+#: src/views/Edit/Sources/Raspicam.js:94
+#: src/views/Edit/Sources/V4L.js:94
 msgid "Choose an input device ..."
 msgstr "Επιλέξτε μια συσκευή εισόδου ..."
 
-#: src/views/Edit/Sources/Network.js:948
-#: src/views/Edit/Sources/Network.js:1042
+#: src/views/Edit/Sources/Network.js:949
+#: src/views/Edit/Sources/Network.js:1043
 #: src/views/Edit/Wizard/Sources/InternalRTMP.js:96
 #: src/views/Edit/Wizard/Sources/InternalSRT.js:96
 msgid "Choose an input stream ..."
@@ -479,7 +483,7 @@ msgstr "Chunk"
 #: src/views/Publication/Add.js:558
 #: src/views/Publication/Edit.js:595
 #: src/views/Publication/Player.js:536
-#: src/views/Settings.js:2219
+#: src/views/Settings.js:2238
 msgid "Close"
 msgstr "Κλείστε το"
 
@@ -493,7 +497,7 @@ msgstr "Έγχυση κώδικα"
 msgid "Codec"
 msgstr "Κωδικοποιητής"
 
-#: src/views/Edit/Sources/VirtualAudio.js:110
+#: src/views/Edit/Sources/VirtualAudio.js:111
 msgid "Color"
 msgstr "Χρώμα"
 
@@ -501,7 +505,7 @@ msgstr "Χρώμα"
 msgid "Command"
 msgstr "Εντολή"
 
-#: src/views/Settings.js:1376
+#: src/views/Settings.js:1386
 msgid "Config"
 msgstr "Διαμόρφωση"
 
@@ -553,7 +557,7 @@ msgstr "Περιεχόμενο"
 msgid "Content URL"
 msgstr "URL περιεχομένου"
 
-#: src/views/Edit/Sources/Network.js:715
+#: src/views/Edit/Sources/Network.js:716
 msgid "copyts"
 msgstr "copyts"
 
@@ -593,18 +597,18 @@ msgstr "Creative Commons"
 #: src/misc/filters/audio/Resample.js:114
 #: src/misc/filters/audio/Volume.js:58
 #: src/misc/filters/video/Framerate.js:48
-#: src/views/Edit/Sources/ALSA.js:101
-#: src/views/Edit/Sources/AVFoundation.js:120
-#: src/views/Edit/Sources/AVFoundation.js:153
-#: src/views/Edit/Sources/V4L.js:99
+#: src/views/Edit/Sources/ALSA.js:102
+#: src/views/Edit/Sources/AVFoundation.js:121
+#: src/views/Edit/Sources/AVFoundation.js:154
+#: src/views/Edit/Sources/V4L.js:100
 msgid "Custom ..."
 msgstr "Προσαρμοσμένη ..."
 
-#: src/views/Edit/Sources/ALSA.js:115
+#: src/views/Edit/Sources/ALSA.js:116
 msgid "Custom audio device"
 msgstr "Προσαρμοσμένη συσκευή ήχου"
 
-#: src/views/Edit/Sources/AVFoundation.js:160
+#: src/views/Edit/Sources/AVFoundation.js:161
 msgid "Custom audio index"
 msgstr "Προσαρμοσμένο ευρετήριο ήχου"
 
@@ -621,7 +625,7 @@ msgstr "Έγχυση προσαρμοσμένου κώδικα"
 msgid "Custom delay"
 msgstr "Προσαρμοσμένη καθυστέρηση"
 
-#: src/views/Edit/Sources/Framebuffer.js:88
+#: src/views/Edit/Sources/Framebuffer.js:89
 msgid "Custom device"
 msgstr "Προσαρμοσμένη συσκευή"
 
@@ -635,7 +639,7 @@ msgstr "Προσαρμοσμένη μορφή"
 msgid "Custom framerate"
 msgstr "Προσαρμοσμένη ταχύτητα καρέ"
 
-#: src/views/Settings.js:1382
+#: src/views/Settings.js:1392
 msgid "Custom JSON config for datarhei Core."
 msgstr "Προσαρμοσμένες ρυθμίσεις JSON για το datarhei Core."
 
@@ -653,7 +657,7 @@ msgstr "Προσαρμοσμένη διάταξη"
 msgid "Custom sampling (Hz)"
 msgstr "Προσαρμοσμένη δειγματοληψία (Hz)"
 
-#: src/views/Edit/Sources/VirtualVideo.js:149
+#: src/views/Edit/Sources/VirtualVideo.js:150
 msgid "Custom scale"
 msgstr "Προσαρμοσμένη κλίμακα"
 
@@ -663,11 +667,11 @@ msgstr "Προσαρμοσμένη κλίμακα"
 msgid "Custom size"
 msgstr "Προσαρμοσμένο μέγεθος"
 
-#: src/views/Edit/Sources/V4L.js:113
+#: src/views/Edit/Sources/V4L.js:114
 msgid "Custom video device"
 msgstr "Προσαρμοσμένη συσκευή βίντεο"
 
-#: src/views/Edit/Sources/AVFoundation.js:127
+#: src/views/Edit/Sources/AVFoundation.js:128
 msgid "Custom video index"
 msgstr "Προσαρμοσμένο ευρετήριο βίντεο"
 
@@ -677,7 +681,7 @@ msgstr "Προσαρμοσμένο ευρετήριο βίντεο"
 msgid "Data copied to clipboard"
 msgstr "Αντιγραφή δεδομένων στο πρόχειρο"
 
-#: src/views/Edit/Sources/VirtualVideo.js:167
+#: src/views/Edit/Sources/VirtualVideo.js:168
 msgid "Death color"
 msgstr "Χρώμα θανάτου"
 
@@ -690,8 +694,8 @@ msgstr "Ντεσιμπέλ (dB)"
 msgid "Decoder"
 msgstr "Αποκωδικοποιητής"
 
-#: src/views/Edit/Sources/AVFoundation.js:115
-#: src/views/Edit/Sources/AVFoundation.js:149
+#: src/views/Edit/Sources/AVFoundation.js:116
+#: src/views/Edit/Sources/AVFoundation.js:150
 #: src/views/Edit/Wizard/Sources/AVFoundation.js:76
 #: src/views/Edit/Wizard/Sources/AVFoundation.js:105
 #: src/views/Playersite.js:483
@@ -700,13 +704,17 @@ msgstr "Αποκωδικοποιητής"
 msgid "Default"
 msgstr "Προεπιλογή"
 
-#: src/views/Edit/Sources/Network.js:656
+#: src/views/Edit/Sources/Network.js:657
 msgid "Default {0}"
 msgstr "Προεπιλογή {0}"
 
-#: src/views/Edit/Sources/Network.js:696
+#: src/views/Edit/Sources/Network.js:697
 msgid "Default {0} ({1} seconds)"
 msgstr "Προεπιλογή {0} ({1} δευτερόλεπτα)"
+
+#: src/views/Settings.js:1411
+msgid "Default hostname or IP address"
+msgstr ""
 
 #: src/misc/filters/video/Bwdif.js:128
 msgid "Deinterlace (bwdif)"
@@ -728,7 +736,7 @@ msgstr "Deinterlace parity"
 msgid "Delay"
 msgstr "Καθυστέρηση"
 
-#: src/views/Edit/Sources/ALSA.js:132
+#: src/views/Edit/Sources/ALSA.js:133
 msgid "Delay (ms)"
 msgstr "Καθυστέρηση (ms)"
 
@@ -759,7 +767,7 @@ msgstr "Περιγραφή"
 msgid "Design"
 msgstr "Σχεδιασμός"
 
-#: src/views/Edit/Sources/Framebuffer.js:87
+#: src/views/Edit/Sources/Framebuffer.js:88
 #: src/views/Edit/Wizard/Audio.js:87
 #: src/views/Publication/Services/Framebuffer.js:93
 msgid "Device"
@@ -781,12 +789,12 @@ msgid "Disconnecting ..."
 msgstr "Αποσύνδεση ..."
 
 #: src/misc/controls/HLS.js:70
-#: src/views/Settings.js:1767
+#: src/views/Settings.js:1786
 msgid "Disk"
 msgstr "Δίσκος"
 
-#: src/views/Settings.js:1802
-#: src/views/Settings.js:1810
+#: src/views/Settings.js:1821
+#: src/views/Settings.js:1829
 msgid "Disk cache"
 msgstr "Κρυφή μνήμη δίσκου"
 
@@ -795,7 +803,7 @@ msgstr "Κρυφή μνήμη δίσκου"
 msgid "Disk storage"
 msgstr "Αποθήκευση δίσκου"
 
-#: src/views/Settings.js:2310
+#: src/views/Settings.js:2329
 msgid "Do you really want to restart the application now?"
 msgstr "Θέλετε πραγματικά να επανεκκινήσετε την εφαρμογή τώρα;"
 
@@ -860,7 +868,7 @@ msgstr "EDIT: Παίκτης"
 msgid "EDIT: Publication Website"
 msgstr "EDIT: Δικτυακός τόπος δημοσίευσης"
 
-#: src/views/Settings.js:1466
+#: src/views/Settings.js:1485
 msgid "Email"
 msgstr "Ηλεκτρονικό ταχυδρομείο"
 
@@ -873,7 +881,7 @@ msgstr "Ενσωματώστε το"
 msgid "Enable"
 msgstr "Ενεργοποίηση"
 
-#: src/views/Edit/Sources/VirtualAudio.js:162
+#: src/views/Edit/Sources/VirtualAudio.js:163
 msgid "Enable a periodic beep every second with this value times the carrier frequency"
 msgstr "Ενεργοποίηση ενός περιοδικού ηχητικού σήματος κάθε δευτερόλεπτο με αυτή την τιμή επί τη συχνότητα του φέροντος."
 
@@ -896,7 +904,7 @@ msgstr "Ενεργοποίηση τώρα"
 msgid "Enable primary stream"
 msgstr "Ενεργοποίηση πρωτεύουσας ροής"
 
-#: src/views/Edit/Sources/Network.js:929
+#: src/views/Edit/Sources/Network.js:930
 #: src/views/Edit/Wizard/Sources/InternalRTMP.js:79
 msgid "Enable RTMP server ..."
 msgstr "Ενεργοποίηση διακομιστή RTMP ..."
@@ -909,16 +917,16 @@ msgstr "Ενεργοποίηση μεταφοράς RTMPS"
 msgid "Enable snapshots"
 msgstr "Ενεργοποίηση στιγμιότυπων"
 
-#: src/views/Edit/Sources/Network.js:1023
+#: src/views/Edit/Sources/Network.js:1024
 #: src/views/Edit/Wizard/Sources/InternalSRT.js:79
 msgid "Enable SRT server ..."
 msgstr "Ενεργοποίηση διακομιστή SRT ..."
 
-#: src/views/Settings.js:1549
+#: src/views/Settings.js:1568
 msgid "Enabling authorization is strongly advised. Otherwise, anybody can access this instance."
 msgstr "Η ενεργοποίηση της εξουσιοδότησης συνιστάται ανεπιφύλακτα. Διαφορετικά, οποιοσδήποτε μπορεί να έχει πρόσβαση σε αυτή την περίπτωση."
 
-#: src/views/Settings.js:1709
+#: src/views/Settings.js:1728
 msgid "Enabling basic auth is strongly advised. Otherwise, anybody could write data to /memfs."
 msgstr "Η ενεργοποίηση του βασικού auth συνιστάται ανεπιφύλακτα. Διαφορετικά, οποιοσδήποτε μπορεί να γράψει δεδομένα στο /memfs."
 
@@ -946,10 +954,14 @@ msgstr "Εισάγετε ένα όνομα για το νέο κανάλι."
 msgid "Enter password"
 msgstr "Εισάγετε τον κωδικό πρόσβασης"
 
-#: src/views/Edit/Sources/Network.js:758
+#: src/views/Edit/Sources/Network.js:759
 #: src/views/Edit/Wizard/Sources/Network.js:59
 msgid "Enter the address of your network source:"
 msgstr "Εισάγετε τη διεύθυνση της πηγής δικτύου σας:"
+
+#: src/views/Settings.js:1419
+msgid "Enter the hostname or IP address clients use to reach this Restreamer. The first entry is used in stream URLs. Separate additional addresses with commas. Do not include a protocol or port."
+msgstr ""
 
 #: src/views/Password.js:110
 msgid "Enter username"
@@ -963,7 +975,7 @@ msgstr "Κωδικοποιητής εντροπίας"
 #: src/views/Incompatible.js:30
 #: src/views/Invalid.js:29
 #: src/views/Publication/Process.js:63
-#: src/views/Settings.js:1202
+#: src/views/Settings.js:1212
 msgid "Error"
 msgstr "Σφάλμα"
 
@@ -986,7 +998,7 @@ msgstr "Επεκτείνει την περιοχή πάνω από τη λίστ
 msgid "Expands the area under the channel description (comment boxes)."
 msgstr "Επεκτείνει την περιοχή κάτω από την περιγραφή του καναλιού (πλαίσια σχολίων)."
 
-#: src/views/Settings.js:1293
+#: src/views/Settings.js:1303
 msgid "Expert mode"
 msgstr "Λειτουργία εμπειρογνώμονα"
 
@@ -1064,12 +1076,12 @@ msgstr "Απέτυχε η ενημέρωση της ιστοσελίδας πα�
 msgid "Failed to verify the source. Please check the address."
 msgstr "Απέτυχε η επαλήθευση της πηγής. Ελέγξτε τη διεύθυνση."
 
-#: src/views/Settings.js:2181
+#: src/views/Settings.js:2200
 msgid "FFmpeg"
 msgstr "FFmpeg"
 
-#: src/views/Edit/Sources/AudioLoop.js:142
-#: src/views/Edit/Sources/VideoLoop.js:150
+#: src/views/Edit/Sources/AudioLoop.js:143
+#: src/views/Edit/Sources/VideoLoop.js:151
 msgid "File path"
 msgstr "Διαδρομή αρχείου"
 
@@ -1085,7 +1097,7 @@ msgstr "Τέλος"
 msgid "Fix size"
 msgstr "Μέγεθος στερέωσης"
 
-#: src/views/Edit/Sources/VirtualVideo.js:182
+#: src/views/Edit/Sources/VirtualVideo.js:183
 msgid "Flags"
 msgstr "Σημαίες"
 
@@ -1097,7 +1109,7 @@ msgstr "Για Javascripts."
 msgid "For Stylesheets."
 msgstr "Για Φύλλα στυλ."
 
-#: src/views/Edit/Sources/Network.js:561
+#: src/views/Edit/Sources/Network.js:562
 msgid "Force input framerate"
 msgstr "Αναγκαστική εισαγωγή καρέ"
 
@@ -1122,13 +1134,13 @@ msgstr "Πτώσεις πλαισίων"
 msgid "Frame is passed through (Passthrough)"
 msgstr "Το πλαίσιο περνάει (Passthrough)"
 
-#: src/views/Edit/Sources/Framebuffer.js:129
+#: src/views/Edit/Sources/Framebuffer.js:130
 msgid "Framebuffer"
 msgstr "Framebuffer"
 
 #: src/misc/coders/settings/Video.js:135
 #: src/misc/filters/video/Framerate.js:65
-#: src/views/Edit/Sources/Network.js:574
+#: src/views/Edit/Sources/Network.js:575
 msgid "Framerate"
 msgstr "Ταχύτητα καρέ"
 
@@ -1140,13 +1152,13 @@ msgstr "Μετατροπή καρέ (παρεμβολή καρέ)"
 msgid "Framerate mode"
 msgstr "Λειτουργία καρέ"
 
-#: src/views/Edit/Sources/VirtualAudio.js:145
+#: src/views/Edit/Sources/VirtualAudio.js:146
 msgid "Frequency (Hz)"
 msgstr "Συχνότητα (Hz)"
 
 #: src/views/Edit/index.js:418
 #: src/views/Edit/index.js:430
-#: src/views/Edit/Sources/Network.js:612
+#: src/views/Edit/Sources/Network.js:613
 #: src/views/Playersite.js:328
 #: src/views/Playersite.js:341
 #: src/views/Publication/Add.js:414
@@ -1158,8 +1170,8 @@ msgstr "Συχνότητα (Hz)"
 #: src/views/Publication/Services/RTMP.js:181
 #: src/views/Publication/Services/RTSP.js:169
 #: src/views/Publication/Services/SRT.js:177
-#: src/views/Settings.js:1231
-#: src/views/Settings.js:1252
+#: src/views/Settings.js:1241
+#: src/views/Settings.js:1262
 msgid "General"
 msgstr "Γενικά"
 
@@ -1189,7 +1201,7 @@ msgstr "Αναγνωριστικό Google Analytics"
 msgid "Google Analytics Tracker Name"
 msgstr "Όνομα ανιχνευτή Google Analytics"
 
-#: src/views/Edit/Sources/V4L.js:154
+#: src/views/Edit/Sources/V4L.js:155
 #: src/views/Edit/Wizard/Sources/V4L.js:140
 msgid "Hardware device"
 msgstr "Συσκευή υλικού"
@@ -1218,7 +1230,7 @@ msgstr "Έξοδος HLS"
 msgid "HLS server"
 msgstr "Διακομιστής HLS"
 
-#: src/views/Settings.js:1626
+#: src/views/Settings.js:1645
 msgid "HLS statistic for the In-memory storage"
 msgstr "Στατιστικά στοιχεία HLS για την αποθήκευση στη μνήμη"
 
@@ -1230,31 +1242,31 @@ msgstr "Οριζόντια αναστροφή"
 msgid "Hosted Restreamer interface"
 msgstr "Διασύνδεση Restreamer με φιλοξενία"
 
-#: src/views/Edit/Sources/Network.js:551
+#: src/views/Edit/Sources/Network.js:552
 msgid "HTTP and HTTPS"
 msgstr "HTTP και HTTPS"
 
-#: src/views/Settings.js:1418
+#: src/views/Settings.js:1437
 msgid "HTTP port"
 msgstr "Θύρα HTTP"
 
-#: src/views/Settings.js:1448
+#: src/views/Settings.js:1467
 msgid "HTTPS (SSL/TLS)"
 msgstr "HTTPS (SSL/TLS)"
 
-#: src/views/Settings.js:1432
+#: src/views/Settings.js:1451
 msgid "HTTPS port"
 msgstr "Θύρα HTTPS"
 
-#: src/views/Settings.js:1352
+#: src/views/Settings.js:1362
 msgid "Human readable name on the service."
 msgstr "Όνομα της υπηρεσίας που μπορεί να διαβαστεί από τον άνθρωπο."
 
-#: src/views/Settings.js:2255
+#: src/views/Settings.js:2274
 msgid "If you changed the ports, it might be that Restreamer Core restarted already, but it is now available on a different port."
 msgstr "Αν αλλάξατε τις θύρες, μπορεί το Restreamer Core να έχει ήδη επανεκκινήσει, αλλά τώρα είναι διαθέσιμο σε διαφορετική θύρα."
 
-#: src/views/Settings.js:2249
+#: src/views/Settings.js:2268
 msgid "If you enabled Let's Encrypt TLS it might take some time to acquire the certificates. Make sure that Restreamer Core is reachable via port 80 from the internet. Please check the console log of Restreamer Core."
 msgstr "Αν έχετε ενεργοποιήσει το Let's Encrypt TLS, μπορεί να χρειαστεί λίγος χρόνος για να αποκτήσετε τα πιστοποιητικά. Βεβαιωθείτε ότι το Restreamer Core είναι προσβάσιμο μέσω της θύρας 80 από το διαδίκτυο. Ελέγξτε το αρχείο καταγραφής της κονσόλας του Restreamer Core."
 
@@ -1262,7 +1274,7 @@ msgstr "Αν έχετε ενεργοποιήσει το Let's Encrypt TLS, μπ�
 msgid "iframe code"
 msgstr "κώδικας iframe"
 
-#: src/views/Settings.js:1641
+#: src/views/Settings.js:1660
 msgid "Ignore IP ranges"
 msgstr "Αγνοήστε περιοχές IP"
 
@@ -1285,7 +1297,7 @@ msgid "In order to proceed anyways, you can provide <0>hints</0> about the avail
 msgstr ""
 
 #: src/misc/controls/HLS.js:67
-#: src/views/Settings.js:1693
+#: src/views/Settings.js:1712
 msgid "In-memory"
 msgstr "Στη μνήμη"
 
@@ -1323,8 +1335,8 @@ msgstr "Έγχυση 3"
 msgid "Inject 4"
 msgstr "Ένεση 4"
 
-#: src/views/Edit/Sources/Network.js:961
-#: src/views/Edit/Sources/Network.js:1055
+#: src/views/Edit/Sources/Network.js:962
+#: src/views/Edit/Sources/Network.js:1056
 #: src/views/Edit/Wizard/Sources/InternalRTMP.js:111
 #: src/views/Edit/Wizard/Sources/InternalSRT.js:111
 msgid "Input stream"
@@ -1362,11 +1374,11 @@ msgstr "Διάστημα καρέ πλήκτρων (δευτερόλεπτα)"
 msgid "Layout"
 msgstr "Διάταξη"
 
-#: src/views/Settings.js:1453
+#: src/views/Settings.js:1472
 msgid "Let's Encrypt certification"
 msgstr "Πιστοποίηση Let's Encrypt"
 
-#: src/views/Settings.js:1461
+#: src/views/Settings.js:1480
 msgid "Let's Encrypt requires one or more public domain names and an accessible port 80/TCP."
 msgstr "Το Let's Encrypt απαιτεί ένα ή περισσότερα δημόσια ονόματα τομέα και μια προσβάσιμη θύρα 80/TCP."
 
@@ -1374,7 +1386,7 @@ msgstr "Το Let's Encrypt απαιτεί ένα ή περισσότερα δη�
 msgid "Level"
 msgstr "Επίπεδο"
 
-#: src/views/Settings.js:2162
+#: src/views/Settings.js:2181
 msgid "Level of system protocol."
 msgstr "Επίπεδο πρωτοκόλλου συστήματος."
 
@@ -1384,7 +1396,7 @@ msgstr "Επίπεδο πρωτοκόλλου συστήματος."
 msgid "License"
 msgstr "Άδεια"
 
-#: src/views/Edit/Sources/VirtualVideo.js:176
+#: src/views/Edit/Sources/VirtualVideo.js:177
 msgid "Life color"
 msgstr "Χρώμα ζωής"
 
@@ -1411,15 +1423,15 @@ msgstr "Σύνδεσμος"
 msgid "Link, mouseover"
 msgstr "Σύνδεσμος, mouseover"
 
-#: src/views/Settings.js:1911
+#: src/views/Settings.js:1930
 msgid "List of file extensions not to cache (e.g. \".m3u8\"), one per line. Leave empty for none."
 msgstr "Λίστα επεκτάσεων αρχείων που δεν πρέπει να αποθηκευτούν στην προσωρινή μνήμη (π.χ. \".m3u8\"), μία ανά γραμμή. Αφήστε κενό για καμία."
 
-#: src/views/Settings.js:1896
+#: src/views/Settings.js:1915
 msgid "List of file extensions to cache (e.g. \".html\"), one per line. Leave empty to cache all file types."
 msgstr "Λίστα επεκτάσεων αρχείων προς προσωρινή αποθήκευση (π.χ. \".html\"), μία ανά γραμμή. Αφήστε το κενό για να αποθηκεύσετε όλους τους τύπους αρχείων."
 
-#: src/views/Settings.js:1649
+#: src/views/Settings.js:1668
 msgid "List of IP ranges in CIDR notation, e.g., 127.0.0.1/32, that the statistics will not record—one IP range per line. Leave empty to record all sessions."
 msgstr "Κατάλογος περιοχών IP σε συμβολισμό CIDR, π.χ. 127.0.0.1/32, τις οποίες τα στατιστικά στοιχεία δεν θα καταγράφουν - μία περιοχή IP ανά γραμμή. Αφήστε την κενή για να καταγράψετε όλες τις περιόδους λειτουργίας."
 
@@ -1467,13 +1479,13 @@ msgstr "Live-Streaming στην υπηρεσία Vimeo Live RTMP"
 msgid "Livesource ID"
 msgstr "Αναγνωριστικό πηγής ζωής"
 
-#: src/views/Settings.js:2114
+#: src/views/Settings.js:2133
 msgid "Log level"
 msgstr "Επίπεδο καταγραφής"
 
 #: src/misc/modals/Process.js:153
-#: src/views/Settings.js:1241
-#: src/views/Settings.js:2090
+#: src/views/Settings.js:1251
+#: src/views/Settings.js:2109
 msgid "Logging"
 msgstr "Καταγραφή"
 
@@ -1496,7 +1508,7 @@ msgstr "Η σύνδεση απέτυχε: {0}"
 msgid "Login failed: Couldn't load API details"
 msgstr "Η σύνδεση απέτυχε: API: Δεν μπόρεσε να φορτώσει λεπτομέρειες API"
 
-#: src/views/Settings.js:1539
+#: src/views/Settings.js:1558
 msgid "Login/JWT authorization"
 msgstr "Είσοδος/JWT εξουσιοδότηση"
 
@@ -1508,8 +1520,8 @@ msgstr "Λογότυπο"
 msgid "Logout"
 msgstr "Αποσύνδεση"
 
-#: src/views/Edit/Sources/AudioLoop.js:194
-#: src/views/Edit/Sources/VideoLoop.js:202
+#: src/views/Edit/Sources/AudioLoop.js:195
+#: src/views/Edit/Sources/VideoLoop.js:203
 msgid "Loop"
 msgstr "Βρόχος"
 
@@ -1562,19 +1574,19 @@ msgstr "Σημειωμένα πλαίσια"
 msgid "Master playlist (increases browser/client compatibility)"
 msgstr "Κύρια λίστα αναπαραγωγής (αυξάνει τη συμβατότητα προγράμματος περιήγησης/πελάτη)"
 
-#: src/views/Settings.js:1841
+#: src/views/Settings.js:1860
 msgid "Maximum allowed cache size, 0 for unlimited."
 msgstr "Μέγιστο επιτρεπόμενο μέγεθος cache, 0 για απεριόριστο."
 
-#: src/views/Settings.js:1749
+#: src/views/Settings.js:1768
 msgid "Maximum allowed megabytes of RAM for /memfs, 0 for unlimited."
 msgstr "Μέγιστα επιτρεπόμενα megabytes μνήμης RAM για το /memfs, 0 για απεριόριστη μνήμη."
 
-#: src/views/Settings.js:1794
+#: src/views/Settings.js:1813
 msgid "Maximum allowed megabytes to consume from hard disk. 0 for unlimited."
 msgstr "Μέγιστη επιτρεπόμενη κατανάλωση megabytes από το σκληρό δίσκο. 0 για απεριόριστα."
 
-#: src/views/Settings.js:1508
+#: src/views/Settings.js:1527
 msgid "Maximum bandwidth Mbit/s"
 msgstr "Μέγιστο εύρος ζώνης Mbit/s"
 
@@ -1582,34 +1594,34 @@ msgstr "Μέγιστο εύρος ζώνης Mbit/s"
 msgid "Maximum delay in milliseconds."
 msgstr "Μέγιστη καθυστέρηση σε χιλιοστά του δευτερολέπτου."
 
-#: src/views/Settings.js:1861
+#: src/views/Settings.js:1880
 msgid "Maximum file size (Megabytes)"
 msgstr "Μέγιστο μέγεθος αρχείου (Megabytes)"
 
-#: src/views/Settings.js:1881
+#: src/views/Settings.js:1900
 msgid "Maximum file size to put in cache."
 msgstr "Μέγιστο μέγεθος αρχείου που θα τοποθετηθεί στη μνήμη cache."
 
-#: src/views/Settings.js:2201
+#: src/views/Settings.js:2220
 msgid "Maximum log histroy"
 msgstr "Μέγιστο ιστορικό καταγραφής"
 
-#: src/views/Settings.js:2168
 #: src/views/Settings.js:2187
+#: src/views/Settings.js:2206
 msgid "Maximum log lines"
 msgstr "Μέγιστες γραμμές καταγραφής"
 
-#: src/views/Settings.js:1741
-#: src/views/Settings.js:1786
-#: src/views/Settings.js:1821
+#: src/views/Settings.js:1760
+#: src/views/Settings.js:1805
+#: src/views/Settings.js:1840
 msgid "Maximum size (Megabytes)"
 msgstr "Μέγιστο μέγεθος (Megabytes)"
 
-#: src/views/Settings.js:1658
+#: src/views/Settings.js:1677
 msgid "Maximum viewer idle time (Seconds)"
 msgstr "Μέγιστος χρόνος αδράνειας του θεατή (δευτερόλεπτα)"
 
-#: src/views/Settings.js:1491
+#: src/views/Settings.js:1510
 msgid "Maximum viewers"
 msgstr "Μέγιστοι θεατές"
 
@@ -1639,11 +1651,11 @@ msgstr "Μεταπληροφορίες"
 msgid "Metadata"
 msgstr "Μεταδεδομένα"
 
-#: src/views/Edit/Sources/Network.js:639
+#: src/views/Edit/Sources/Network.js:640
 msgid "Mininum {0}, default {1}"
 msgstr "Ελάχιστο {0}, προεπιλογή {1}"
 
-#: src/views/Edit/Sources/VirtualVideo.js:158
+#: src/views/Edit/Sources/VirtualVideo.js:159
 msgid "Mold"
 msgstr "Μούχλα"
 
@@ -1653,7 +1665,7 @@ msgstr "Μούχλα"
 msgid "More about licenses here"
 msgstr "Περισσότερα για τις άδειες εδώ"
 
-#: src/views/Settings.js:1321
+#: src/views/Settings.js:1331
 msgid "More about the service"
 msgstr "Περισσότερα για την υπηρεσία"
 
@@ -1665,11 +1677,11 @@ msgstr "Περισσότερα για τα πνευματικά δικαιώμα
 msgid "More about YouTube's copyright <0>here</0>."
 msgstr "Περισσότερα για τα πνευματικά δικαιώματα του YouTube <0>εδώ</0>."
 
-#: src/views/Settings.js:1833
+#: src/views/Settings.js:1852
 msgid "Must be larger than maximum file size in cache."
 msgstr "Πρέπει να είναι μεγαλύτερο από το μέγιστο μέγεθος αρχείου στην προσωρινή μνήμη."
 
-#: src/views/Settings.js:1873
+#: src/views/Settings.js:1892
 msgid "Must be smaller than maximum cache size."
 msgstr "Πρέπει να είναι μικρότερη από το μέγιστο μέγεθος της κρυφής μνήμης."
 
@@ -1693,7 +1705,7 @@ msgstr "Σίγαση δεξιά"
 #: src/misc/controls/Metadata.js:76
 #: src/misc/controls/Metadata.js:98
 #: src/views/Playersite.js:521
-#: src/views/Settings.js:1344
+#: src/views/Settings.js:1354
 msgid "Name"
 msgstr "Όνομα"
 
@@ -1701,12 +1713,12 @@ msgstr "Όνομα"
 msgid "Name for the template. If the name already exists, it will be overwritten."
 msgstr "Όνομα για το πρότυπο. Εάν το όνομα υπάρχει ήδη, θα αντικατασταθεί."
 
-#: src/views/Settings.js:1235
-#: src/views/Settings.js:1391
+#: src/views/Settings.js:1245
+#: src/views/Settings.js:1401
 msgid "Network"
 msgstr "Δίκτυο"
 
-#: src/views/Edit/Sources/Network.js:1190
+#: src/views/Edit/Sources/Network.js:1191
 #: src/views/Edit/Wizard/Sources/Network.js:123
 msgid "Network source"
 msgstr "Πηγή δικτύου"
@@ -1730,7 +1742,7 @@ msgstr "Επόμενος: Ρύθμιση βίντεο"
 msgid "No"
 msgstr "Όχι"
 
-#: src/views/Edit/Sources/NoAudio.js:45
+#: src/views/Edit/Sources/NoAudio.js:46
 #: src/views/Edit/Wizard/Audio.js:98
 msgid "No audio"
 msgstr "Χωρίς ήχο"
@@ -1773,16 +1785,16 @@ msgstr "Δεν υπάρχει βίντεο"
 msgid "No video stream available"
 msgstr "Δεν υπάρχει διαθέσιμη ροή βίντεο"
 
-#: src/views/Settings.js:1337
+#: src/views/Settings.js:1347
 msgid "Node ID"
 msgstr "Αναγνωριστικό κόμβου"
 
-#: src/views/Edit/Sources/VirtualAudio.js:90
+#: src/views/Edit/Sources/VirtualAudio.js:91
 msgid "Noise"
 msgstr "Θόρυβος"
 
 #: src/misc/filters/video/Scale.js:45
-#: src/views/Edit/Sources/AVFoundation.js:145
+#: src/views/Edit/Sources/AVFoundation.js:146
 #: src/views/Edit/Summary.js:31
 #: src/views/Edit/Summary.js:107
 #: src/views/Edit/Wizard/Sources/AVFoundation.js:98
@@ -1794,12 +1806,12 @@ msgstr "Κανένα"
 msgid "Notes"
 msgstr "Σημειώσεις"
 
-#: src/views/Settings.js:2176
 #: src/views/Settings.js:2195
+#: src/views/Settings.js:2214
 msgid "Number of log lines to keep."
 msgstr "Αριθμός γραμμών καταγραφής που θα διατηρηθούν."
 
-#: src/views/Settings.js:2209
+#: src/views/Settings.js:2228
 msgid "Number of logs to keep for each process."
 msgstr "Αριθμός καταγραφών που πρέπει να διατηρούνται για κάθε διεργασία."
 
@@ -1819,14 +1831,14 @@ msgstr "Αριθμός πλακιδίων που κωδικοποιούνται 
 msgid "Number of tiles rows to encode with."
 msgstr "Αριθμός σειρών πλακιδίων για κωδικοποίηση."
 
-#: src/views/Edit/Sources/AudioLoop.js:168
-#: src/views/Edit/Sources/VideoLoop.js:176
+#: src/views/Edit/Sources/AudioLoop.js:169
+#: src/views/Edit/Sources/VideoLoop.js:177
 #: src/views/Playersite.js:854
 #: src/views/Publication/Player.js:567
 msgid "OK"
 msgstr "OK"
 
-#: src/views/Settings.js:1613
+#: src/views/Settings.js:1632
 msgid "One referrer per line, e.g. http://www.example.com"
 msgstr "Ένας παραπομπός ανά γραμμή, π.χ. http://www.example.com"
 
@@ -1843,15 +1855,15 @@ msgid "Pan"
 msgstr "Pan"
 
 #: src/views/Publication/Services/Core.js:238
-#: src/views/Settings.js:2064
+#: src/views/Settings.js:2083
 msgid "Passphrase"
 msgstr "Συνθηματική φράση"
 
-#: src/views/Settings.js:2081
+#: src/views/Settings.js:2100
 msgid "Passphrase for SRT encryption."
 msgstr "Σύνθημα πρόσβασης για κρυπτογράφηση SRT."
 
-#: src/views/Settings.js:2073
+#: src/views/Settings.js:2092
 msgid "Passphrase must be between 10 and 79 characters long"
 msgstr "Η φράση πρόσβασης πρέπει να έχει μήκος μεταξύ 10 και 79 χαρακτήρων"
 
@@ -1859,7 +1871,7 @@ msgstr "Η φράση πρόσβασης πρέπει να έχει μήκος �
 msgid "Passthrough (copy) should only be disabled if necessary. Each encoding requires additional CPU/GPU resources."
 msgstr "Το Passthrough (αντιγραφή) θα πρέπει να απενεργοποιείται μόνο εάν είναι απαραίτητο. Κάθε κωδικοποίηση απαιτεί πρόσθετους πόρους CPU/GPU."
 
-#: src/views/Edit/Sources/Network.js:805
+#: src/views/Edit/Sources/Network.js:806
 #: src/views/Edit/Wizard/Sources/Network.js:97
 #: src/views/Login.js:282
 #: src/views/Publication/Services/Akamai.js:134
@@ -1869,26 +1881,26 @@ msgstr "Το Passthrough (αντιγραφή) θα πρέπει να απενε�
 #: src/views/Publication/Services/Red5.js:157
 #: src/views/Publication/Services/RTSP.js:156
 #: src/views/Publication/Services/WOWZA.js:178
-#: src/views/Settings.js:1569
-#: src/views/Settings.js:1727
+#: src/views/Settings.js:1588
+#: src/views/Settings.js:1746
 msgid "Password"
 msgstr "Κωδικός πρόσβασης"
 
-#: src/views/Settings.js:1575
-#: src/views/Settings.js:1735
+#: src/views/Settings.js:1594
+#: src/views/Settings.js:1754
 msgid "Password for authorization."
 msgstr "Κωδικός πρόσβασης για εξουσιοδότηση."
 
-#: src/views/Edit/Sources/Network.js:810
+#: src/views/Edit/Sources/Network.js:811
 #: src/views/Edit/Wizard/Sources/Network.js:103
 msgid "Password for the device."
 msgstr "Κωδικός πρόσβασης για τη συσκευή."
 
-#: src/views/Settings.js:1671
+#: src/views/Settings.js:1690
 msgid "Persist viewer statistics"
 msgstr "Στατιστικά στοιχεία θεατών που παραμένουν"
 
-#: src/views/Edit/Sources/VirtualAudio.js:112
+#: src/views/Edit/Sources/VirtualAudio.js:113
 msgid "pink"
 msgstr "ροζ"
 
@@ -1909,8 +1921,8 @@ msgid "Platforms"
 msgstr "Πλατφόρμες"
 
 #: src/views/Publication/Player.js:384
-#: src/views/Settings.js:1237
-#: src/views/Settings.js:1584
+#: src/views/Settings.js:1247
+#: src/views/Settings.js:1603
 msgid "Playback"
 msgstr "Αναπαραγωγή"
 
@@ -1970,7 +1982,7 @@ msgstr "Ελέγξτε το αρχείο καταγραφής <0>διεργασ�
 msgid "Please contact the operator of the service and check what happens."
 msgstr "Επικοινωνήστε με τον φορέα εκμετάλλευσης της υπηρεσίας και ελέγξτε τι συμβαίνει."
 
-#: src/views/Settings.js:1474
+#: src/views/Settings.js:1493
 msgid "Please enter your email address to signify agreement with the Let's Encrypt CA's terms of service and to be notified in case of issues."
 msgstr "Παρακαλούμε εισάγετε τη διεύθυνση ηλεκτρονικού ταχυδρομείου σας για να υπογράψετε τη συμφωνία σας με τους όρους χρήσης της Let's Encrypt CA και για να ειδοποιηθείτε σε περίπτωση προβλημάτων."
 
@@ -1983,8 +1995,8 @@ msgstr "Παρακαλούμε εισάγετε τη διεύθυνση ηλεκ
 msgid "Please get in touch with the operator of the service and check what happens."
 msgstr "Παρακαλούμε επικοινωνήστε με τον φορέα εκμετάλλευσης της υπηρεσίας και ελέγξτε τι συμβαίνει."
 
-#: src/views/Edit/Sources/AudioLoop.js:84
-#: src/views/Edit/Sources/VideoLoop.js:92
+#: src/views/Edit/Sources/AudioLoop.js:85
+#: src/views/Edit/Sources/VideoLoop.js:93
 #: src/views/Playersite.js:220
 #: src/views/Publication/Player.js:195
 msgid "Please select a file to upload."
@@ -2002,7 +2014,7 @@ msgstr "Παρακαλώ περιμένετε. Δεδομένα ροής ανι�
 msgid "Please wait. Setting up the stream ..."
 msgstr "Παρακαλώ περιμένετε. Ρύθμιση της ροής ..."
 
-#: src/views/Settings.js:2038
+#: src/views/Settings.js:2057
 msgid "Port"
 msgstr "Λιμάνι"
 
@@ -2032,19 +2044,19 @@ msgstr "Πρωτογενής ροή"
 msgid "Primary stream key"
 msgstr "Πρωτεύον κλειδί ροής"
 
-#: src/views/Edit/Sources/ALSA.js:136
-#: src/views/Edit/Sources/AudioLoop.js:155
-#: src/views/Edit/Sources/AVFoundation.js:201
-#: src/views/Edit/Sources/Framebuffer.js:110
-#: src/views/Edit/Sources/Network.js:822
-#: src/views/Edit/Sources/Network.js:904
-#: src/views/Edit/Sources/Network.js:985
-#: src/views/Edit/Sources/Network.js:1079
-#: src/views/Edit/Sources/Raspicam.js:125
-#: src/views/Edit/Sources/V4L.js:134
-#: src/views/Edit/Sources/VideoLoop.js:163
-#: src/views/Edit/Sources/VirtualAudio.js:169
-#: src/views/Edit/Sources/VirtualVideo.js:188
+#: src/views/Edit/Sources/ALSA.js:137
+#: src/views/Edit/Sources/AudioLoop.js:156
+#: src/views/Edit/Sources/AVFoundation.js:202
+#: src/views/Edit/Sources/Framebuffer.js:111
+#: src/views/Edit/Sources/Network.js:823
+#: src/views/Edit/Sources/Network.js:905
+#: src/views/Edit/Sources/Network.js:986
+#: src/views/Edit/Sources/Network.js:1080
+#: src/views/Edit/Sources/Raspicam.js:126
+#: src/views/Edit/Sources/V4L.js:135
+#: src/views/Edit/Sources/VideoLoop.js:164
+#: src/views/Edit/Sources/VirtualAudio.js:170
+#: src/views/Edit/Sources/VirtualVideo.js:189
 msgid "Probe"
 msgstr "Ανιχνευτής"
 
@@ -2088,7 +2100,7 @@ msgstr "Επεξεργασία & έλεγχος"
 msgid "Profile"
 msgstr "Προφίλ"
 
-#: src/views/Edit/Sources/Network.js:856
+#: src/views/Edit/Sources/Network.js:857
 #: src/views/Publication/Services/Akamai.js:144
 #: src/views/Publication/Services/Akamai.js:182
 #: src/views/Publication/Services/Azure.js:89
@@ -2119,8 +2131,8 @@ msgid "Protocols"
 msgstr "Πρωτόκολλα"
 
 #: src/views/Settings.js:1401
-msgid "Public domain/s"
-msgstr "Δημόσιος τομέας/ες"
+#~ msgid "Public domain/s"
+#~ msgstr "Δημόσιος τομέας/ες"
 
 #: src/views/Publication/Edit.js:117
 #: src/views/Publication/Edit.js:127
@@ -2135,11 +2147,11 @@ msgstr "Αποθήκευση ρυθμίσεων ιστότοπου δημοσί�
 msgid "Publications"
 msgstr "Δημοσιεύσεις"
 
-#: src/views/Edit/Sources/Network.js:1154
+#: src/views/Edit/Sources/Network.js:1155
 msgid "Pull Mode"
 msgstr "Λειτουργία έλξης"
 
-#: src/views/Edit/Sources/Network.js:1153
+#: src/views/Edit/Sources/Network.js:1154
 msgid "Pull or recieve the data:"
 msgstr "Τραβήξτε ή λάβετε τα δεδομένα:"
 
@@ -2154,7 +2166,7 @@ msgstr "QP"
 msgid "Quality"
 msgstr "Ποιότητα"
 
-#: src/views/Edit/Sources/Raspicam.js:144
+#: src/views/Edit/Sources/Raspicam.js:145
 #: src/views/Edit/Wizard/Sources/Raspicam.js:117
 msgid "Raspberry Pi camera"
 msgstr "Κάμερα Raspberry Pi"
@@ -2166,7 +2178,7 @@ msgstr "Κάμερα Raspberry Pi"
 msgid "Rate control"
 msgstr "Έλεγχος ποσοστού"
 
-#: src/views/Edit/Sources/VirtualVideo.js:161
+#: src/views/Edit/Sources/VirtualVideo.js:162
 msgid "Ratio"
 msgstr "Αναλογία"
 
@@ -2174,11 +2186,11 @@ msgstr "Αναλογία"
 msgid "rav1e Parameters"
 msgstr "rav1e Παράμετροι"
 
-#: src/views/Edit/Sources/Network.js:556
+#: src/views/Edit/Sources/Network.js:557
 msgid "Read input at native speed"
 msgstr "Διαβάστε την είσοδο σε εγγενή ταχύτητα"
 
-#: src/views/Edit/Sources/Network.js:1155
+#: src/views/Edit/Sources/Network.js:1156
 msgid "Receive Mode"
 msgstr "Λειτουργία λήψης"
 
@@ -2198,7 +2210,7 @@ msgstr "Καθυστέρηση επανασύνδεσης (δευτερόλεπ�
 msgid "Reconnecting in {0}s"
 msgstr "Επανασύνδεση σε {0}s"
 
-#: src/views/Settings.js:2246
+#: src/views/Settings.js:2265
 msgid "Reconnecting to Restreamer Core failed for the last {RETRIES} seconds."
 msgstr "Η επανασύνδεση με τον πυρήνα Restreamer απέτυχε για τα τελευταία {RETRIES} δευτερόλεπτα."
 
@@ -2206,12 +2218,12 @@ msgstr "Η επανασύνδεση με τον πυρήνα Restreamer απέτ
 msgid "Reconnecting to Restreamer Core failed."
 msgstr "Η επανασύνδεση με το Restreamer Core απέτυχε."
 
-#: src/views/Edit/Sources/ALSA.js:122
-#: src/views/Edit/Sources/AVFoundation.js:181
-#: src/views/Edit/Sources/Network.js:965
-#: src/views/Edit/Sources/Network.js:1059
-#: src/views/Edit/Sources/Raspicam.js:111
-#: src/views/Edit/Sources/V4L.js:120
+#: src/views/Edit/Sources/ALSA.js:123
+#: src/views/Edit/Sources/AVFoundation.js:182
+#: src/views/Edit/Sources/Network.js:966
+#: src/views/Edit/Sources/Network.js:1060
+#: src/views/Edit/Sources/Raspicam.js:112
+#: src/views/Edit/Sources/V4L.js:121
 #: src/views/Edit/Wizard/Sources/AVFoundation.js:135
 #: src/views/Edit/Wizard/Sources/InternalRTMP.js:115
 #: src/views/Edit/Wizard/Sources/InternalSRT.js:115
@@ -2233,7 +2245,7 @@ msgid "Register user"
 msgstr "Εγγραφή χρήστη"
 
 #: src/views/Password.js:178
-#: src/views/Settings.js:2266
+#: src/views/Settings.js:2285
 msgid "Reload"
 msgstr "Επαναφόρτωση"
 
@@ -2245,11 +2257,11 @@ msgstr ""
 #~ msgid "Remove Stream"
 #~ msgstr ""
 
-#: src/views/Settings.js:1754
+#: src/views/Settings.js:1773
 msgid "Remove the oldest entries if the /memfs is full"
 msgstr "Αφαίρεση των παλαιότερων καταχωρήσεων αν το /memfs είναι γεμάτο"
 
-#: src/views/Settings.js:1942
+#: src/views/Settings.js:1961
 msgid "Requires activation"
 msgstr "Απαιτεί ενεργοποίηση"
 
@@ -2261,28 +2273,28 @@ msgstr "Επαναφορά λογότυπου"
 msgid "Reset poster"
 msgstr "Επαναφορά αφίσας"
 
-#: src/views/Settings.js:1300
-#: src/views/Settings.js:2283
-#: src/views/Settings.js:2296
-#: src/views/Settings.js:2305
+#: src/views/Settings.js:1310
+#: src/views/Settings.js:2302
+#: src/views/Settings.js:2315
+#: src/views/Settings.js:2324
 msgid "Restart"
 msgstr "Επανεκκίνηση"
 
-#: src/views/Settings.js:2274
+#: src/views/Settings.js:2293
 msgid "Restart required"
 msgstr "Απαιτείται επανεκκίνηση"
 
 #: src/views/Password.js:155
-#: src/views/Settings.js:2234
+#: src/views/Settings.js:2253
 msgid "Restarting"
 msgstr "Επανεκκίνηση του"
 
 #: src/views/Password.js:160
-#: src/views/Settings.js:2239
+#: src/views/Settings.js:2258
 msgid "Restarting Restreamer Core ..."
 msgstr "Επανεκκίνηση του Restreamer Core ..."
 
-#: src/views/Settings.js:1108
+#: src/views/Settings.js:1118
 msgid "Restarting the application failed."
 msgstr "Η επανεκκίνηση της εφαρμογής απέτυχε."
 
@@ -2290,7 +2302,7 @@ msgstr "Η επανεκκίνηση της εφαρμογής απέτυχε."
 msgid "Restreamer instructions"
 msgstr "Οδηγίες Restreamer"
 
-#: src/views/Settings.js:1328
+#: src/views/Settings.js:1338
 msgid "Restreamer Service"
 msgstr "Υπηρεσία Restreamer"
 
@@ -2300,11 +2312,11 @@ msgstr "Ανάκτηση δεδομένων ροής ..."
 
 #: src/views/Edit/Wizard/Error.js:26
 #: src/views/Invalid.js:43
-#: src/views/Settings.js:1209
+#: src/views/Settings.js:1219
 msgid "Retry"
 msgstr "Επανάληψη"
 
-#: src/views/Edit/Sources/VirtualVideo.js:118
+#: src/views/Edit/Sources/VirtualVideo.js:119
 msgid "RGB test pattern"
 msgstr "Μοτίβο δοκιμής RGB"
 
@@ -2313,12 +2325,12 @@ msgid "Rotate"
 msgstr "Περιστροφή"
 
 #: src/views/Main/index.js:415
-#: src/views/Settings.js:1239
-#: src/views/Settings.js:1920
+#: src/views/Settings.js:1249
+#: src/views/Settings.js:1939
 msgid "RTMP"
 msgstr "RTMP"
 
-#: src/views/Settings.js:1997
+#: src/views/Settings.js:2016
 msgid "RTMP app for publishing."
 msgstr "Εφαρμογή RTMP για δημοσίευση."
 
@@ -2326,45 +2338,45 @@ msgstr "Εφαρμογή RTMP για δημοσίευση."
 msgid "RTMP output"
 msgstr "Έξοδος RTMP"
 
-#: src/views/Settings.js:1962
+#: src/views/Settings.js:1981
 msgid "RTMP Port"
 msgstr "Θύρα RTMP"
 
 #: src/views/Edit/Wizard/Sources/InternalRTMP.js:154
-#: src/views/Settings.js:1925
+#: src/views/Settings.js:1944
 msgid "RTMP server"
 msgstr "Διακομιστής RTMP"
 
-#: src/views/Edit/Sources/Network.js:924
+#: src/views/Edit/Sources/Network.js:925
 #: src/views/Edit/Wizard/Sources/InternalRTMP.js:74
 msgid "RTMP server is not enabled"
 msgstr "Ο διακομιστής RTMP δεν είναι ενεργοποιημένος"
 
-#: src/views/Settings.js:1970
+#: src/views/Settings.js:1989
 msgid "RTMP server listen address."
 msgstr "Διεύθυνση ακρόασης διακομιστή RTMP."
 
-#: src/views/Settings.js:2010
+#: src/views/Settings.js:2029
 msgid "RTMP token for publishing and playing. The token is the value of the URL query parameter 'token.'"
 msgstr "Token RTMP για δημοσίευση και αναπαραγωγή. Το token είναι η τιμή της παραμέτρου ερωτήματος URL 'token'."
 
-#: src/views/Settings.js:1976
+#: src/views/Settings.js:1995
 msgid "RTMPS Port"
 msgstr "Λιμάνι RTMPS"
 
-#: src/views/Settings.js:1933
+#: src/views/Settings.js:1952
 msgid "RTMPS server"
 msgstr "Διακομιστής RTMPS"
 
-#: src/views/Settings.js:1984
+#: src/views/Settings.js:2003
 msgid "RTMPS server listen address."
 msgstr "Διεύθυνση ακρόασης διακομιστή RTMPS."
 
-#: src/views/Edit/Sources/Network.js:527
+#: src/views/Edit/Sources/Network.js:528
 msgid "RTSP"
 msgstr "RTSP"
 
-#: src/views/Edit/Sources/VirtualVideo.js:155
+#: src/views/Edit/Sources/VirtualVideo.js:156
 msgid "Rule"
 msgstr "Κανόνας"
 
@@ -2380,12 +2392,12 @@ msgstr "Δειγματοληψία"
 #: src/views/Publication/Add.js:567
 #: src/views/Publication/Edit.js:601
 #: src/views/Publication/Player.js:542
-#: src/views/Settings.js:2224
+#: src/views/Settings.js:2243
 msgid "Save"
 msgstr "Αποθήκευση"
 
 #: src/misc/filters/video/Scale.js:43
-#: src/views/Edit/Sources/VirtualVideo.js:148
+#: src/views/Edit/Sources/VirtualVideo.js:149
 msgid "Scale"
 msgstr "Κλίμακα"
 
@@ -2395,7 +2407,7 @@ msgstr "Κλίμακα"
 msgid "Scale size"
 msgstr "Μέγεθος κλίμακας"
 
-#: src/views/Settings.js:1855
+#: src/views/Settings.js:1874
 msgid "Seconds to keep files in cache."
 msgstr "Δευτερόλεπτα για τη διατήρηση των αρχείων στη μνήμη cache."
 
@@ -2411,7 +2423,7 @@ msgstr "Δευτερόλεπτα έως ότου τερματιστεί μια �
 msgid "Seconds until the snapshot/thumbnail of the video source is updated."
 msgstr "Δευτερόλεπτα μέχρι να ενημερωθεί το στιγμιότυπο/μικρογραφία της πηγής βίντεο."
 
-#: src/views/Settings.js:1589
+#: src/views/Settings.js:1608
 msgid "Security"
 msgstr "Ασφάλεια"
 
@@ -2436,18 +2448,18 @@ msgstr "Το τμήμα θα αποκοπεί στο επόμενο καρέ π�
 msgid "Segmentation"
 msgstr "Τμηματοποίηση"
 
-#: src/views/Edit/Sources/ALSA.js:108
-#: src/views/Edit/Sources/AVFoundation.js:172
-#: src/views/Edit/Sources/Framebuffer.js:99
-#: src/views/Edit/Sources/Raspicam.js:105
-#: src/views/Edit/Sources/V4L.js:106
+#: src/views/Edit/Sources/ALSA.js:109
+#: src/views/Edit/Sources/AVFoundation.js:173
+#: src/views/Edit/Sources/Framebuffer.js:100
+#: src/views/Edit/Sources/Raspicam.js:106
+#: src/views/Edit/Sources/V4L.js:107
 #: src/views/Edit/Wizard/Sources/AVFoundation.js:120
 #: src/views/Edit/Wizard/Sources/Raspicam.js:95
 #: src/views/Edit/Wizard/Sources/V4L.js:114
 msgid "Select a device:"
 msgstr "Επιλέξτε μια συσκευή:"
 
-#: src/views/Edit/Sources/VirtualAudio.js:84
+#: src/views/Edit/Sources/VirtualAudio.js:85
 msgid "Select audio source:"
 msgstr "Επιλέξτε πηγή ήχου:"
 
@@ -2456,11 +2468,11 @@ msgstr "Επιλέξτε πηγή ήχου:"
 msgid "Select RTMP or SRT (if enabled) for less latency."
 msgstr "Επιλέξτε RTMP ή SRT (αν είναι ενεργοποιημένο) για μικρότερη καθυστέρηση."
 
-#: src/views/Edit/Sources/VirtualVideo.js:114
+#: src/views/Edit/Sources/VirtualVideo.js:115
 msgid "Select source ..."
 msgstr "Επιλέξτε πηγή ..."
 
-#: src/views/Edit/Sources/VirtualVideo.js:108
+#: src/views/Edit/Sources/VirtualVideo.js:109
 msgid "Select video source:"
 msgstr "Επιλέξτε πηγή βίντεο:"
 
@@ -2488,18 +2500,18 @@ msgstr "Επιλεγμένο κανάλι"
 msgid "Selection"
 msgstr "Επιλογή"
 
-#: src/views/Settings.js:1284
+#: src/views/Settings.js:1294
 msgid "Send anonymous metrics (helps us for future development)"
 msgstr "Στείλτε ανώνυμες μετρήσεις (μας βοηθά για μελλοντική ανάπτυξη)"
 
-#: src/views/Edit/Sources/Network.js:954
-#: src/views/Edit/Sources/Network.js:1048
+#: src/views/Edit/Sources/Network.js:955
+#: src/views/Edit/Sources/Network.js:1049
 #: src/views/Edit/Wizard/Sources/InternalRTMP.js:102
 #: src/views/Edit/Wizard/Sources/InternalSRT.js:102
 msgid "Send stream to address ..."
 msgstr "Στείλτε ροή στη διεύθυνση ..."
 
-#: src/views/Edit/Sources/Network.js:893
+#: src/views/Edit/Sources/Network.js:894
 #: src/views/Edit/Wizard/Sources/InternalHLS.js:48
 msgid "Send stream to this address:"
 msgstr "Στείλτε ρεύμα σε αυτή τη διεύθυνση:"
@@ -2521,8 +2533,8 @@ msgstr "URL διακομιστή"
 
 #: src/Header.js:257
 #: src/views/Login.js:246
-#: src/views/Settings.js:1233
-#: src/views/Settings.js:1314
+#: src/views/Settings.js:1243
+#: src/views/Settings.js:1324
 msgid "Service"
 msgstr "Υπηρεσία"
 
@@ -2531,7 +2543,7 @@ msgstr "Υπηρεσία"
 msgid "Service name"
 msgstr "Όνομα υπηρεσίας"
 
-#: src/views/Settings.js:1365
+#: src/views/Settings.js:1375
 msgid "Service token for monitoring."
 msgstr "Κουπόνι υπηρεσίας για παρακολούθηση."
 
@@ -2543,35 +2555,35 @@ msgstr "Συνεδρίες"
 msgid "Set the rav1e configuration using a :-separated list of key=value parameters."
 msgstr "Ορίστε τη ρύθμιση παραμέτρων rav1e χρησιμοποιώντας μια λίστα παραμέτρων key=value με διαχωρισμό :-."
 
-#: src/views/Settings.js:1516
+#: src/views/Settings.js:1535
 msgid "Sets a bandwidth limit in Mbit per second for outgoing HLS data transfer. All services, such as RTMP and outgoing processes, are included in the calculation. If the bandwidth is exceeded, HLS viewers receive the HTTP status code 509 (Bandwidth Limit Exceeded). 0 is unlimited."
 msgstr "Ορίζει ένα όριο εύρους ζώνης σε Mbit ανά δευτερόλεπτο για τη μεταφορά εξερχόμενων δεδομένων HLS. Όλες οι υπηρεσίες, όπως το RTMP και οι εξερχόμενες διεργασίες, περιλαμβάνονται στον υπολογισμό. Εάν το εύρος ζώνης ξεπεραστεί, οι θεατές HLS λαμβάνουν τον κωδικό κατάστασης HTTP 509 (υπέρβαση ορίου εύρους ζώνης). Το 0 είναι απεριόριστο."
 
-#: src/views/Settings.js:1499
+#: src/views/Settings.js:1518
 msgid "Sets a viewer limit for HLS sessions. If the limit is exceeded, HLS viewers receive the HTTP status code 509 (Bandwidth Limit Exceeded). 0 is unlimited."
 msgstr "Ορίζει ένα όριο θεατών για συνεδρίες HLS. Εάν το όριο ξεπεραστεί, οι θεατές HLS λαμβάνουν τον κωδικό κατάστασης HTTP 509 (υπέρβαση ορίου εύρους ζώνης). Το 0 είναι απεριόριστο."
 
-#: src/views/Settings.js:1319
+#: src/views/Settings.js:1329
 msgid "Setting for connection to the service."
 msgstr "Ρύθμιση για τη σύνδεση με την υπηρεσία."
 
-#: src/views/Settings.js:1219
+#: src/views/Settings.js:1229
 msgid "Settings"
 msgstr "Ρυθμίσεις"
 
-#: src/views/Settings.js:1221
+#: src/views/Settings.js:1231
 msgid "Settings (expert mode)"
 msgstr "Ρυθμίσεις (λειτουργία εμπειρογνώμονα)"
 
-#: src/views/Settings.js:1770
+#: src/views/Settings.js:1789
 msgid "Settings for /data path. The access is protected by"
 msgstr "Ρυθμίσεις για τη διαδρομή /data. Η πρόσβαση προστατεύεται από"
 
-#: src/views/Settings.js:1696
+#: src/views/Settings.js:1715
 msgid "Settings for /memfs path."
 msgstr "Ρυθμίσεις για τη διαδρομή /memfs."
 
-#: src/views/Settings.js:1051
+#: src/views/Settings.js:1061
 msgid "Settings saved. All changes will be applied after restarting the application."
 msgstr "Οι ρυθμίσεις αποθηκεύονται. Όλες οι αλλαγές θα εφαρμοστούν μετά την επανεκκίνηση της εφαρμογής."
 
@@ -2587,7 +2599,7 @@ msgstr "Εμφανίζει μια αναφορά στο έργο."
 msgid "Sign up (free)"
 msgstr "Εγγραφείτε (δωρεάν)"
 
-#: src/views/Edit/Sources/VirtualAudio.js:89
+#: src/views/Edit/Sources/VirtualAudio.js:90
 msgid "Silence"
 msgstr "Σιωπή"
 
@@ -2595,7 +2607,7 @@ msgstr "Σιωπή"
 msgid "Silence Audio"
 msgstr "Σιωπή ήχου"
 
-#: src/views/Edit/Sources/VirtualAudio.js:91
+#: src/views/Edit/Sources/VirtualAudio.js:92
 msgid "Sine"
 msgstr "Sine"
 
@@ -2616,7 +2628,7 @@ msgstr "Στιγμιότυπο"
 msgid "Social-login (OAuth2, 2FA)"
 msgstr "Κοινωνική σύνδεση (OAuth2, 2FA)"
 
-#: src/views/Edit/Sources/Network.js:540
+#: src/views/Edit/Sources/Network.js:541
 msgid "Socket timeout (microseconds)"
 msgstr "Χρονικό όριο υποδοχής (μικροδευτερόλεπτα)"
 
@@ -2625,8 +2637,8 @@ msgid "Software"
 msgstr "Λογισμικό"
 
 #: src/misc/controls/Source.js:74
-#: src/views/Edit/Sources/VirtualAudio.js:88
-#: src/views/Edit/Sources/VirtualVideo.js:112
+#: src/views/Edit/Sources/VirtualAudio.js:89
+#: src/views/Edit/Sources/VirtualVideo.js:113
 #: src/views/Publication/Add.js:475
 #: src/views/Publication/Edit.js:515
 msgid "Source"
@@ -2648,8 +2660,8 @@ msgid "Speed Preset"
 msgstr "Προεπιλογή ταχύτητας"
 
 #: src/views/Main/index.js:425
-#: src/views/Settings.js:1240
-#: src/views/Settings.js:2019
+#: src/views/Settings.js:1250
+#: src/views/Settings.js:2038
 msgid "SRT"
 msgstr "SRT"
 
@@ -2658,20 +2670,20 @@ msgid "SRT output"
 msgstr "Έξοδος SRT"
 
 #: src/views/Edit/Wizard/Sources/InternalSRT.js:152
-#: src/views/Settings.js:2024
+#: src/views/Settings.js:2043
 msgid "SRT server"
 msgstr "Διακομιστής SRT"
 
-#: src/views/Edit/Sources/Network.js:1018
+#: src/views/Edit/Sources/Network.js:1019
 #: src/views/Edit/Wizard/Sources/InternalSRT.js:74
 msgid "SRT server is not enabled"
 msgstr "Ο διακομιστής SRT δεν είναι ενεργοποιημένος"
 
-#: src/views/Settings.js:2046
+#: src/views/Settings.js:2065
 msgid "SRT server listen address."
 msgstr "Διεύθυνση ακρόασης διακομιστή SRT."
 
-#: src/views/Settings.js:2059
+#: src/views/Settings.js:2078
 msgid "SRT token for publishing and playing. The token is the value of the streamid parameter 'token.'"
 msgstr "SRT token για δημοσίευση και αναπαραγωγή. Το token είναι η τιμή της παραμέτρου streamid 'token'."
 
@@ -2679,21 +2691,21 @@ msgstr "SRT token για δημοσίευση και αναπαραγωγή. Τ�
 msgid "Stale timeout (seconds)"
 msgstr "Καθυστερημένο χρονικό όριο (δευτερόλεπτα)"
 
-#: src/views/Edit/Sources/Network.js:717
+#: src/views/Edit/Sources/Network.js:718
 msgid "start_at_zero"
 msgstr "start_at_zero"
 
-#: src/views/Settings.js:1621
+#: src/views/Settings.js:1640
 msgid "Statistics"
 msgstr "Στατιστικά στοιχεία"
 
 #: src/misc/controls/HLS.js:65
-#: src/views/Settings.js:1238
-#: src/views/Settings.js:1688
+#: src/views/Settings.js:1248
+#: src/views/Settings.js:1707
 msgid "Storage"
 msgstr "Αποθήκευση"
 
-#: src/views/Settings.js:1679
+#: src/views/Settings.js:1698
 msgid "Stores the viewer statistics to the disk."
 msgstr "Αποθηκεύει τα στατιστικά στοιχεία προβολής στο δίσκο."
 
@@ -2761,14 +2773,14 @@ msgstr "URL ροής"
 msgid "Support datarhei Restreamer"
 msgstr "Υποστήριξη datarhei Restreamer"
 
-#: src/views/Edit/Sources/Network.js:771
+#: src/views/Edit/Sources/Network.js:772
 #: src/views/Edit/Wizard/Sources/Network.js:72
 msgid "Supports HTTP (HLS, DASH), RTP, RTSP, RTMP, SRT and more."
 msgstr "Υποστηρίζει HTTP (HLS, DASH), RTP, RTSP, RTMP, SRT και άλλα."
 
 #: src/Footer.js:184
 #: src/Header.js:275
-#: src/views/Settings.js:2095
+#: src/views/Settings.js:2114
 msgid "System"
 msgstr "Σύστημα"
 
@@ -2789,11 +2801,11 @@ msgstr "Πρότυπο που θα χρησιμοποιηθεί για τη δη
 msgid "Terms"
 msgstr "Όροι"
 
-#: src/views/Edit/Sources/VirtualVideo.js:116
+#: src/views/Edit/Sources/VirtualVideo.js:117
 msgid "Test pattern"
 msgstr "Μοτίβο δοκιμής"
 
-#: src/views/Edit/Sources/VirtualVideo.js:117
+#: src/views/Edit/Sources/VirtualVideo.js:118
 msgid "Test pattern (extended)"
 msgstr "Μοτίβο δοκιμής (εκτεταμένο)"
 
@@ -2801,15 +2813,15 @@ msgstr "Μοτίβο δοκιμής (εκτεταμένο)"
 msgid "Text colors"
 msgstr "Χρώματα κειμένου"
 
-#: src/views/Edit/Sources/VirtualAudio.js:131
+#: src/views/Edit/Sources/VirtualAudio.js:132
 msgid "The amplitude (0.0 - 1.0) of the generated audio stream"
 msgstr "Το πλάτος (0.0 - 1.0) της παραγόμενης ροής ήχου"
 
-#: src/views/Settings.js:1304
+#: src/views/Settings.js:1314
 msgid "The application is using an older version of the settings."
 msgstr "Η εφαρμογή χρησιμοποιεί παλαιότερη έκδοση των ρυθμίσεων."
 
-#: src/views/Edit/Sources/Network.js:844
+#: src/views/Edit/Sources/Network.js:845
 msgid "The available FFmpeg binary doesn't support any of the required protocols."
 msgstr "Το διαθέσιμο δυαδικό αρχείο FFmpeg δεν υποστηρίζει κανένα από τα απαιτούμενα πρωτόκολλα."
 
@@ -2817,7 +2829,7 @@ msgstr "Το διαθέσιμο δυαδικό αρχείο FFmpeg δεν υπο
 msgid "The bitrate of the audio stream."
 msgstr "Το bitrate της ροής ήχου."
 
-#: src/views/Edit/Sources/VirtualAudio.js:150
+#: src/views/Edit/Sources/VirtualAudio.js:151
 msgid "The carrier frequency"
 msgstr "Η φέρουσα συχνότητα"
 
@@ -2852,7 +2864,7 @@ msgstr "Η διάταξη της ροής ήχου."
 msgid "The maximum number of playlist segments. 0 will contain all the segments. 6 is recommended."
 msgstr "Ο μέγιστος αριθμός τμημάτων λίστας αναπαραγωγής. Το 0 θα περιέχει όλα τα τμήματα. Συνιστάται το 6."
 
-#: src/views/Edit/Sources/VirtualAudio.js:119
+#: src/views/Edit/Sources/VirtualAudio.js:120
 msgid "The noise color"
 msgstr "Το χρώμα του θορύβου"
 
@@ -2861,8 +2873,8 @@ msgid "The person who associated a work with this deed has dedicated the work to
 msgstr "Το πρόσωπο που συνέδεσε ένα έργο με αυτή την πράξη έχει αφιερώσει το έργο στο δημόσιο τομέα παραιτούμενος από όλα τα δικαιώματά του επί του έργου παγκοσμίως βάσει του νόμου περί πνευματικών δικαιωμάτων, συμπεριλαμβανομένων όλων των συγγενικών και συγγενικών δικαιωμάτων, στο βαθμό που επιτρέπεται από το νόμο. Μπορείτε να αντιγράψετε, να τροποποιήσετε, να διανείμετε και να εκτελέσετε το έργο, ακόμη και για εμπορικούς σκοπούς, και όλα αυτά χωρίς να ζητήσετε άδεια."
 
 #: src/views/Settings.js:1409
-msgid "The public reachable domain name of the host this Restreamer is running on. Separate multiple domain names by a comma."
-msgstr "Το δημόσιο προσβάσιμο όνομα τομέα του κεντρικού υπολογιστή στον οποίο εκτελείται αυτός ο Restreamer. Διαχωρίστε πολλαπλά ονόματα τομέα με κόμμα."
+#~ msgid "The public reachable domain name of the host this Restreamer is running on. Separate multiple domain names by a comma."
+#~ msgstr "Το δημόσιο προσβάσιμο όνομα τομέα του κεντρικού υπολογιστή στον οποίο εκτελείται αυτός ο Restreamer. Διαχωρίστε πολλαπλά ονόματα τομέα με κόμμα."
 
 #: src/views/Publication/Edit.js:317
 msgid "The publication service \"{0}\" could not be deleted"
@@ -2889,15 +2901,15 @@ msgstr "Η έξοδος RTMP απαιτεί τον διακομιστή RTMP."
 msgid "The sample rate of the audio stream."
 msgstr "Ο ρυθμός δειγματοληψίας της ροής ήχου."
 
-#: src/views/Edit/Sources/AudioLoop.js:95
-#: src/views/Edit/Sources/VideoLoop.js:103
+#: src/views/Edit/Sources/AudioLoop.js:96
+#: src/views/Edit/Sources/VideoLoop.js:104
 #: src/views/Playersite.js:231
 #: src/views/Publication/Player.js:206
 msgid "The selected file is too big (<0/>). Only <1/> are allowed."
 msgstr "Το επιλεγμένο αρχείο είναι πολύ μεγάλο (<0/>). Επιτρέπονται μόνο <1/>."
 
-#: src/views/Edit/Sources/AudioLoop.js:88
-#: src/views/Edit/Sources/VideoLoop.js:96
+#: src/views/Edit/Sources/AudioLoop.js:89
+#: src/views/Edit/Sources/VideoLoop.js:97
 #: src/views/Playersite.js:224
 #: src/views/Publication/Player.js:199
 msgid "The selected file type ({0}) is not allowed. Allowed file types are {1}"
@@ -2943,11 +2955,11 @@ msgstr "Η πηγή βίντεο δεν παρέχει καμία συμβατή
 msgid "The video source is compatible. Select the desired resolution:"
 msgstr "Η πηγή βίντεο είναι συμβατή. Επιλέξτε την επιθυμητή ανάλυση:"
 
-#: src/views/Settings.js:1276
+#: src/views/Settings.js:1286
 msgid "There are updates available. Here you get more information."
 msgstr "Υπάρχουν διαθέσιμες ενημερώσεις. Εδώ μπορείτε να πάρετε περισσότερες πληροφορίες."
 
-#: src/views/Settings.js:1004
+#: src/views/Settings.js:1014
 msgid "There was a problem storing the settings. Settings not saved."
 msgstr "Υπήρξε πρόβλημα με την αποθήκευση των ρυθμίσεων. Οι ρυθμίσεις δεν αποθηκεύτηκαν."
 
@@ -2955,8 +2967,8 @@ msgstr "Υπήρξε πρόβλημα με την αποθήκευση των ρ
 msgid "There was an error connecting to Restreamer Core at {0}."
 msgstr "Υπήρξε σφάλμα σύνδεσης με τον πυρήνα Restreamer στο {0}."
 
-#: src/views/Edit/Sources/AudioLoop.js:102
-#: src/views/Edit/Sources/VideoLoop.js:110
+#: src/views/Edit/Sources/AudioLoop.js:103
+#: src/views/Edit/Sources/VideoLoop.js:111
 #: src/views/Playersite.js:238
 #: src/views/Publication/Player.js:213
 msgid "There was an error during upload: {0}"
@@ -2966,7 +2978,7 @@ msgstr "Υπήρξε ένα σφάλμα κατά το ανέβασμα: {0}"
 msgid "There was an error setting up the stream."
 msgstr "Υπήρξε σφάλμα στη ρύθμιση της ροής."
 
-#: src/views/Settings.js:1002
+#: src/views/Settings.js:1012
 msgid "There were some errors in the settings. Settings not saved."
 msgstr "Υπήρχαν κάποια σφάλματα στις ρυθμίσεις. Οι ρυθμίσεις δεν αποθηκεύτηκαν."
 
@@ -3010,7 +3022,7 @@ msgstr "Αυτή η άδεια επιτρέπει στους επαναχρησ�
 msgid "This license allows reusers to distribute, remix, adapt, and build upon the material in any medium or format, so long as attribution is given to the creator. The license allows for commercial use. If you remix, adapt, or build upon the material, you must license the modified material under identical terms."
 msgstr "Αυτή η άδεια επιτρέπει στους επαναχρησιμοποιητές να διανέμουν, να αναμειγνύουν, να προσαρμόζουν και να αξιοποιούν το υλικό σε οποιοδήποτε μέσο ή μορφή, αρκεί να γίνεται αναφορά στον δημιουργό. Η άδεια επιτρέπει την εμπορική χρήση. Εάν αναμίξετε, προσαρμόσετε ή βασιστείτε στο υλικό, πρέπει να αδειοδοτήσετε το τροποποιημένο υλικό με τους ίδιους όρους."
 
-#: src/views/Edit/Sources/Network.js:781
+#: src/views/Edit/Sources/Network.js:782
 msgid "This protocol is unknown or not supported by the available FFmpeg binary."
 msgstr "Αυτό το πρωτόκολλο είναι άγνωστο ή δεν υποστηρίζεται από το διαθέσιμο δυαδικό αρχείο FFmpeg."
 
@@ -3046,7 +3058,7 @@ msgstr "Σειρές πλακιδίων"
 msgid "Tiles"
 msgstr "Πλακάκια"
 
-#: src/views/Settings.js:1666
+#: src/views/Settings.js:1685
 msgid "Time until an inactive viewer connection is treated as closed."
 msgstr "Χρόνος μέχρι μια ανενεργή σύνδεση προβολής να θεωρηθεί κλειστή."
 
@@ -3054,9 +3066,9 @@ msgstr "Χρόνος μέχρι μια ανενεργή σύνδεση προβ�
 msgid "To stabilize the system, increase the HLS segment length for the keyframe interval by 2-3 * (Processing and Control)."
 msgstr "Για να σταθεροποιήσετε το σύστημα, αυξήστε το μήκος του τμήματος HLS για το διάστημα του καρέ κλειδιού κατά 2-3 * (Επεξεργασία και έλεγχος)."
 
-#: src/views/Settings.js:1357
-#: src/views/Settings.js:2002
-#: src/views/Settings.js:2051
+#: src/views/Settings.js:1367
+#: src/views/Settings.js:2021
+#: src/views/Settings.js:2070
 msgid "Token"
 msgstr "Token"
 
@@ -3197,16 +3209,16 @@ msgstr "Συντονισμός"
 #~ msgid "Type"
 #~ msgstr ""
 
-#: src/views/Edit/Sources/Network.js:531
+#: src/views/Edit/Sources/Network.js:532
 #: src/views/Edit/Wizard/Sources/Network.js:77
 msgid "UDP transport"
 msgstr "Μεταφορά UDP"
 
-#: src/views/Settings.js:1204
+#: src/views/Settings.js:1214
 msgid "Unable to load the config."
 msgstr "Αδυναμία φόρτωσης της διαμόρφωσης."
 
-#: src/views/Settings.js:1339
+#: src/views/Settings.js:1349
 msgid "Unique ident on the service."
 msgstr "Μοναδικό αναγνωριστικό στην υπηρεσία."
 
@@ -3214,8 +3226,8 @@ msgstr "Μοναδικό αναγνωριστικό στην υπηρεσία."
 msgid "Unknown"
 msgstr "Άγνωστος"
 
-#: src/views/Edit/Sources/AudioLoop.js:105
-#: src/views/Edit/Sources/VideoLoop.js:113
+#: src/views/Edit/Sources/AudioLoop.js:106
+#: src/views/Edit/Sources/VideoLoop.js:114
 #: src/views/Playersite.js:241
 #: src/views/Publication/Player.js:216
 msgid "Unknown upload error"
@@ -3229,8 +3241,8 @@ msgstr "Μη επιλεγμένο"
 msgid "Update details (Changelog)"
 msgstr "Λεπτομέρειες ενημέρωσης (Changelog)"
 
-#: src/views/Edit/Sources/AudioLoop.js:146
-#: src/views/Edit/Sources/VideoLoop.js:154
+#: src/views/Edit/Sources/AudioLoop.js:147
+#: src/views/Edit/Sources/VideoLoop.js:155
 #: src/views/Playersite.js:514
 #: src/views/Playersite.js:534
 #: src/views/Playersite.js:672
@@ -3239,16 +3251,16 @@ msgstr "Λεπτομέρειες ενημέρωσης (Changelog)"
 msgid "Upload"
 msgstr "Ανέβασμα"
 
-#: src/views/Edit/Sources/AudioLoop.js:138
+#: src/views/Edit/Sources/AudioLoop.js:139
 msgid "Upload an audio file ({0}) in order to loop it."
 msgstr "Ανεβάστε ένα αρχείο ήχου ({0}) για να το κάνετε βρόχο."
 
-#: src/views/Edit/Sources/VideoLoop.js:146
+#: src/views/Edit/Sources/VideoLoop.js:147
 msgid "Upload an image or video file ({0}) in order to loop it."
 msgstr "Ανεβάστε ένα αρχείο εικόνας ή βίντεο ({0}) για να το κάνετε βρόχο."
 
-#: src/views/Edit/Sources/AudioLoop.js:149
-#: src/views/Edit/Sources/VideoLoop.js:157
+#: src/views/Edit/Sources/AudioLoop.js:150
+#: src/views/Edit/Sources/VideoLoop.js:158
 #: src/views/Playersite.js:537
 #: src/views/Playersite.js:675
 msgid "Uploading the file failed"
@@ -3284,7 +3296,7 @@ msgstr "Χρησιμοποιήστε τα πνευματικά σας δικαι
 msgid "Use your copyright and choose the right image licence. Whether free for all or highly restricted. Briefly discuss what others are allowed to do with your image."
 msgstr "Χρησιμοποιήστε τα πνευματικά σας δικαιώματα και επιλέξτε τη σωστή άδεια χρήσης εικόνας. Είτε ελεύθερη για όλους είτε με αυστηρούς περιορισμούς. Συζητήστε εν συντομία τι επιτρέπεται να κάνουν οι άλλοι με την εικόνα σας."
 
-#: src/views/Edit/Sources/Network.js:722
+#: src/views/Edit/Sources/Network.js:723
 msgid "use_wallclock_as_timestamps"
 msgstr "use_wallclock_as_timestamps"
 
@@ -3292,7 +3304,7 @@ msgstr "use_wallclock_as_timestamps"
 msgid "User registration"
 msgstr "Εγγραφή χρήστη"
 
-#: src/views/Edit/Sources/Network.js:793
+#: src/views/Edit/Sources/Network.js:794
 #: src/views/Edit/Wizard/Sources/Network.js:84
 #: src/views/Login.js:272
 #: src/views/Publication/Services/DaCast.js:131
@@ -3301,17 +3313,17 @@ msgstr "Εγγραφή χρήστη"
 #: src/views/Publication/Services/Red5.js:146
 #: src/views/Publication/Services/RTSP.js:153
 #: src/views/Publication/Services/WOWZA.js:168
-#: src/views/Settings.js:1556
-#: src/views/Settings.js:1714
+#: src/views/Settings.js:1575
+#: src/views/Settings.js:1733
 msgid "Username"
 msgstr "Όνομα χρήστη"
 
-#: src/views/Settings.js:1562
-#: src/views/Settings.js:1722
+#: src/views/Settings.js:1581
+#: src/views/Settings.js:1741
 msgid "Username for authorization."
 msgstr "Όνομα χρήστη για εξουσιοδότηση."
 
-#: src/views/Edit/Sources/Network.js:798
+#: src/views/Edit/Sources/Network.js:799
 #: src/views/Edit/Wizard/Sources/Network.js:90
 msgid "Username for the device."
 msgstr "Όνομα χρήστη για τη συσκευή."
@@ -3324,7 +3336,7 @@ msgstr "Το V4L2_M2M είναι πειραματικό."
 msgid "Variable frame rate (VFR)"
 msgstr "Μεταβλητός ρυθμός καρέ (VFR)"
 
-#: src/views/Edit/Sources/VirtualAudio.js:116
+#: src/views/Edit/Sources/VirtualAudio.js:117
 msgid "velvet"
 msgstr "βελούδο"
 
@@ -3336,9 +3348,9 @@ msgstr "Κάθετη αναστροφή"
 msgid "Video"
 msgstr "Βίντεο"
 
-#: src/views/Edit/Sources/AVFoundation.js:126
-#: src/views/Edit/Sources/Raspicam.js:98
-#: src/views/Edit/Sources/V4L.js:112
+#: src/views/Edit/Sources/AVFoundation.js:127
+#: src/views/Edit/Sources/Raspicam.js:99
+#: src/views/Edit/Sources/V4L.js:113
 #: src/views/Edit/Wizard/Sources/AVFoundation.js:82
 #: src/views/Edit/Wizard/Sources/Raspicam.js:86
 #: src/views/Edit/Wizard/Sources/V4L.js:105
@@ -3357,7 +3369,7 @@ msgstr "Ρυθμίσεις βίντεο"
 msgid "Video setup"
 msgstr "Ρύθμιση βίντεο"
 
-#: src/views/Edit/Sources/VideoAudio.js:45
+#: src/views/Edit/Sources/VideoAudio.js:46
 msgid "Video source"
 msgstr "Πηγή βίντεο"
 
@@ -3368,12 +3380,12 @@ msgstr "Πηγή βίντεο"
 msgid "Viewer"
 msgstr "Πρόγραμμα προβολής"
 
-#: src/views/Edit/Sources/VirtualAudio.js:115
+#: src/views/Edit/Sources/VirtualAudio.js:116
 msgid "violet"
 msgstr "βιολετί"
 
-#: src/views/Edit/Sources/VirtualAudio.js:187
-#: src/views/Edit/Sources/VirtualVideo.js:206
+#: src/views/Edit/Sources/VirtualAudio.js:188
+#: src/views/Edit/Sources/VirtualVideo.js:207
 msgid "Virtual source"
 msgstr "Εικονική πηγή"
 
@@ -3401,7 +3413,7 @@ msgstr "Ποια προεπιλογή ταχύτητας να χρησιμοπο
 msgid "Where to store the HLS playlist and segments. In-Memory is recommended."
 msgstr "Πού να αποθηκεύσετε τη λίστα αναπαραγωγής HLS και τα τμήματα. Συνιστάται η αποθήκευση στη μνήμη."
 
-#: src/views/Edit/Sources/VirtualAudio.js:111
+#: src/views/Edit/Sources/VirtualAudio.js:112
 msgid "white"
 msgstr "λευκό"
 
@@ -3409,7 +3421,7 @@ msgstr "λευκό"
 msgid "Width"
 msgstr "Πλάτος"
 
-#: src/views/Settings.js:1701
+#: src/views/Settings.js:1720
 msgid "Write protection"
 msgstr "Προστασία εγγραφής"
 
@@ -3425,7 +3437,7 @@ msgstr "Ναι"
 msgid "You can't abort the wizard because at least one input must be defined."
 msgstr "Δεν μπορείτε να διακόψετε τον οδηγό, επειδή πρέπει να οριστεί τουλάχιστον μία είσοδος."
 
-#: src/views/Settings.js:2288
+#: src/views/Settings.js:2307
 msgid "You have changed the configuration. In order for the changes to take effect, you have to restart the application. Do you want to restart now?"
 msgstr "Έχετε αλλάξει τη διαμόρφωση. Για να τεθούν σε ισχύ οι αλλαγές, πρέπει να επανεκκινήσετε την εφαρμογή. Θέλετε να κάνετε επανεκκίνηση τώρα;"
 
@@ -3446,6 +3458,6 @@ msgstr "Η ροή σας πρέπει να κωδικοποιηθεί, αλλά 
 msgid "Your stream needs to be encoded. Choose the desired encoder:"
 msgstr "Η ροή σας πρέπει να κωδικοποιηθεί. Επιλέξτε τον επιθυμητό κωδικοποιητή:"
 
-#: src/views/Edit/Sources/VirtualVideo.js:119
+#: src/views/Edit/Sources/VirtualVideo.js:120
 msgid "YUV test pattern"
 msgstr "Μοτίβο δοκιμής YUV"
