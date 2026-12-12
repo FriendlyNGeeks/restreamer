@@ -8,7 +8,17 @@ The startup `ffmigrate` helper is rebuilt from the deployed Core commit with
 its target-version ceiling extended to FFmpeg 7. Tests cover migration from
 versions 4, 5, and 6 and restarting processes already saved with version 7.
 This prevents a startup failure once channels have been saved. The Core
-server binary itself is unchanged.
+server is also rebuilt with compatibility fixes for FFmpeg 7's extra format
+column and severity-prefixed progress. Without those fixes publication
+services appear incompatible and live streams can be restarted as stale.
+
+The internal preview automatically catches up when it falls more than six
+seconds behind downloaded media. Pausing, seeking, public players, and VOD
+playback are respected. FPS warnings no longer treat faster-than-real-time
+catch-up as an error, and the speed is shown on hover.
+
+Source summaries and copied publisher URLs use the advertised host and
+explicit RTMP port; FFmpeg continues reading the server through loopback.
 
 The UI accepts FFmpeg 7.1.4 patch releases and keeps the source editors
 available for that version. It adds **H.264 (Rockchip RKMPP)** and

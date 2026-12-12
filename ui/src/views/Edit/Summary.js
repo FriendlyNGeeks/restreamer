@@ -9,6 +9,7 @@ import * as Coders from '../../misc/coders/Encoders';
 import * as Filters from '../../misc/filters';
 import BoxText from '../../misc/BoxText';
 import Sources from './Sources';
+import { sourceAddress } from './sourceAddress';
 
 export default function Summary(props) {
 	const { i18n } = useLingui();
@@ -28,6 +29,7 @@ export default function Summary(props) {
 
 	let name = i18n._(t`No source selected`);
 	let address = '';
+	let internalAddress = '';
 	let encodingSummary = i18n._(t`None`);
 	let filterSummary = [];
 
@@ -38,6 +40,11 @@ export default function Summary(props) {
 		if (s !== null) {
 			name = s.name;
 			address = decodeURIComponent(stream.url.replace(/^playout:/, ''));
+			const advertised = sourceAddress(source, address, props.config?.network);
+			if (advertised !== address) {
+				internalAddress = address;
+				address = advertised;
+			}
 
 			showEncoding = true;
 		}
@@ -87,6 +94,11 @@ export default function Summary(props) {
 				<Grid item xs={12}>
 					<Typography variant="subtitle2">{name}</Typography>
 					<Typography variant="body1">{address}</Typography>
+					{internalAddress && (
+						<Typography variant="caption">
+							<Trans>Internal ingest: {internalAddress}</Trans>
+						</Typography>
+					)}
 				</Grid>
 				{showEncoding === true && (
 					<React.Fragment>

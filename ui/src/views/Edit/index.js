@@ -455,6 +455,7 @@ export default function Edit(props) {
 							</Grid>
 							{$state.editing === false ? (
 								<ProfileSummary
+									config={$config.source}
 									sources={$data.sources}
 									profile={$data.profiles[0]}
 									onWizard={handleSourceEditDialog('wizard')}

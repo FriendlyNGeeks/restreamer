@@ -14,6 +14,7 @@ export default function Player(props) {
 			liveui: true,
 			responsive: true,
 			fluid: true,
+			html5: { vhs: { allowSeeksWithinUnsafeLiveWindow: type === 'videojs-internal' } },
 			plugins: {
 				reloadSourceOnError: {},
 			},

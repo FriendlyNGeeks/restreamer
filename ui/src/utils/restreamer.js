@@ -878,17 +878,15 @@ class Restreamer {
 		// This is used for FFmpeg to access the RTMP stream. If the RTMP server is bound to a
 		// specific address, we'll use this one, localhost otherwise.
 		const [rtmp_host, rtmp_port] = splitHostPort(val.config.rtmp.address);
+		config.source.network.rtmp.host = config.hostname + ':' + rtmp_port;
 		config.source.network.rtmp.local = rtmp_host.length !== 0 ? rtmp_host : 'localhost';
 		if (rtmp_port !== '1935') {
-			config.source.network.rtmp.host += ':' + rtmp_port;
 			config.source.network.rtmp.local += ':' + rtmp_port;
 		}
 
 		if (config.source.network.rtmp.secure === true) {
 			const [, rtmp_port] = splitHostPort(val.config.rtmp.address_tls);
-			if (rtmp_port !== '1935') {
-				config.source.network.rtmp.host = config.hostname + ':' + rtmp_port;
-			}
+			config.source.network.rtmp.host = config.hostname + ':' + rtmp_port;
 		}
 
 		// SRT
@@ -1611,7 +1609,7 @@ class Restreamer {
 			reference: channel.channelid,
 			input: [],
 			output: [],
-			options: ['-loglevel', 'level+info', '-err_detect', 'ignore_err', ...global],
+			options: ['-loglevel', 'info', '-err_detect', 'ignore_err', ...global],
 			autostart: control.process.autostart,
 			reconnect: control.process.reconnect,
 			reconnect_delay_seconds: parseInt(control.process.delay),
@@ -2667,7 +2665,7 @@ class Restreamer {
 				},
 			],
 			output: [],
-			options: ['-loglevel', 'level+info', '-err_detect', 'ignore_err', ...global],
+			options: ['-loglevel', 'info', '-err_detect', 'ignore_err', ...global],
 			autostart: control.process.autostart,
 			reconnect: control.process.reconnect,
 			reconnect_delay_seconds: parseInt(control.process.delay),

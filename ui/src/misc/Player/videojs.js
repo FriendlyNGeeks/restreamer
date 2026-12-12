@@ -1,4 +1,5 @@
 import React from 'react';
+import { followLivePreview } from './livePreview';
 
 import Grid from '@mui/material/Grid';
 
@@ -29,6 +30,8 @@ export default function VideoJS(props) {
 				player.addClass('vjs-public');
 			} else {
 				player.addClass('vjs-internal');
+				const cleanup = followLivePreview(player);
+				player.one('dispose', cleanup);
 			}
 			player.addClass('video-js');
 			player.addClass('vjs-16-9');

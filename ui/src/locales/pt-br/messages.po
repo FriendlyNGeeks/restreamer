@@ -43,8 +43,8 @@ msgid "7 (+ fragmented MP4 format)"
 msgstr "7 (+ formato MP4 fragmentado)"
 
 #: src/misc/ChannelList.js:412
-#: src/views/Edit/index.js:647
-#: src/views/Edit/index.js:666
+#: src/views/Edit/index.js:648
+#: src/views/Edit/index.js:667
 #: src/views/Edit/Profile.js:599
 #: src/views/Edit/Wizard/Abort.js:14
 #: src/views/Publication/Edit.js:631
@@ -369,7 +369,7 @@ msgstr "azul"
 msgid "Bottom field"
 msgstr "Campo inferior"
 
-#: src/views/Edit/index.js:582
+#: src/views/Edit/index.js:583
 #: src/views/Edit/Wizard/Metadata.js:24
 msgid "Briefly describe what the audience will see during the live stream."
 msgstr "Descrever brevemente o que o público verá durante a transmissão ao vivo."
@@ -477,7 +477,7 @@ msgstr "Pedaço"
 #: src/misc/Changelog.js:177
 #: src/misc/ModalContent.js:77
 #: src/misc/modals/Hint.js:181
-#: src/views/Edit/index.js:621
+#: src/views/Edit/index.js:622
 #: src/views/Playersite.js:823
 #: src/views/Publication/Add.js:404
 #: src/views/Publication/Add.js:558
@@ -716,6 +716,7 @@ msgstr "Padrão {0}"
 msgid "Default {0} ({1} seconds)"
 msgstr "Default {0} ({1} segundos)"
 
+#: src/network-messages.test.js:7
 #: src/views/Settings.js:1411
 msgid "Default hostname or IP address"
 msgstr ""
@@ -744,8 +745,8 @@ msgstr "Atraso"
 msgid "Delay (ms)"
 msgstr "Atraso (ms)"
 
-#: src/views/Edit/index.js:635
-#: src/views/Edit/index.js:671
+#: src/views/Edit/index.js:636
+#: src/views/Edit/index.js:672
 #: src/views/Playersite.js:506
 #: src/views/Publication/Edit.js:604
 #: src/views/Publication/Edit.js:636
@@ -783,7 +784,7 @@ msgstr "Dispositivo"
 msgid "Disconnect"
 msgstr "Desconectar"
 
-#: src/views/Edit/index.js:652
+#: src/views/Edit/index.js:653
 msgid "Disconnect & Continue"
 msgstr "Desconectar e continuar"
 
@@ -811,7 +812,7 @@ msgstr "Armazenamento em disco"
 msgid "Do you really want to restart the application now?"
 msgstr "Você realmente quer reiniciar a aplicação agora?"
 
-#: src/views/Edit/index.js:663
+#: src/views/Edit/index.js:664
 msgid "Do you want to delete \"{0}\"?"
 msgstr "Você quer excluir \"{0}\"?"
 
@@ -819,7 +820,7 @@ msgstr "Você quer excluir \"{0}\"?"
 msgid "Do you want to delete {title}?"
 msgstr "Você quer apagar {título}?"
 
-#: src/views/Edit/index.js:644
+#: src/views/Edit/index.js:645
 msgid "Do you want to disconnect \"{0}\"?"
 msgstr "Você quer desconectar \"{0}\"?"
 
@@ -938,7 +939,7 @@ msgstr "Aconselha-se vivamente que se habilite a auth básica. Caso contrário, 
 msgid "Encoder"
 msgstr "Codificador"
 
-#: src/views/Edit/Summary.js:95
+#: src/views/Edit/Summary.js:107
 #: src/views/Publication/Add.js:492
 #: src/views/Publication/Edit.js:528
 msgid "Encoding"
@@ -1089,7 +1090,7 @@ msgstr "FFmpeg"
 msgid "File path"
 msgstr "Caminho do arquivo"
 
-#: src/views/Edit/Summary.js:101
+#: src/views/Edit/Summary.js:113
 msgid "Filter"
 msgstr "Filtro"
 
@@ -1126,7 +1127,7 @@ msgid "Format"
 msgstr "Formato"
 
 #: src/misc/Progress.js:92
-#: src/views/Main/Progress.js:77
+#: src/views/Main/Progress.js:79
 msgid "FPS"
 msgstr "FPS"
 
@@ -1226,7 +1227,7 @@ msgstr "Altura"
 msgid "HLS"
 msgstr "HLS"
 
-#: src/views/Edit/index.js:490
+#: src/views/Edit/index.js:491
 msgid "HLS output"
 msgstr "Saída HLS"
 
@@ -1354,6 +1355,10 @@ msgstr "Fluxo de entrada"
 msgid "Instance domain"
 msgstr "Domínio da instância"
 
+#: src/views/Edit/Summary.js:99
+msgid "Internal ingest: {internalAddress}"
+msgstr ""
+
 #: src/misc/controls/Snapshot.js:50
 msgid "Interval (seconds)"
 msgstr "Intervalo (segundos)"
@@ -1364,7 +1369,7 @@ msgid "Issue alert"
 msgstr "Alerta de emissão"
 
 #: src/misc/Progress.js:105
-#: src/views/Main/Progress.js:67
+#: src/views/Main/Progress.js:68
 #: src/views/Main/Publication.js:184
 msgid "kbit/s"
 msgstr "kbit/s"
@@ -1395,7 +1400,7 @@ msgid "Level of system protocol."
 msgstr "Nível de protocolo do sistema."
 
 #: src/views/Edit/index.js:421
-#: src/views/Edit/index.js:597
+#: src/views/Edit/index.js:598
 #: src/views/Edit/Wizard/License.js:17
 msgid "License"
 msgstr "Licença"
@@ -1404,7 +1409,7 @@ msgstr "Licença"
 msgid "Life color"
 msgstr "Cor da vida"
 
-#: src/views/Edit/index.js:565
+#: src/views/Edit/index.js:566
 #: src/views/Publication/Add.js:458
 #: src/views/Publication/Edit.js:470
 msgid "Limits"
@@ -1650,7 +1655,7 @@ msgstr "Limite de uso de memória em megabytes, 0 para ilimitado."
 msgid "Meta information"
 msgstr "Meta informação"
 
-#: src/views/Edit/index.js:577
+#: src/views/Edit/index.js:578
 #: src/views/Edit/Wizard/Metadata.js:17
 msgid "Metadata"
 msgstr "Metadados"
@@ -1764,7 +1769,7 @@ msgstr "Nenhum dispositivo de entrada disponível"
 msgid "No live stream was detected. Please check the software that sends the stream."
 msgstr "Nenhum fluxo vivo foi detectado. Por favor, verifique o software que envia o fluxo."
 
-#: src/views/Edit/Summary.js:29
+#: src/views/Edit/Summary.js:30
 msgid "No source selected"
 msgstr "Nenhuma fonte selecionada"
 
@@ -1799,8 +1804,8 @@ msgstr "Ruído"
 
 #: src/misc/filters/video/Scale.js:45
 #: src/views/Edit/Sources/AVFoundation.js:146
-#: src/views/Edit/Summary.js:31
-#: src/views/Edit/Summary.js:107
+#: src/views/Edit/Summary.js:33
+#: src/views/Edit/Summary.js:119
 #: src/views/Edit/Wizard/Sources/AVFoundation.js:98
 msgid "None"
 msgstr "Nenhum"
@@ -2064,7 +2069,7 @@ msgstr "Chave de fluxo primário"
 msgid "Probe"
 msgstr "Sonda"
 
-#: src/views/Edit/index.js:554
+#: src/views/Edit/index.js:555
 #: src/views/Publication/Add.js:447
 #: src/views/Publication/Edit.js:459
 msgid "Process"
@@ -2090,9 +2095,13 @@ msgid "Process report"
 msgstr "Relatório de processo"
 
 #: src/views/Edit/index.js:419
-#: src/views/Edit/index.js:482
+#: src/views/Edit/index.js:483
 msgid "Processing & Control"
 msgstr "Processamento e controle"
+
+#: src/views/Main/Progress.js:73
+msgid "Processing speed: {speed}× real time"
+msgstr ""
 
 #: src/misc/coders/Encoders/video/h264_nvenc.js:100
 #: src/misc/coders/Encoders/video/h264_vaapi.js:89
@@ -2338,7 +2347,7 @@ msgstr "RTMP"
 msgid "RTMP app for publishing."
 msgstr "Aplicação RTMP para publicação."
 
-#: src/views/Edit/index.js:505
+#: src/views/Edit/index.js:506
 msgid "RTMP output"
 msgstr "Saída RTMP"
 
@@ -2390,7 +2399,7 @@ msgid "Sampling"
 msgstr "Amostragem"
 
 #: src/misc/modals/Hint.js:186
-#: src/views/Edit/index.js:632
+#: src/views/Edit/index.js:633
 #: src/views/Edit/Wizard/License.js:43
 #: src/views/Playersite.js:829
 #: src/views/Publication/Add.js:567
@@ -2623,7 +2632,7 @@ msgstr "Nome do Sitename"
 msgid "Size"
 msgstr "Tamanho"
 
-#: src/views/Edit/index.js:543
+#: src/views/Edit/index.js:544
 #: src/views/Main/index.js:434
 msgid "Snapshot"
 msgstr "Snapshot"
@@ -2669,7 +2678,7 @@ msgstr "Velocidade predefinida"
 msgid "SRT"
 msgstr "SRT"
 
-#: src/views/Edit/index.js:524
+#: src/views/Edit/index.js:525
 msgid "SRT output"
 msgstr "Saída SRT"
 
@@ -2845,7 +2854,7 @@ msgstr "O canal \"{0}\" não pôde ser excluído"
 msgid "The channel \"{0}\" has been deleted"
 msgstr "O canal \"{0}\" foi excluído"
 
-#: src/views/Edit/index.js:676
+#: src/views/Edit/index.js:677
 msgid "The deletion of this channel can not be recovered. All publications of this channel will be removed."
 msgstr "A eliminação deste canal não pode ser recuperada. Todas as publicações deste canal serão removidas."
 
@@ -3030,7 +3039,7 @@ msgstr "Esta licença permite aos reutilizadores distribuir, remixar, adaptar e 
 msgid "This protocol is unknown or not supported by the available FFmpeg binary."
 msgstr "Este protocolo é desconhecido ou não suportado pelo binário FFmpeg disponível."
 
-#: src/views/Edit/index.js:657
+#: src/views/Edit/index.js:658
 msgid "This source cannot be edited while it is in use. To continue, you have to disconnect the source."
 msgstr "Esta fonte não pode ser editada enquanto estiver em uso. Para continuar, você tem que desconectar a fonte."
 
@@ -3280,7 +3289,7 @@ msgstr "Falha ao carregar o pôster"
 
 #: src/Footer.js:165
 #: src/misc/Progress.js:53
-#: src/views/Main/Progress.js:57
+#: src/views/Main/Progress.js:58
 msgid "Uptime"
 msgstr "Horário de funcionamento"
 
@@ -3296,7 +3305,7 @@ msgstr "Use o assistente (<0/>) para uma configuração rápida e fácil, ou edi
 msgid "Use your copyright and choose the correct image license. Whether free for all or highly restricted. Briefly discuss what others are allowed to do with your image."
 msgstr "Use seus direitos autorais e escolha a licença de imagem correta. Seja gratuita para todos ou altamente restrita. Discuta brevemente o que outros estão autorizados a fazer com sua imagem."
 
-#: src/views/Edit/index.js:602
+#: src/views/Edit/index.js:603
 msgid "Use your copyright and choose the right image licence. Whether free for all or highly restricted. Briefly discuss what others are allowed to do with your image."
 msgstr "Use seus direitos autorais e escolha a licença de imagem correta. Seja gratuita para todos ou altamente restrita. Discuta brevemente o que outros estão autorizados a fazer com sua imagem."
 

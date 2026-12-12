@@ -67,7 +67,7 @@ export default function ProfileSummary(props) {
 				</Typography>
 			</Grid>
 			<Grid item xs={12}>
-				<Summary type="video" sources={props.sources} profile={profile.video} />
+				<Summary type="video" sources={props.sources} profile={profile.video} config={props.config} />
 			</Grid>
 			<Grid
 				item
@@ -91,7 +91,7 @@ export default function ProfileSummary(props) {
 				</Typography>
 			</Grid>
 			<Grid item xs={12}>
-				<Summary type="audio" sources={props.sources} profile={profile.audio} />
+				<Summary type="audio" sources={props.sources} profile={profile.audio} config={props.config} />
 			</Grid>
 		</Grid>
 	);
