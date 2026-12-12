@@ -119,6 +119,16 @@ const configValues = {
 			return null;
 		},
 	},
+	'host.auto': {
+		tab: 'network',
+		set: (config) => {
+			config.host.auto = !config.host.auto;
+		},
+		unset: (config) => {
+			delete config.host.auto;
+		},
+		validate: () => null,
+	},
 	'host.name': {
 		tab: 'network',
 		set: (config, value) => {
@@ -1398,7 +1408,7 @@ export default function Settings(props) {
 								</Grid>
 								<Grid item xs={12}>
 									<TextField
-										label={<Trans>Public domain/s</Trans>}
+										label={<Trans>Default hostname or IP address</Trans>}
 										env={env('host.name')}
 										disabled={env('host.name')}
 										value={config.host.name}
@@ -1407,10 +1417,19 @@ export default function Settings(props) {
 									<ErrorBox configvalue="host.name" messages={$tabs.network.messages} />
 									<Typography variant="caption">
 										<Trans>
-											The public reachable domain name of the host this Restreamer is running on. Separate multiple domain names by a
-											comma.
+											Enter the hostname or IP address clients use to reach this Restreamer. The first entry is used in stream URLs.
+											Separate additional addresses with commas. Do not include a protocol or port.
 										</Trans>
 									</Typography>
+								</Grid>
+								<Grid item xs={12}>
+									<Checkbox
+										label={<Trans>Automatically detect the public IP when no address is set</Trans>}
+										checked={config.host.auto}
+										disabled={env('host.auto')}
+										onChange={handleChange('host.auto')}
+									/>
+									{env('host.auto') && <Env />}
 								</Grid>
 								<Grid item xs={12} md={6}>
 									<TextField

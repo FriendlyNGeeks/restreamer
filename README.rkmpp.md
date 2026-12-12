@@ -64,6 +64,15 @@ The UI is at `http://HOST:8081/ui/`. In the channel's video encoding settings,
 select H.264 or H.265 and the Rockchip RKMPP hardware encoder. Stream copy
 does not encode, and libx264/libx265 use the CPU.
 
+Set `HOST_IP` in Portainer's stack environment variables, or copy
+`.env.rkmpp.example` to `.env` next to the Compose file. It defaults to
+ZeroSol's `192.168.5.158`. Compose passes this value as `CORE_HOST_NAME` and
+sets `CORE_HOST_AUTO=false`, so stream URLs use the intended address rather
+than the automatically detected WAN IP. This setting is supplied by the
+stack and is therefore read-only in the UI's **Settings → Network → Address**
+section. Keep the value as a hostname or IP, without a protocol or port.
+RTMP is published on its normal port 1935, with port 80 retained as an alias.
+
 This image supports ARM64 only. CUDA listed by FFmpeg does not imply NVIDIA
 hardware is available on Rockchip. The FFmpeg build does not carry datarhei's
 extra per-stream telemetry patches; ordinary aggregate progress is supported.

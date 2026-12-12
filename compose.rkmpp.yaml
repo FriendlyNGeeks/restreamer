@@ -3,6 +3,9 @@ services:
     image: friendlyngeeks/restreamer:rkmpp-ffmpeg7.1.4
     container_name: restreamer
     restart: unless-stopped
+    environment:
+      CORE_HOST_NAME: "${HOST_IP:-192.168.5.158}"
+      CORE_HOST_AUTO: "false"
     security_opt:
       - systempaths=unconfined
     devices:
@@ -19,5 +22,6 @@ services:
       - '8081:8080'
       - '8181:8181'
       - '80:1935'
+      - '1935:1935'
       - '1936:1936'
       - '6000:6000/udp'
