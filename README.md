@@ -1,4 +1,8 @@
 <h1 align="center">Restreamer</h1>
+
+For the ARM64 Rockchip variant with FFmpeg 7.1.4 and the updated UI,
+see [README.rkmpp.md](README.rkmpp.md).
+
 <h3 align="center">A really nice and free alternative for handling live streams.</h3>
 <p align="center">
 <a href="https://github.com/datarhei/restreamer/blob/2.x/LICENSE" target="_blank"><img src="https://img.shields.io/github/license/datarhei/restreamer" alt="License" /></a>

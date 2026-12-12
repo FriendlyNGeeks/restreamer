@@ -1,0 +1,27 @@
+services:
+  restreamer:
+    image: friendlyngeeks/restreamer:rkmpp-ffmpeg7.1.4
+    container_name: restreamer
+    restart: unless-stopped
+    environment:
+      CORE_HOST_NAME: "${HOST_IP:-192.168.5.158}"
+      CORE_HOST_AUTO: "false"
+    security_opt:
+      - systempaths=unconfined
+    devices:
+      - /dev/mpp_service:/dev/mpp_service
+      - /dev/rga:/dev/rga
+      - /dev/dma_heap/system:/dev/dma_heap/system
+      - /dev/dri/renderD128:/dev/dri/renderD128
+      - /dev/dri/card0:/dev/dri/card0
+    volumes:
+      - /sys/firmware/devicetree/base:/sys/firmware/devicetree/base:ro
+      - /opt/restreamer/config:/core/config
+      - /opt/restreamer/data:/core/data
+    ports:
+      - '8081:8080'
+      - '8181:8181'
+      - '80:1935'
+      - '1935:1935'
+      - '1936:1936'
+      - '6000:6000/udp'
