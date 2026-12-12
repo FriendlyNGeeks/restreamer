@@ -1,0 +1,29 @@
+# syntax=docker/dockerfile:1
+FROM --platform=$BUILDPLATFORM node:22-bookworm-slim AS ui-build
+WORKDIR /ui
+COPY ui/package.json ui/package-lock.json ./
+RUN npm ci --legacy-peer-deps --no-audit --no-fund
+COPY ui/ ./
+ENV PUBLIC_URL=./ GENERATE_SOURCEMAP=false
+RUN npm run build
+
+FROM datarhei/restreamer@sha256:813acc9d41d2953b1e7fbb5b281f9a1f68d07fef4e1b30e34472b12d3db9426a AS restreamer
+FROM debian:bookworm-slim
+ARG FFMPEG_URL=https://ams1.mirror.jellyfin.org/main/files/ffmpeg/debian/latest-7.x/arm64/jellyfin-ffmpeg7_7.1.4-3-bookworm_arm64.deb
+ARG FFMPEG_SHA256=9de240f98cc49db7ebc649c72c37d3ef154170d37ec2fbc68483cc84744804bb
+RUN apt-get update \
+    && apt-get install -y --no-install-recommends ca-certificates curl \
+    && curl --fail --location "$FFMPEG_URL" -o /tmp/ffmpeg.deb \
+    && echo "$FFMPEG_SHA256  /tmp/ffmpeg.deb" | sha256sum -c - \
+    && apt-get install -y --no-install-recommends /tmp/ffmpeg.deb \
+    && rm -f /tmp/ffmpeg.deb && rm -rf /var/lib/apt/lists/*
+COPY --from=restreamer /core /core
+COPY --from=ui-build /ui/build /core/ui
+LABEL org.opencontainers.image.source="https://github.com/FriendlyNGeeks/restreamer" \
+      org.opencontainers.image.description="Restreamer with FFmpeg 7.1.4 and Rockchip RKMPP UI support"
+ENV PATH="/usr/lib/jellyfin-ffmpeg:${PATH}" \
+    CORE_CONFIGFILE=/core/config/config.json CORE_DB_DIR=/core/config \
+    CORE_ROUTER_UI_PATH=/core/ui CORE_STORAGE_DISK_DIR=/core/data
+WORKDIR /core
+EXPOSE 8080 8181 1935 1936 6000/udp
+ENTRYPOINT ["/core/bin/run.sh"]
