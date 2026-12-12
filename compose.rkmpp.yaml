@@ -3,6 +3,8 @@ services:
     image: friendlyngeeks/restreamer:rkmpp-ffmpeg7.1.4
     container_name: restreamer
     restart: unless-stopped
+    security_opt:
+      - systempaths=unconfined
     devices:
       - /dev/mpp_service:/dev/mpp_service
       - /dev/rga:/dev/rga
@@ -10,6 +12,7 @@ services:
       - /dev/dri/renderD128:/dev/dri/renderD128
       - /dev/dri/card0:/dev/dri/card0
     volumes:
+      - /sys/firmware/devicetree/base:/sys/firmware/devicetree/base:ro
       - /opt/restreamer/config:/core/config
       - /opt/restreamer/data:/core/data
     ports:

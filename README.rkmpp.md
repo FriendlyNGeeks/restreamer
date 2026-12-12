@@ -42,6 +42,11 @@ devices in the Docker host, including inside an enclosing LXC:
 MPP needs `card0` for DRM buffer allocation. On ZeroSol these devices are
 mapped into unprivileged LXC 158 by Proxmox `dev0` through `dev4`, with
 container UID/GID 0 and mode 0660. Docker runs without privileged mode.
+Compose also mounts the board's device tree read-only and uses
+`systempaths=unconfined` so Docker does not mask that metadata. MPP needs
+the chip identity for HEVC initialization. This removes Docker's default
+system-path masks; the enclosing LXC remains unprivileged, and the device
+tree bind mount remains read-only.
 The mapping of DRM nodes is board-specific; verify it before deploying
 this Compose file on another host.
 
